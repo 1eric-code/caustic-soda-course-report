@@ -1,0 +1,1123 @@
+===== PAGE 1 =====
+Advanced Chemical Instrumentation 
+and
+Data Analysis
+Zhang, Jun
+6-Nov-2025
+CTHM7101
+
+===== PAGE 2 =====
+2
+• Week 10: Quantum Chemistry I
+• Week 11: Quantum Chemistry II
+• Week 12: Artificial Intelligence in Chemistry I
+• Week 13: Artificial Intelligence in Chemistry II
+Course Plan
+
+===== PAGE 3 =====
+Contents
+Artificial Intelligence in Chemistry 
+• Machine Learning
+• Deep Learning: Basics
+• Feedforward Neural Network
+• Convolutional Neural Network
+• Recurrent Neural Network
+• Attention and Transformer
+• Generative Models
+
+===== PAGE 4 =====
+Machine Learning
+
+===== PAGE 5 =====
+What is Machine Learning?
+Standard algorithms
+• are procedures to solve well-defined problems 
+• produce deterministic answers 
+• Solve the eigenvalues of a matrix
+• Sort an array of numbers in descending order
+• Count how many words containing “e” in a 
+passage
+• …
+Algorithm is a 
+process or set of 
+rules to be …
+We know exactly 
+what “e” is
+
+===== PAGE 6 =====
+What is Machine Learning?
+Machine learning
+• are good at ambiguous problems 
+• produce reliable answers up to a probability
+• Identify if an e-mail is a spam
+• Recognize a human face from a photo
+• Generate an image of Tom chasing Jerry
+• Auto-pilot
+• …
+We can (almost) NOT 
+define what a human 
+face exactly is
+
+===== PAGE 7 =====
+Tasks of Machine Learning
+Classification
+• Recognize high-risk and low-risk customers 
+according to income and savings
+Regression
+• Predict the price of a car according to brand, 
+year, engine capacity, mileage
+Least square (1860)
+ Supporting vector machine (1995)
+
+===== PAGE 8 =====
+Methods in Pre-Deep Learning Age
+• Classical machine learning methods are still very useful
+• Especially for small data
+• Linear Regression
+• Ridge Regression
+• Lasso Regression
+• Logistic Regression
+• Naïve Bayes
+• k-Nearest Neighbors (k-NN)
+• Decision Tree
+• Random Forest
+• Extra-Trees (Extremely Randomized 
+Trees)
+• Gradient Boosting Machines (GBM)
+• XGBoost
+• AdaBoost
+• Linear Discriminant Analysis (LDA)
+• Quadratic Discriminant Analysis (QDA)
+• Support Vector Machine (SVM)
+• Kernel SVM (RBF, polynomial, sigmoid)
+• k-Means Clustering
+• Hierarchical Agglomerative Clustering (HAC)
+• Principal Component Analysis (PCA)
+• Independent Component Analysis (ICA)
+
+===== PAGE 9 =====
+Limitations of Traditional Machine Learning
+• Traditional machine learning uses quite different models for different tasks
+• Not trivial to work together
+• For more complicated tasks, simple models are unable to capture all the important features
+Predict a protein structure from sequence
+• Highly complicated interactions
+• Long-ranged interactions in the sequence
+• No traditional machine learning can do this 
+well
+5
+Recognize numbers of handwriting
+• Just a few features (circles, lines)
+• Can be treated with SVM
+
+===== PAGE 10 =====
+Limitations of Traditional Machine Learning
+5
+Original
+Data
+Preprocessed
+Data
+Model
+Prediction
+Feature
+Extraction Result
+circles, lines, turns …
+Their importance ?
+Feature Engineering
+• Credit Assignment Problem (CAP): Which part is more important for prediction?
+• In traditional machine learning, the most important task is to extract good 
+features
+
+===== PAGE 11 =====
+Deep Learning: Learning Features Automatically
+5
+Original
+Data
+Low-level
+Features Result
+Deep Learning
+• Learn features automatically
+• CAP can be well solved by many levels of feature extraction
+Mid-level
+Features
+Mid-level
+Features
+High-level
+Features
+Model
+Prediction
+circles, lines, turns …
+Their importance will be effectively determined
+
+===== PAGE 12 =====
+Deep Learning: Ushered a New Era
+• A lot of elegant models have been proposed
+• Most based on artificial neural network
+• Each model has a different learning ability
+• They can be combined arbitrarily
+• The combined model can have a large number of parameters, being able to learn big data!
+• Deep learning ushered a new era of artificial intelligence!
+
+===== PAGE 13 =====
+DeepSeek-V4 Pro
+
+===== PAGE 14 =====
+AlphaFold2
+Nature 2021, 596, 583
+
+===== PAGE 15 =====
+Deep Learning: Basics
+
+===== PAGE 16 =====
+Model is a Function
+• Deep learning is to look for a model, or a function
+F (6) = 36.0 
+F(         ) = 5
+F(             ) = “cat”
+𝑓 𝑥; 𝜃 = 𝑥𝜃
+𝑓  ; 𝜃 =?
+𝑓  ; 𝜃 =?
+𝜃 = 2
+
+===== PAGE 17 =====
+𝑓 𝑥; 𝜃
+Data Set and Model
+• Data set: a collection of prepare samples 𝐷 = 𝑥1, 𝑦2 , 𝑥1, 𝑦2 , ⋯
+(             , “cat”)
+𝑥: input 𝑦: label
+• Model: a function, read 𝑥 and output 𝑦 = 𝑓 𝑥; 𝜃 ; 𝜃 is the model parameters
+“dog”
+(             , “dog”)
+
+===== PAGE 18 =====
+𝑓 𝑥; 𝜃
+Training
+• Training: Adjust parameters to let model give us what we want
+(             , “cat”)
+“dog”
+𝑓 𝑥; 𝜃∗
+ “cat”
+Training
+• Supervised learning: The 
+model is learning according 
+to labelled data set
+(             , “dog”)
+
+===== PAGE 19 =====
+Data Set Decomposition
+• Empirical Risk Minimization: Training is to minimize the loss function
+min
+𝜃
+𝐿 𝑦, 𝑓 𝑥; 𝜃
+𝑓 𝑥; 𝜃
+Training
+Training set: used to optimize 𝜃
+Tet set: NOT used to optimize 𝜃
+
+===== PAGE 20 =====
+Loss Functions
+• Loss functions: Measure the difference between model output and labels
+𝐿 𝑦, 𝑓 𝑥; 𝜃
+• Quadratic loss function: suitable for regression
+𝐿 = ෍
+𝑖
+training set
+𝑦𝑖 − 𝑓 𝑥𝑖; 𝜃
+2
+• Cross-entropy loss function: suitable for
+classification
+𝐿 = − ෍
+𝑖
+training set
+log 𝑓𝑦𝑖 𝑥𝑖; 𝜃
+
+===== PAGE 21 =====
+Risks in Training
+• Underfitting: 
+bad even for 
+the training set
+• Good fit: Good 
+for both the 
+training and 
+test set
+• Overfitting: 
+Good for the 
+training set, but 
+bad for the test 
+set
+𝑓  ; 𝜃 =“monkey”
+𝑓  ; 𝜃 =“cat”
+ 𝑓  ; 𝜃 =“cat”
+𝑓  ; 𝜃 =“cat”
+ 𝑓  ; 𝜃 =“fox”
+
+===== PAGE 22 =====
+Regularization
+• Empirical Risk Minimization: Training is to minimize the loss function
+min
+𝜃
+𝐿 𝑦, 𝑓 𝑥; 𝜃
+• Structure Risk Minimization: minimize the loss function with a regularization term to reduce 
+overfitting:
+min
+𝜃
+𝐿 𝑦, 𝑓 𝑥; 𝜃 + 𝜆𝑙𝑝 𝜃 𝑙1 𝜃 = ෍
+𝑖
+𝜃𝑖 𝑙2 𝜃 = ෍
+𝑖
+𝜃𝑖 2
+• 𝑙𝑝 𝜃  can let 𝜃 change smoothly, reducing the complexity of models
+• Let the model not to be stubborn!
+
+===== PAGE 23 =====
+Regularization
+min
+𝜃
+𝐿 𝑦, 𝑓 𝑥; 𝜃
+min
+𝜃
+𝐿 𝑦, 𝑓 𝑥; 𝜃 + 𝜆𝑙𝑝 𝜃
+min
+𝜃
+𝐿 𝑦, 𝑓 𝑥; 𝜃
+min
+𝜃
+𝐿 𝑦, 𝑓 𝑥; 𝜃 + 𝜆𝑙𝑝 𝜃
+
+===== PAGE 24 =====
+Feedforward 
+Neural Network
+
+===== PAGE 25 =====
+Digression: Matrices and Vectors
+• Matrix: 𝐀 ∈ ℝ4×3
+𝐀 =
+A11 A12 A13
+A21 A22 A32
+A31 A32 A33
+A41 A42 A43
+• Vector: 𝒃 ∈ ℝ3
+𝐛 =
+𝑏1
+𝑏2
+𝑏3
+• Transpose:
+𝐛⊺ = 𝑏1 𝑏2 𝑏3
+• Matrix multiplication: 𝐀 ∈ ℝ4×3, 𝐁 ∈ ℝ3×2, 𝐂 ∈ ℝ4×2
+𝐀 =
+A11 A12 A13
+A21 A22 A32
+A31 A32 A33
+A41 A42 A43
+𝐁 =
+𝐵11 𝐵12
+𝐵21 𝐵22
+𝐵31 𝐵32
+𝐀𝐁 = 𝐂 =
+𝐶11 𝐶12
+𝐶21 𝐶22
+𝐶31 𝐶32
+𝐶41 𝐶42
+𝐶22 = 𝐴21𝐵12 + 𝐴22𝐵22 + 𝐴32𝐵22
+𝐶𝑛𝑚 = ෍
+𝑘
+𝐴𝑛𝑘𝐵𝑘𝑚
+
+===== PAGE 26 =====
+Neuron
+• Neuron: linear transformation + activation function
+𝑧1 ′
+𝑧2 ′
+𝑧3 ′
+⋮
+𝑧10 ′
+=
+𝑊1,1 ⋯ 𝑊1,4
+⋮ ⋱ ⋮
+𝑊10,1 ⋯ 𝑊10,4
+𝑥1
+𝑥2
+𝑥3
+𝑥4
++
+𝑏1
+𝑏2
+𝑏3
+⋮
+𝑏10
+𝑧1
+𝑧2
+𝑧3
+⋮
+𝑧10
+=
+𝜎 𝑧1 ′
+𝜎(𝑧2 ′ )
+𝜎 𝑧3 ′
+⋮
+𝜎 𝑧10 ′
+𝐳 = 𝑓 𝐱 = 𝜎 𝐖𝐱 + 𝐛
+𝑓 𝑥; 𝜃 𝐳𝐱
+𝐖: Weight; 𝐛: Bias; 𝜎: activation function
+• Example: a neuron accepting input 𝐱 ∈ ℝ4 and output 𝐳 ∈ ℝ10
+
+===== PAGE 27 =====
+Activation Functions
+• Activation functions: Introduce nonlinear response to act like a neuron
+ReLU 𝑥 = ቊ𝑥 𝑥 ≥ 0 0 𝑥 < 0
+sigmoid 𝑥 = 1 1 + exp −𝑥
+tanh 𝑥 = exp 𝑥 − exp −𝑥 exp 𝑥 + exp −𝑥
+
+===== PAGE 28 =====
+Feedforward Neural Network
+• Neurons can be connected to form a large network
+• This is the fully connected forward feedback neural network (FNN)
+𝐱 ∈ ℝ4
+𝐲 ∈ ℝ2
+𝐳1 ∈ ℝ10
+𝐳𝟐 ∈ ℝ8
+𝐳1 = 𝜎1 𝐖1𝒙 + 𝐛1
+𝐖1 ∈ ℝ10×4, 𝐛1 ∈ ℝ1×4
+𝐳𝟐 = 𝜎2 𝐖2𝐳1 + 𝐛2
+𝐖2 ∈ ℝ8×10, 𝐛2 ∈ ℝ1×8
+𝐲 = 𝜎3 𝐖3𝐳2 + 𝐛3
+𝐖𝟑 ∈ ℝ2×8, 𝐛3 ∈ ℝ1×2
+Input layer Output layer
+Hidden layers
+
+===== PAGE 29 =====
+Feedforward Neural Network
+DeepSeek V4 Pro
+
+===== PAGE 30 =====
+Universal Approximation Theorem
+• (Roughly speaking) Any well-behaved functions can be approximated by feedforward neural 
+network
+Neural Networks 1989, 2, 359
+𝑓 𝐱 ≈
+• Theoretically, we can be confident that anything (any functions) can be fitted with FNN
+• Practically, it tells us nothing
+
+===== PAGE 31 =====
+Example: Cat-Dog Classification 
+• Cat-Dog Classifier:
+=
+0.3254
+0.1445
+0.4773
+⋯
+0.4523
+0.0154
+0.0047
+The color (RBG) at point (0,0)
+The color (RBG) at point (1024,1024)
+= 0.998 0.002 The probability of being “Cat” The probability of being “Dog”
+
+===== PAGE 32 =====
+Digression: Numerical Optimization
+• Minimization of a function 𝑓(𝐱)
+∇𝑓 𝐱 =
+𝜕𝑓
+𝜕𝑥1
+⋯
+𝜕𝑓
+𝜕𝑥𝑛
+minus gradient 
+pointing toward 
+descent direction
+∇𝑓 𝐱 = 𝟎
+Zero gradient 
+means stationary
+−∇𝑓 𝐱
+• Gradient descent: Always move 
+along the direction of −∇𝑓 𝐱  to 
+reach the minimum
+
+===== PAGE 33 =====
+Backpropagation
+• Minimization of the loss function 𝐿 𝑦, 𝑓 𝑥; 𝜃  involves 𝜕𝐿 𝑦, 𝑓 𝑥; 𝜃 𝜕𝜃
+• Backpropagation: The algorithm to calculate parameter gradients. The gradient 
+at 𝑛–level can be calculated from 𝑛 + 1 –level
+𝑥
+𝜃1
+𝑦
+𝜃2 𝜃3
+𝑧1 𝑧2
+𝜕𝑦
+𝜕𝜃3
+𝜕𝑦
+𝜕𝜃2
+𝜕𝑦
+𝜕𝜃1
+
+===== PAGE 34 =====
+Training of Neural Networks
+𝐠 = 𝜕𝐿 𝜕𝛉
+𝑓 𝑥; 𝜃𝑡 𝑓 𝑥; 𝜃𝑡+1
+Training
+• Calculate with backpropagation algorithm  
+• Set 𝛉𝑡+1 = 𝛉𝑡 − 𝐠𝑠, 𝑠 is the step length or learning 
+rate
+• Repeat this until converged
+−∇𝑓 𝐱  𝑠
+
+===== PAGE 35 =====
+Mini-batch
+• Given a large data set, a 
+straightforward way is 
+to use all samples
+𝜕𝐿
+𝜕𝜃 = ෍
+𝑖=1
+10000
+𝜕𝐿𝑖
+𝜕𝜃
+• Mini-batch: Update parameters only with a few (batch size) every time
+𝜕𝐿
+𝜕𝜃 = ෍
+𝑖=1
+100
+𝜕𝐿𝑖
+𝜕𝜃
+Then update 𝜃
+Then update 𝜃
+𝜕𝐿
+𝜕𝜃 = ෍
+𝑖=101
+200
+𝜕𝐿𝑖
+𝜕𝜃 Then update 𝜃
+…
+𝜕𝐿
+𝜕𝜃 = ෍
+𝑖=9901
+10000
+𝜕𝐿𝑖
+𝜕𝜃 Then update 𝜃
+Epoch
+• Training is not optimization!
+• Training is using a large data set, thus every 
+batch it sees a part of the data set, they should 
+represent a reasonable direction
+• With a mini-batch, the hardware acceleration 
+can be used (GPU)
+
+===== PAGE 36 =====
+Adaptive Learning
+To efficiently apply update 𝛉𝑡+1 = 𝛉𝑡 − 𝐠𝑠, many algorithms have been developed
+• Stochastic gradient descent (SGD): 
+randomly pick up a batch 
+☺ Very fast
+ Fixed learning rate and may be trapped 
+into a local minimum
+• Adagrad: adjusting learning rate
+• RMSprop: adjusting learning rate
+• Adam: introduce momentum to adjust the 
+direction and learning rate
+ A local 
+minimum
+Global 
+minimum
+SGD may be 
+trapped hereAdam may 
+jump out
+
+===== PAGE 37 =====
+Adaptive Learning
+Momentum: used to jump out local minimum
+𝛉𝑡+1 = 𝛉𝑡 − 𝐦𝑡𝑠
+𝐠 = ∇𝐿
+𝐦𝑡+1 = 𝛽𝐦𝑡 + 1 − 𝛽 𝐠
+With 𝐠 = ∇𝐿 only
+With 𝐦 to overcome barrier
+Momentum from “inertial”
+
+===== PAGE 38 =====
+Reduce Overfitting
+• Regularization
+• Early stopping 
+• Weight decay
+• Dropout
+To reduce overfitting of FNN, several strategies can be 
+applied:
+
+===== PAGE 39 =====
+Reduce Overfitting: Early Stopping
+Early stopping: Use a validation set to detect when the generalization ability begins to decrease
+Loss
+Loss in training set
+Loss in validation set
+Underfitting
+Overfitting
+Best
+
+===== PAGE 40 =====
+Reduce Overfitting: Weight Decay
+Weight decay: let weight matrix decay, which is a kind of regularization
+For weights:
+𝛉𝑡+1 = 𝛉𝑡 − 𝐠𝑠
+𝐖𝑡+1 = 𝐖𝑡 − 𝜕𝐿 𝜕𝐖 𝑠
+𝐖𝑡+1 = 0.99𝐖𝑡 − 𝜕𝐿 𝜕𝐖 𝑠Using decay:
+
+===== PAGE 41 =====
+Degression: Synaptic Pruning
+Source: Bioninja
+• Synaptic pruning: the process of synapse elimination or weakening
+• Very similar to weight decay to increase generalization
+
+===== PAGE 42 =====
+Reduce Overfitting: Dropout
+Dropout: Each time before updating parameters, let some neurons invalidate
+No dropout With dropout: some randomly 
+neurons are deactivated
+
+===== PAGE 43 =====
+Reduce Overfitting: Dropout
+Why does Dropout work?
+In training: few connections let the 
+network being robust for changing 
+connections
+My partner is lost, I 
+must be strong!
+In test: it looks like we are using an 
+ensemble of networks
+
+===== PAGE 44 =====
+Convolutional 
+Neural Network
+
+===== PAGE 45 =====
+FNN is TOO Much for Images
+• FNN has too many parameters 
+• For an image, some parts are much more important than others.
+Useless
+They can share the 
+same parameters
+
+===== PAGE 46 =====
+Convolutional Neural Network
+• Convolution neural network (CNN): use convolution to replace full connection
+FNN
+• Fully connected
+• Parameters are different for connections
+CNN
+• Partly connected
+• Parameters are the same for same-color 
+connections
+𝐳 = 𝑓 𝐱 = 𝜎 𝐖𝐱 + 𝐛 𝐳 = 𝑓 𝐱 = 𝜎 𝐰 ⊗ 𝐱 + 𝐛
+𝐰: Filter
+
+===== PAGE 47 =====
+Filter is Extracting Features
+𝐳 = 𝑓 𝐱 = 𝜎 𝐰 ⊗ 𝐱 + 𝐛 𝐰 ⊗ 𝐱 𝑡  = ෍
+𝑘=0
+𝑡−1
+𝑤𝑘 × 𝑥𝑡−𝑘 𝐰 ⊗ 𝐱 𝑡𝑢  = ෍
+𝑘,𝑙=0
+𝑡−1
+𝑤𝑘𝑙 × 𝑥𝑡−𝑘,𝑢−𝑙
+𝑥0
+𝑥1
+𝑥2
+𝑥3
+𝑥4
+𝑥5
+𝑤0
+𝑤1
+𝑤2
+𝑥0
+𝑥1
+𝑥2
+𝑥3
+𝑥4
+𝑥5
+𝑤2
+𝑤1
+𝑤0
+𝑥0
+𝑥1
+𝑥2
+𝑥3
+𝑥4
+𝑥5
+𝑤2
+𝑤1
+𝑤1
+𝑥0
+𝑥1
+𝑥2
+𝑥3
+𝑥4
+𝑥5
+𝑤2
+𝑤1
+𝑤1
+𝑥0
+𝑥1
+𝑥2
+𝑥3
+𝑥4
+𝑥5
+𝑤2
+𝑤1
+𝑤0
+
+===== PAGE 48 =====
+0
+Filter is Extracting Features
+𝑥0
+𝑥1
+𝑥2
+𝑥3
+𝑥4
+𝑥5
+𝑤2
+𝑤1
+𝑤0
+𝑥0
+𝑥1
+𝑥2
+𝑥3
+𝑥4
+𝑥5
+𝑤2
+𝑤1
+𝑤0
+• Stride: the time interval of filter sliding
+Stride = 1
+𝑥0
+𝑥1
+𝑥2
+𝑥3
+𝑥4
+𝑥5
+𝑤2
+𝑤1
+𝑤0
+𝑥0
+𝑥1
+𝑥2
+𝑥3
+𝑥4
+𝑥5
+𝑤2
+𝑤1
+𝑤0
+Stride = 2
+𝑥0
+𝑥1
+𝑥2
+𝑥3
+𝑥4
+𝑥5
+𝑤2
+𝑤1
+𝑤0 A zero is padded
+
+===== PAGE 49 =====
+Filter is Extracting Features
+Filter
+Filter
+ Filter
+ Filter
+
+===== PAGE 50 =====
+Filter is Extracting Features
+Filter
+https://poloclub.github.io/cnn-explainer
+• After filtering, we get a feature map
+• Different filter extracts different features
+
+===== PAGE 51 =====
+Pooling or Subsampling
+• Pooling: reducing number of parameters without changing essential features
+• Maximum Pooling: take the maximum in a region
+2
+1
+0
+1
+1
+2
+1
+0
+0
+1
+2
+0
+0
+1
+1
+1
+2
+2
+2
+1Max pooling
+
+===== PAGE 52 =====
+Pooling or Subsampling
+https://poloclub.github.io/cnn-explainer
+
+===== PAGE 53 =====
+Convolutional Neural Network
+https://poloclub.github.io/cnn-explainer
+convolution
+ReLU
+Pooling
+Repeat 
+several 
+times
+FNN
+Feature extraction
+Other tasks, like classification
+
+===== PAGE 54 =====
+LeNet-5
+Proceedings of the IEEE, 1998, 86, 2278
+• Highly successful for hand-writing numbers!
+• Have been applied in US banks to recognize checks
+
+===== PAGE 55 =====
+AlexNet
+• The first modern CNN deep neural network
+• High performance in classification
+NeurIPS, 2012, 1097
+
+===== PAGE 56 =====
+AlexNet
+
+===== PAGE 57 =====
+VGG
+• Very deep CNN neural network for classification
+https://arxiv.org/pdf/1409.1556
+
+===== PAGE 58 =====
+Style Transfer
+• Use VGG to extract features 
+from an image
+• Use VGG to extract content 
+from another image
+• Combine them together 
+https://arxiv.org/pdf/1508.06576
+
+===== PAGE 59 =====
+Style Transfer
+https://arxiv.org/pdf/1508.06576
+• This is 2015 work, very fascinating, although we have much better ways in 2025
+
+===== PAGE 60 =====
+Attention and 
+Transformer
+
+===== PAGE 61 =====
+Attention! Attention
+https://arxiv.org/pdf/1706.03762
+
+===== PAGE 62 =====
+Cocktail Party Effect
+• This human ability to understand a 
+conversation, even with many 
+distracting sounds and side 
+conversations happening in the 
+background
+• Selective auditory attention
+• This mechanism may be applied to 
+understanding language
+
+===== PAGE 63 =====
+Attention
+• Given a series of vector 𝑋 = 𝐱1, ⋯ , 𝐱𝑛  attention mechanism may extract the part that are essential 
+to a specific task
+• A query vector 𝐪 is introduced, and an attention scoring function 𝑠 𝐱𝑖, 𝐪  is used to measure the 
+importance
+• Type of scoring functions:
+𝑠 𝐱𝑖, 𝐪 = 𝐱𝑖 ⊺𝐪
+𝑠 𝐱𝑖, 𝐪 = 𝐯⊺tanh 𝐖𝐱𝑖 + 𝑈𝐪
+𝑠 𝐱𝑖, 𝐪 = 𝐱𝑖 ⊺𝐪 𝑑
+• Score:
+𝛼𝑖 = softmax 𝑠 𝐱𝑖, 𝐪 = exp 𝑠 𝐱𝑖, 𝐪 σ𝑗=1 𝑛 exp 𝑠 𝐱𝑗, 𝐪
+Scaled dot product
+
+===== PAGE 64 =====
+Attention
+• After calculating attention, we can collect them:
+att 𝑋, 𝐪 = ෍
+𝑖
+𝑛
+𝛼𝑖𝐱𝑖
+att 𝑋, 𝐪 = 𝒙𝑗
+• Soft attention:
+• Hard attention: 𝑗 = argmax
+𝑖
+𝛼𝑖
+
+===== PAGE 65 =====
+Key-Value Pair
+• Instead of 𝑋 = 𝐱1, ⋯ , 𝐱𝑛 , information can be collected with a key-value pair 𝐾, 𝑉 =
+𝐤𝟏, 𝐯𝟏 , ⋯ , 𝐤𝑛, 𝐯𝑛
+att 𝐾, 𝑉 , 𝐪 = ෍
+𝑖
+𝑛
+𝛼𝑖𝐯𝑖 = ෍
+𝑖
+𝑛
+exp 𝑠 𝐤𝑖, 𝐪
+σ𝑗 𝑛 exp 𝑠 𝐤𝑗, 𝐪 𝐯𝑖
+𝐱1
+𝐪
+𝑠
+𝐱2
+𝑠
+𝐱𝑛
+𝑠
+𝛼1 𝛼2 𝛼𝑛
+att
+softmax
+𝐤1
+𝐪
+𝑠
+𝐤2
+𝑠
+𝒌𝑛
+𝑠
+𝛼1 𝛼2 𝛼𝑛
+att
+softmax
+𝐯1 𝐯2 𝐯𝑛
+Soft attention Key-Value attention
+
+===== PAGE 66 =====
+Variants of Attention
+• Multi-Head attention: Use a lot of query vectors to query, and combine them: 𝑄 = 𝐪1, ⋯ , 𝐪𝑛
+att 𝐾, 𝑉 , 𝑄 = att 𝐾, 𝑉 , 𝐪1 ⊕ ⋯ ⊕ att 𝐾, 𝑉 , 𝐪𝑛
+• Self attention: Given a sequence : 𝑋 = 𝐱1, ⋯ , 𝐱𝑛 , define learnable parameters 𝑊𝑄, 𝑊𝐾, 𝑊𝑉, we have 
+𝑄 = 𝑊𝑄𝑋, 𝐾 = 𝑊𝐾𝑋, 𝑉 = 𝑊𝑉𝑋
+𝐻 = att 𝐾, 𝑉 , 𝑄
+• Multi-head attention can learn distinct types of relationships simultaneously, capturing more 
+features than the single attention one.
+
+===== PAGE 67 =====
+Transformers
+• Transformer: The corner stone of modern 
+artificial intelligence
+• Many layers of attention+FNN+Norm are 
+stacked
+• Transformer can capture long-range 
+interactions and long memory!
+• Every expensive, yet powerful
+
+===== PAGE 68 =====
+DeepSeek-V4 Pro
+
+===== PAGE 69 =====
+DeepSeek-V4 Pro
+
+===== PAGE 70 =====
+Generative 
+Model
+
+===== PAGE 71 =====
+Prediction and Generation
+• Predictive model: fitting a function • Generative model: fitting a probability
+
+===== PAGE 72 =====
+Prediction and Generation
+• Things to be generated, like text, speech, image, are all kinds of real probability
+• Real world: things like texts, images 𝐱 follow an unknown probability 𝑝 𝐱  
+I am going to [   ]
+Probability of University 
+is much higher than Under
+Probability of               is much higher than
+
+===== PAGE 73 =====
+Digression: Probability
+• Marginal  probability 𝑝 𝐱 : the likelihood of event 𝐱 occurring
+• Joint probability 𝑝 𝐱, 𝐲 : the likelihood of both event 𝐱 and 𝐲 occurring
+• Conditional probability 𝑝 𝐱|𝐲 : the probability of event 𝐱 when 𝐲 has already occurred
+𝑝 𝐱, 𝐲 = 𝑝 𝐱 𝑝 𝐲|𝐱
+• Bayesian formular: find the reason from results
+𝑝 𝐱|𝐲 = 𝑝 𝐲|𝐱 𝑝 𝐲 𝑝 𝐱
+Prior 
+probabilit
+y
+Posterior 
+probability
+
+===== PAGE 74 =====
+Prediction and Generation
+• We want to approximate real world probability 𝑝 𝐱  with a parametrized 𝑝𝜃 𝐱
+• However, directly modelling 𝑝𝜃 𝐱  is very difficult, so we introduce latent variable 𝐳 and fit its probability 
+𝑝𝜃 𝐳  to let the map: 𝑓: 𝐳 → 𝐱 = 𝑓 𝐳 , here 𝑓 is a deep learning model, follow 𝑝 𝐱 = 𝑝 𝑓 𝐳
+• Generative model:
+𝑝 𝐳, 𝐱
+𝐱𝐳
+“cat”
+𝑓: 𝐳 → 𝐱 = 𝑓 𝐳
+𝑝 𝐳 𝑝 𝐱|𝐳
+
+===== PAGE 75 =====
+Generative Models
+• Variational Autoencoder (VAE)
+• Generative Adversarial Network (GAN)
+• Flow Model
+• Diffusion Model
+
+===== PAGE 76 =====
+Variational Autoencoder
+• Encoder-Decoder structure:
+𝐱 𝐳
+𝑝 𝐳|𝐱
+ Latent 
+variable
+𝐱
+𝑝 𝐱|𝐳
+Encoder: try to understand input Decoder: try to generate input
+
+===== PAGE 77 =====
+Encoder-Decoder Application
+• Transform a chemical image into SMILES code
+Complex Intell. Syst. 2024, 10, 7553
+
+===== PAGE 78 =====
+Encoder-Only
+• Encoder-Only: try to understand input
+𝐱 𝐳
+Examples:
+• BERT
+• DeBERTa
+Applications:
+• Text classification
+• Emotional analysis
+University is a nice place! He is expressing his feelings toward the university
+University is a nice place! Happy
+
+===== PAGE 79 =====
+BERT
+https://arxiv.org/pdf/1810.04805
+
+===== PAGE 80 =====
+Decoder-Only
+• Decoder-Only: try to generate input
+𝐳 𝐱
+Examples:
+• LLaMA
+• DeBERTa
+• ChatGPT
+• GPT-1/2/3/4
+Applications:
+• Free chat
+• Text continuation
+• Vibe coding
+Write a story about apple 
+for a 3-years-old child
+
+===== PAGE 81 =====
+Decoder-Only
+• Use AI to learn AI!
+
+===== PAGE 82 =====
+GPT-1
+
+===== PAGE 83 =====
+Generative Adversarial Network (GAN)
+• Generator (G): I generate an image!
+• Discriminator (D): Anything by G is false!!!!!!
+𝐱𝐳 G
+𝟎/𝟏𝐱 D
+• Both G and D are trained together: D tries to identify if 𝐱 is generated by G; G tries to 
+generate 𝐱 that D cannot make the identification
+
+===== PAGE 84 =====
+Generative Adversarial Network (GAN)
+G
+ D It is 100% by G!!
+G D Oh, it is 80% by G.
+G D I … don’t know, 50% by G?
+
+===== PAGE 85 =====
+DCGAN (Deep Convolutional GAN)
+https://arxiv.org/pdf/1511.06434
+
+===== PAGE 86 =====
+DCGAN (Deep Convolutional GAN)
+https://arxiv.org/pdf/1511.06434
+
+===== PAGE 87 =====
+Digression: Diffusion
+• Diffusion: molecules of a material move from an area of high concentration to an area of low 
+concentration  until it has reached equilibrium
+
+===== PAGE 88 =====
+Diffusion Model
+• One-step generation:
+𝐱𝐳
+𝑝 𝐱|𝐳
+• Diffusion model: Multistep generation
+• From 𝐱0 to 𝐱𝑇 : from sample to noise (noising)
+• From 𝐱𝑇 to 𝐱0 : from noise to sample (denoising)
+𝐱𝑇−1𝐱𝑇
+𝑝 𝐱𝑇−1|𝐱𝑇
+⋯
+𝑝 𝐱𝑇−2|𝐱𝑇−1
+𝐱0
+𝑝 𝐱0|𝐱1
+𝑞 𝐱𝑇|𝐱𝑇−1 𝑞 𝐱𝑇−1|𝐱𝑇−𝟐 𝑞 𝐱1|𝐱0
+
+===== PAGE 89 =====
+Diffusion Model: Noising
+• Denoising diffusion probability model (DDPM): Multistep generation
+𝐱𝑇−1𝐱𝑇
+𝑝𝜃 𝐱𝑇−1|𝐱𝑇
+⋯
+𝑝𝜃 𝐱𝑇−2|𝐱𝑇−1
+𝐱0
+𝑝𝜃 𝐱0|𝐱1
+𝑞 𝐱𝑇|𝐱𝑇−1 𝑞 𝐱𝑇−1|𝐱𝑇−𝟐 𝑞 𝐱1|𝐱0
+𝑞 𝐱𝑇|𝐱0 = ෑ
+𝑡=1
+𝑇
+𝑞 𝐱𝑡|𝐱𝑡−1
+𝑞 𝐱𝑡|𝐱𝑡−1 = 𝑁 𝐱𝑡, 1 − 𝛽𝑡𝐱𝑡−1, 𝛽𝑡𝐈  
+• Noising is added from 
+a Normal Distribution
+𝐱𝑡 = 1 − 𝛽𝑡𝐱𝑡−1 + 𝛽𝑡𝐳𝑡 𝐳𝑡~𝑁 0, 𝐈
+
+===== PAGE 90 =====
+Diffusion Model: Denoising
+• Denoising diffusion probability model (DDPM): Multistep generation
+𝑝𝜃 𝐱𝑡−1|𝐱𝑡 = 𝑁 𝐱𝑡−1, 𝜇𝜃 𝐱𝑡, 𝑡 , 𝛽𝑡𝐈
+𝐱𝑇−1𝐱𝑇
+𝑝𝜃 𝐱𝑇−1|𝐱𝑇
+⋯
+𝑝𝜃 𝐱𝑇−2|𝐱𝑇−1
+𝐱0
+𝑝𝜃 𝐱0|𝐱1
+𝑞 𝐱𝑇|𝐱𝑇−1 𝑞 𝐱𝑇−1|𝐱𝑇−𝟐 𝑞 𝐱1|𝐱0
+• Denoising is applied with neural networks
+𝐳𝑡~𝑁 0, 𝐈
+𝐱𝑡−1 = 𝜇𝜃 𝐱𝑡, 𝑡 + 𝛽𝑡𝐳𝑡
+Fit by neural networks
+
+===== PAGE 91 =====
+Text to Image
+Flux.2
+
+===== PAGE 92 =====
+GPTimage
+Minimalist studio product shot 
+of a ceramic coffee mug on a 
+soft beige backdrop, side 
+lighting, crisp shadows, ultra-
+clean composition, 4k
+
+===== PAGE 93 =====
+Text to Video
+https://arxiv.org/pdf/2402.17177
+
+===== PAGE 94 =====
+Text to Video
+https://arxiv.org/pdf/2402.17177
+• Text to video
+
+===== PAGE 95 =====
+95
+Thank you!

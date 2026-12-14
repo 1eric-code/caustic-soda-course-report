@@ -1,0 +1,898 @@
+===== PAGE 1 =====
+Advanced Chemical Instrumentation 
+and
+Data Analysis
+Zhang, Jun
+26-Nov-2025
+CTHM7101
+
+===== PAGE 2 =====
+2
+• Week 10: Quantum Chemistry I
+• Week 11: Quantum Chemistry II
+• Week 12: Artificial Intelligence in Chemistry I
+• Week 13: Artificial Intelligence in Chemistry II
+Course Plan
+
+===== PAGE 3 =====
+Contents
+Artificial Intelligence in Chemistry 
+• Independent Learning Ways
+• Reinforcement Learning
+• Large Language Model
+• Neural Network Potential
+• AI in Chemistry
+
+===== PAGE 4 =====
+Independent 
+Learning Ways
+
+===== PAGE 5 =====
+Learning from Zero
+• The initial parameters of the model are completely random
+• For large data set nowadays, this is very expensive
+𝑓 𝑥; 𝜃
+ “dog”
+𝑓 𝑥; 𝜃∗
+ “cat”
+Training
+Random parameters
+
+===== PAGE 6 =====
+Transfer Learning
+• When we have insufficient data for task A, but sufficient data for a relevant task B, we can first train a 
+model for task B
+• Transfer learning: use the model as initial guess to train task A
+𝑓 𝑥; 𝜃
+Training10000 images of 
+cats and dogs 𝑓 𝑥; 𝜃∗
+𝑓 𝑥; 𝜃∗
+Transfer
+Cat-dog classifier
+100 images of 
+tigers and wolfs𝑓 𝑥; 𝜃
+Training
+Tiger-wolf classifier
+
+===== PAGE 7 =====
+Ensemble Learning
+• Ensemble learning: Let many independent models decide together
+𝑓1 𝑥; 𝜃
+ “dog”
+𝑓2 𝑥; 𝜃 “cat”
+𝑓3 𝑥; 𝜃 “cat”
+𝑓0 𝑥; 𝜃 “cat”
+voting
+
+===== PAGE 8 =====
+Ensemble Learning
+• Theorem: for independent models 𝑓𝑘 𝑥 𝑘 = 1, ⋯ , 𝑀 , the errors are 𝜖𝑘, then for the voting 
+model 𝐹 𝑥 = σ𝑘=1 𝑀 𝑓𝑘 𝑥 , its error Ε satisfies:
+1
+𝑀2 ෍
+𝑘=1
+𝑀
+𝜖𝑘 ≤ Ε ≤ 1 𝑀 ෍
+𝑘=1
+𝑀
+𝜖𝑘
+The error for the voting 
+model is smaller than the 
+average error of the modes!
+
+===== PAGE 9 =====
+Semi-supervised Learning
+(             , “cat”)
+(             , “dog”)
+Supervised Learning
+• Learning with labelled data
+Semi-Supervised Learning
+• Learning with some labelled data 
+and some un-labelled data
+(             , “cat”)
+(             , “dog”)
+
+===== PAGE 10 =====
+(             , “dog”, 60%)(             , “cat”, 90%)
+Semi-supervised Learning
+Semi-Supervised Learning
+• Trained with labelled dataset
+• Predict the un-labelled dataset
+• Put the ones with high reliability back to labelled data set and train again
+(             , “cat”)
+(             , “dog”)
+𝑓 𝑥; 𝜃 𝑓 𝑥; 𝜃∗
+𝑓 𝑥; 𝜃∗
+(             , “cat”)
+(             , “dog”)
+𝑓 𝑥; 𝜃∗ 𝑓 𝑥; 𝜃∗∗(             , “cat”)
+
+===== PAGE 11 =====
+Multi-task Learning
+• Multi-task Learning: Train the neural networks to do many jobs
+• It is a kind of inductive transfer learning
+A B C
+Hard-share Soft-share
+A B C
+
+===== PAGE 12 =====
+Multi-task Learning
+A
+BC
+Hierarchical Share
+A C
+Private-Share
+
+===== PAGE 13 =====
+Multi-task Learning
+Multi-task Learning can often have better generalization ability
+• Multi labels are augmented data
+• All models have to perform may tasks, preventing overfitting
+• One task can implicitly use the features from other tasks, increasing itself
+A B C
+
+===== PAGE 14 =====
+Multi-task Learning
+Training: optimize the combined loss functions
+𝐿 𝜃 = 𝛼1𝐿1 𝜃 + 𝛼2𝐿2 𝜃 + ⋯ 𝛼𝑀𝐿𝑀 𝜃
+A C
+
+===== PAGE 15 =====
+Meta Learning
+• Meta learning: learning to learn
+• We transfer optimizer, not parameters
+𝑓 𝑥; 𝜃
+Training
+Many tasks 𝑓 𝑥; 𝜃∗
+Find a good
+optimizer
+𝑓 𝑥; 𝜃
+Training
+New task 𝑓 𝑥; 𝜃∗
+𝛉𝑡+1 = 𝛉𝑡 − 𝐠𝑠
+
+===== PAGE 16 =====
+CCPCGM
+Transfer learning + Ensemble learning
+
+===== PAGE 17 =====
+CCPCGM: Transfer Learning
+Bert ProtBert CCPCGM
+Big data > 108 sequences ~2000 CCPs
+CPP = Cell-penetrating peptide
+Name Sequence
+TAT RKKRRQRRR
+pAnt RQIKIWFQNRRMKWKKGGC
+Polyarginine Rn (n = 8–12)
+(RXR)4BR RXRRXRRXRRXRXB
+(KFF)3K KFFKFFKFFK
+Pip6a RXRRBRRXRYQFLIRXRBRXRB
+Pip7b RXRRBRXYRFLIXRBRXRB
+Pip8b RXRRBRXYQFLIRXRRBRB
+
+===== PAGE 18 =====
+CCPCGM: Ensemble Learning
+Ensemble learning
+
+===== PAGE 19 =====
+CCPCGM
+The error for the voting model is smaller than the average error of the modes!
+
+===== PAGE 20 =====
+Reinforcement 
+Learning
+
+===== PAGE 21 =====
+Three Kinds of Learning
+Supervised Learning
+• Learning with labelled data
+(             , “cat”)
+(             , “dog”)
+Unsupervised Learning
+• Learning without labels
+Reinforcement Learning
+• Learning by response
+Agent: It is a dog.
+Agent: It is a cat.
+Agent: It is a dog.
+Agent: It is a cat.
+Agent: It is a dog.
+Agent: It is a cat.
+
+===== PAGE 22 =====
+Reinforcement Learning
+• Reinforcement Learning: Solving problem by interacting with environment
+• In RL, we don’t provide answers directly, we provide a strategy to let model learn by itself
+Tic-tac-toe
+The algorithm has to learn how it can 
+win
+
+===== PAGE 23 =====
+Reinforcement Learning Concepts
+• Agent: sense the environment state and reward, and can learn and act
+• Environment: Other than agent, state is changed by agent and feedback reward
+Environment
+Agent
+State
+Act
+Policy
+State
+Reward
+
+===== PAGE 24 =====
+Policy
+• Policy: a probability of action 𝑎 in the condition of state 𝑠: 𝜋 𝑎|𝑠
+• Markovian process: the state of the next time is only determined from the current one
+𝑝 𝑠𝑡+1|𝑠𝑡, 𝑠𝑡−1, ⋯ , 𝑠0 = 𝑝 𝑠𝑡+1|𝑠𝑡 
+𝑠𝑡−1 𝑠𝑡𝑠𝑡−2Markov process
+𝑠𝑡−1 𝑠𝑡𝑠𝑡−2
+Non-Markov process
+Transition probability
+
+===== PAGE 25 =====
+Markov Decision Process
+• Markovian decision process (MDP): the state of the next time is only determined from the 
+current state and current action
+MDP
+𝑝 𝑠𝑡+1|𝑠𝑡, 𝑎𝑡, 𝑠𝑡−1, 𝑎𝑡−1 ⋯ , 𝑠0, 𝑎0 = 𝑝 𝑠𝑡+1|𝑠𝑡, 𝑎𝑡 
+𝑠𝑡−1 𝑠𝑡𝑠𝑡−2
+𝑎𝑡−1𝑎𝑡−2
+𝜋 𝑎𝑡−2|𝑠𝑡−2 𝜋 𝑎𝑡−1|𝑠𝑡−1
+𝑎𝑡−1
+𝜋 𝑎𝑡|𝑠𝑡
+𝑝 𝑠𝑡, 𝑎𝑡 = 𝑝 𝑠𝑡|𝑠𝑡−1 𝜋 𝑎𝑡|𝑠𝑡
+
+===== PAGE 26 =====
+Reward and Value
+• Reward: according to the policy 𝜋 𝑎|𝑠 , agent acts on environment and gets reward from it: 
+Environment Agent
+𝜋 𝑎|𝑠
+𝑟 𝑠𝑡, 𝑎𝑡, 𝑠𝑡+1
+• Total reward: sum of rewards from all the past decisions
+𝐺 𝑠𝑇, 𝑎𝑇, 𝑠𝑇−1, 𝑎𝑇−1 ⋯ , 𝑠0, 𝑎0 = ෍
+𝑡=0
+𝑇
+𝑟 𝑠𝑡, 𝑎𝑡, 𝑠𝑡+1
+
+===== PAGE 27 =====
+Reward and Value
+• Terminal State: The state that the interaction is terminated
+Tie
+
+===== PAGE 28 =====
+Reinforcement Learning Concepts
+Environment, current state
+policy
+95% 5%
+
+===== PAGE 29 =====
+Reinforcement Learning Concepts
+Reward:+100 Reward:-100
+
+===== PAGE 30 =====
+Objective Function
+• Objective function: a function of reward. To optimize policy  𝜋𝜃 𝑎|𝑠 , we can optimize an 
+function:
+𝐽 𝜃 = 𝐹 𝐺 𝑠𝑇, 𝑎𝑇, 𝑠𝑇−1, 𝑎𝑇−1 ⋯ , 𝑠0, 𝑎0 𝜃 ≡ 𝐹 𝐺 𝜏 𝜃
+• State-action value function (Q): expected total return of action 𝑎 from a state 𝑠 with policy 𝜋
+𝑄𝜋 𝑠, 𝑎 = 𝔼𝑠′ 𝑟 𝑠, 𝑎, 𝑠′ + 𝛾𝑉𝜋 𝑠′
+• Value function: expected total return with policy 𝜋 from a state 𝑠
+𝑉𝜋 𝑠 = 𝔼𝜏 𝑠0=𝑠 𝑟 𝜏
+
+===== PAGE 31 =====
+Deep Reinforcement Learning
+• Policy 𝜋𝜃 𝑎|𝑠  can be represented by a deep learning model
+Bad policy
+50% 50% 95% 5%
+Good policy
+
+===== PAGE 32 =====
+Reinforcement Learning Algorithm
+• Dynamic programming: Policy iteration or value iteration
+• Monte Carlo: exploitation (known) and exploration (unknown), like ε-greed method
+• Temporal-Difference Learning (Q-learning): Dynamic programming+Monte Carlo
+𝜋𝜖 𝑠 = ቊ 𝜋 𝑠 random action probability of ε probability of 1-ε
+1. Act 𝑎, get reward 𝑟 and new state 𝑠′
+2. Select act 𝑎′ = 𝜋 𝑠′
+3. 𝑄 𝑠, 𝑎 = 𝑄 𝑠, 𝑎 + 𝛼 𝑟 𝑠, 𝑎, 𝑎′ + 𝛾𝑄𝜋 𝑠′, 𝑎′ − 𝑄𝜋 𝑠, 𝑎
+4. Update policy: 𝜋 𝑠 = argmin
+𝑎
+𝑄 𝑠, 𝑎
+
+===== PAGE 33 =====
+Reinforcement Learning Algorithm
+• Deep Q Network (DQN) : Use deep network to represent Q
+1. Act 𝑎, get reward 𝑟 and new state 𝑠′
+2. Select act 𝑎′ = 𝜋 𝑠′
+3. 𝑄 𝑠, 𝑎 = 𝑄 𝑠, 𝑎 + 𝛼 𝑟 𝑠, 𝑎, 𝑎′ + 𝛾𝑄𝜋 𝑠′, 𝑎′ − 𝑄𝜋 𝑠, 𝑎
+4. Update policy: 𝜋 𝑠 = argmin
+𝑎
+𝑄 𝑠, 𝑎
+
+===== PAGE 34 =====
+Reinforcement Learning Algorithm
+• REINFORCE algorithm: estimate 𝜕𝐽 𝜃 𝜕𝜃
+• Actor-critic algorithm: Temporal-Difference+REINFORCE
+1. Act 𝑎, get reward 𝑟 and new state 𝑠′
+2. Select act 𝑎′ = 𝜋 𝑠′
+3. Estimate total reward 𝐺 and value function 𝑉
+4. Update policy: 𝜋 𝑠 = argmin
+𝑎
+𝑄 𝑠, 𝑎  by REINFORCE algorithm
+
+===== PAGE 35 =====
+Alpha-Go Zero
+
+===== PAGE 36 =====
+Alpha-Go Zero
+• Essential algorithm: Reinforcement learning
+
+===== PAGE 37 =====
+Alpha-Go Zero
+The policy contains 
+neural networks
+
+===== PAGE 38 =====
+Alpha-Go Zero
+
+===== PAGE 39 =====
+Large Language 
+Model
+
+===== PAGE 40 =====
+Large Language Models
+Anime-style anthropomorphic characters of (important) AI models
+
+===== PAGE 41 =====
+Tokenization and Embedding
+• Transformer cannot be used as LLM immediately
+• Tokenization: transform a sequence into basic units
+• LLMs are often charged by tokens
+• Embedding: transform a token to a vector
+“This is an example.” [“This”, “is”, “an”, “example”, “.”]
+[“This”, 
+“is”,
+ “an”, 
+“example”, 
+“.”]
+[[1,2,…,12,9],
+[43,56,…,454,232],
+[354,1,…,23,78],
+[1,12,…,742,78],
+[12,1,…,2,74]]
+𝐖 ∈ ℝ 𝑉 ×𝑑
+• 𝑉 : Size of vocabulary
+• 𝑑: Model dimension
+• (Confidential for closed source AIs)
+𝐖 "This" = [1,2, ⋯ , 12,9]
+
+===== PAGE 42 =====
+Tokenization and Embedding
+• Embedding: the distance between vectors should reflect the Semantic Similarity
+King – Man = Queen – Woman
+King
+Man
+Queen
+Woman
+
+===== PAGE 43 =====
+Pretraining
+• Pretraining: Model training to get a fundamental model with un-labelled data (unsupervised learning)
+• Next-Token Prediction: Let LLM be able to predict the next token according to the previous ones
+• LLM is a conditional probability
+[“This”, “is”, “a”]
+𝐋𝐋𝐌 𝑠𝑛+1|𝑠1, ⋯ , 𝑠𝑛 = 𝑝1, ⋯ , 𝑝 𝑉
+LLM
+“good”
+⋯ , 0.95, ⋯
+[“This”, “is”, “a”, “good”] LLM
+“university”
+⋯ , 0.92, ⋯
+Token strategy: 
+Greedy, top-K, …
+
+===== PAGE 44 =====
+Pretraining
+Training corpus: The training set and most important material for LLM:
+• Valid and Well-formatted Text
+• Deduplication
+• Quality Scoring and Filtering
+• Distribution and Composition Requirements
+• Factuality, Copyright, Privacy, and Safety Compliance
+
+===== PAGE 45 =====
+KV Cache
+• KV Cache: Store K,V in (GPU) memory to prevent duplicated calculations
+• Highly important for modern LLM implementation!
+𝐤1
+𝐪
+𝑠
+𝐤2
+𝑠
+𝒌𝑛
+𝑠
+𝛼1 𝛼2 𝛼𝑛
+att
+softmax
+𝐯1 𝐯2 𝐯𝑛
+𝐤2
+𝐪
+𝑠
+𝐤3
+𝑠
+𝒌𝑛+1
+𝑠
+𝛼2 𝛼3 𝛼𝑛+1
+att
+softmax
+𝐯2 𝐯3 𝐯𝑛+1
+
+===== PAGE 46 =====
+Models
+More kinds of models are used in 
+modern LLMs:
+• mHC res
+• Compressed sparse attention
+• Heavily compressed attention
+• SwiGLU activation function
+• RMSNorm, LayerNorm
+
+===== PAGE 47 =====
+Fundamental Models and Fine-Tuning
+• LLM training is very expensive
+• Mostly, one will fine-tune a pre-trained LLM for his/her own job:
+Fundamental Model
+Non-parameter Knowledge
+• Wikipedia
+• internal documentation
+• …
+Fine-tuning
+• Parameters will be 
+updated with un-labelled 
+or labelled samples
+• Fine-tuning is a kind of transfer learning
+
+===== PAGE 48 =====
+Fundamental Models and Fine-Tuning
+• Alignment: from next-token prediction to following instructions
+Fundamental 
+Models
+Supervised 
+fine-tuning
+Reward 
+Model
+Reinforcement 
+Learning Human 
+Feedback
+Next-token 
+prediction Following instructions
+
+===== PAGE 49 =====
+LLM Evaluation
+Several standard tests are available
+• Static ground-truth benchmarks (closed-set, objective capability)
+• Human preference evaluation (open-ended, alignment quality)
+• LLM-as-a-Judge (automated preference proxy, the dominant scalable method today)
+• Deterministic / programmatic checks
+Other than intelligence
+• Safety & red-teaming
+• Efficiency / inference metrics (critical for deployment)
+• Specialized evals for advanced paradigms
+
+===== PAGE 50 =====
+LLM Hallucination
+LLM can have hallucination (especially for cheap 
+ones) that tell something that does not exist !
+Reason:
+• LLMs work based on statistical patterns, fluency 
+is prioritized over factual correctness. 
+• Training datasets contain erroneous. 
+• The model tends to fabricate answers when 
+questions lie outside its learned knowledge.
+“This is mentioned from On a new physics
+by Newton.” Fabricated book …
+
+===== PAGE 51 =====
+Applying LLM: Grounding
+• Grounding: Using the domain-specific knowledge that LLM does NOT know
+What is the 
+projected 
+sales volume 
+of the 
+product in 
+Europe?
+Copilot LLM Grounding 
+Local database
+Local documentation
+
+===== PAGE 52 =====
+Applying LLM: CoT
+• Chain of Thought (CoT): Do complicated reasoning step by step from small reasoning slowly
+• Without CoT • With CoT
+𝑃 𝑎|𝑄 = ෍
+reasoning trace
+𝑃 𝑟1|𝑄 𝑃 𝑟2|𝑄, 𝑟1 … 𝑃 𝑎|𝑄, 𝑟1, 𝑟2, …
+
+===== PAGE 53 =====
+Hugging Face
+• https://huggingface.co/
+• All models (not only LLMs) can be found here
+
+===== PAGE 54 =====
+Multimodal
+• Multimodal: Modern LLMs read not only languages, but also images, speeches, videos
+
+===== PAGE 55 =====
+Multimodal
+• Both reasoning and generation
+
+===== PAGE 56 =====
+MoE
+• Mixture of experts (MoE): critical technique for LLM
+• LLM is composed of many sub-models (experts) that are good at different tasks/data
+• Every time, only a part of experts are activated (by gating networks) to do a specific job
+Image
+Text
+Video
+Gating
+Image
+Text
+Video
+GatingWhat is a cat?
+
+===== PAGE 57 =====
+MoE
+
+===== PAGE 58 =====
+AI Agent
+• Agent: LLM can think, and agent can act
+• CoT: the tasks are decomposed int several steps, and agent can act in each step
+• Agent will call tools to do specific work
+LLMPrompt Plan Action
+Update
+Answer
+Calculate 12.5-4.12 LLM
+8
+Incorrect without 
+calculator agent!
+12.5-4.12
+ 8.38
+
+===== PAGE 59 =====
+AI Agent
+LLM
+CoT
+Write a report 
+for sales in 
+Asia and send 
+it to my boss
+Write a 
+report for 
+sales
+Agent
+Sales Analysis
+Agent
+Slider Generator
+Send it to 
+my boss
+Agent
+OA
+Agent
+Email
+Get boss’s 
+email
+Call Email 
+server to 
+send
+Call database 
+engine to get data
+Generate a 
+report
+• Modern AI will call agents according to Model Context Protocol (MCP)
+
+===== PAGE 60 =====
+AI Harness
+DeepSeek Harness Workbuddy
+
+===== PAGE 61 =====
+Neural Network 
+Potential in Chemistry
+
+===== PAGE 62 =====
+Potentials in Computational Chemistry 
+• Potential Energy: Function of structures
+ Potential Energy = U
+U  can be:
+• Quantum chemistry energy
+• Classical force field
+𝑈 𝐑 = ෍
+bonds
+1
+2 𝑘b 𝑟 − 𝑟0 2 + ෍
+angles
+1
+2 𝑘A 𝜃 − 𝜃0 2 + ෍
+dihedrals
+1
+2 𝑘d 𝜙 − 𝜙0 2 + ෍
+𝑖𝑗
+𝑞𝑖𝑞𝑗
+𝑟𝑖𝑗
++ 4𝜖𝑖𝑗
+𝜎𝑖𝑗 12
+𝑟𝑖𝑗 12 −
+𝜎𝑖𝑗 6
+𝑟𝑖𝑗 6
+𝑈 𝐑 = 𝜓 ෡𝐻 𝜓
+
+===== PAGE 63 =====
+Neural Network Potential
+• The form of classical force field is too simple for complicated systems like materials
+• Neural Network Potential (NNP): more complicated form but better accuracy
+𝑈 𝐑 = ෍
+atoms
+𝑈𝑖 𝐑
+𝐑1
+𝐑𝑛
+Features
+𝐔1
+𝐔𝑛
+
+===== PAGE 64 =====
+Atomic Features
+• Features: transform atomic coordinates into vectors
+• The vectors should be invariant to molecular translation and rotations
+• They should be local to 
+enable transferability
+
+===== PAGE 65 =====
+ACSF Features
+• Atom centered symmetry functions (ACSF): construct structural fingerprints of the local environments with exact 
+translational, rotational and permutational invariances.  
+• For each atom, radial and angle terms are established.
+𝐺r 𝐑 = ෍
+𝑗
+exp −𝜂 𝑅𝑖𝑗 − 𝑅0
+2
+𝑓c 𝑅𝑖𝑗
+𝐺a 𝐑 = 21−𝜁  ෍
+𝑗≠𝑘
+1 + 𝜆 cos 𝜃𝑖𝑗𝑘
+𝜁
+exp −𝜂 𝑅𝑖𝑗 2 + 𝑅𝑖𝑘 2 + 𝑅𝑘𝑗 2 𝑓c 𝑅𝑖𝑗 𝑓c 𝑅𝑖𝑘 𝑓c 𝑅𝑗𝑘
+𝑓c 𝑅𝑖𝑗 = ൞
+1
+2 1 + cos 𝜋𝑅𝑖𝑗 𝑅c (if 𝑅𝑖𝑗 ≤ 𝑅c)
+0 (if 𝑅𝑖𝑗 > 𝑅c)
+
+===== PAGE 66 =====
+Learnable Features
+https://arxiv.org/pdf/2107.03727
+
+===== PAGE 67 =====
+Training of NNP
+https://arxiv.org/pdf/2107.03727
+• The training set of NNP is often calculated from quantum chemistry
+Quantum 
+chemistry
+NNP 
+training NNP
+Small 
+system 
+calculation
+Large 
+system 
+calculation
+
+===== PAGE 68 =====
+Applications: Crystal Structure Prediction
+npj Comput Mater. 2022;8(1):108
+
+===== PAGE 69 =====
+AI in Chemistry
+
+===== PAGE 70 =====
+Data in Chemistry
+1D: sequences
+CCO
+2D: graphs 3D: coordinates
+
+===== PAGE 71 =====
+1D Representation
+Chemical identifies:
+• SMILES: represent the structure of molecules in a human-readable text format 
+• InChI: standardized molecular identifier developed by the International Union of Pure and 
+Applied Chemistry (IUPAC) 
+• Amino acid sequences
+• DNA sequences
+SMILES: COC1=CC2=C(NC=C2CCNC(C)=O)C=C1
+InChI: InChI=1S/C13H16N2O2/c1-9(16)14-6-5-
+10-8-15-13-4-3-11(17-2)7-12(10)13/h3-4,7-
+8,15H,5-6H2,1-2H3,(H,14,16)
+
+===== PAGE 72 =====
+Digression: Visualize SMILES
+https://molstar.szbl.ac.cn/viewer/
+
+===== PAGE 73 =====
+Molecular Fingerprint
+Molecular fingerprint: used in cheminformatics to enable the comparison and classification of
+ molecules based on their structural features.
+https://doi.org/10.21
+203/rs.3.rs-
+1813671/v1
+
+===== PAGE 74 =====
+Uni-Mol
+• Uni-Mol: A Universal 3D Molecular Representation Learning Framework
+https://openreview.net/forum?id=6K2RM6wVqKu
+
+===== PAGE 75 =====
+Datasets in Chemistry
+Public datasets:
+• ChEMBL: the largest and most well-established bioactivity databases,
+• PubChem: comprehensive chemical database that offers detailed information on the biological 
+activities, structures, and properties of chemical compounds.
+• ZINC: a vast collection of commercially available compounds, ideal for virtual screening.
+
+===== PAGE 76 =====
+Datasets in Chemistry
+Quantum Mechanics Dataset
+• Quantum-machine: 
+https://quantum-machine.org/ 
+The largest quantum chemical 
+calculation database
+• QM7, QM7b
+• QM8
+• QM9
+• QMSpin
+
+===== PAGE 77 =====
+Datasets in Chemistry
+Molecular Dynamics Dataset
+• Quantum-machine: 
+https://quantum-machine.org/
+• MD is also available there
+• MD17
+
+===== PAGE 78 =====
+Datasets in Chemistry
+Chemical Reaction Dataset
+• USPTO:  millions of reactions extracted through text mining from United States
+•  patents published between 1976 and September 2016
+• Reaxys: commercial chemical database that provides extensive reaction data sourced from 
+patents and journals
+
+===== PAGE 79 =====
+Applications of AI in Chemistry
+• Prediction Problems
+• Molecular Design
+• Retrosynthesis
+• With Chemical Robots
+• LLMs and Chemistry
+
+===== PAGE 80 =====
+Prediction Problems
+• Prediction is a regression problem
+• Properties: 
+1. activity, toxicity, and half-life of 
+drug candidates
+2. yield and selectivity in a chemical 
+synthesis
+• Molecules can be represented by either 
+sequences or graphs
+COC1=CC2=C(NC=
+C2CCNC(C)=O)C=C1
+𝑓 𝑥; 𝜃
+properties
+𝑓 𝑥; 𝜃
+properties
+
+===== PAGE 81 =====
+SolubNet: Predicting Solubility in Aqueous Solution
+Artificial Intelligence Chemistry 1 (2023) 100010
+
+===== PAGE 82 =====
+SOGCN
+Chemical Engineering Journal 501 (2024) 157676
+SOGCN: Prediction of key properties of MR-TADF materials using graph convolutional neural networks
+
+===== PAGE 83 =====
+Molecular Design
+• Molecular design is a generation problem
+• Design molecules with desired properties 
+Decoder Encoder
+Latent space
+Desired 
+properties
+
+===== PAGE 84 =====
+Molecular Design
+• Design peptide inhibitors for a receptor
+https://doi.org/10.1038/s41467-024-45766-2
+
+===== PAGE 85 =====
+RFDiffuse
+• De novo design of protein structure and function 
+https://doi.org/10.1038/s41586-023-06415-8
+
+===== PAGE 86 =====
+RFDiffuse
+• De novo design of protein structure and function 
+https://doi.org/10.1038/s41586-023-06415-8
+
+===== PAGE 87 =====
+Generating Transition States
+• Diffusion-based generative AI for exploring transition states from 2D molecular graphs
+https://doi.org/10.1038/s43588-023-00563-7
+
+===== PAGE 88 =====
+Generating Transition States
+• Diffusion-based generative AI for exploring transition states from 2D molecular graphs
+https://doi.org/10.1038/s43588-023-00563-7
+• SchNet: A CNN-based network to 
+extract molecular features
+
+===== PAGE 89 =====
+Retrosynthesis
+• Retrosynthesis: designing synthetic routes for target molecules
+• A classical topic in organic chemistry
+• Used to be solved with complicated machine learning methods
+
+===== PAGE 90 =====
+EditRetro
+Nat. Commun. (2024) 15:6404
+
+===== PAGE 91 =====
+With Chemical Robots
+• Let AI drive robot to do chemical experiments
+Natl Sci Rev, 2022, 9, nwac190
+
+===== PAGE 92 =====
+LLMs and Chemistry 
+• LLM can automatically extract information from chemical literature
+J. Chem. Inf. Model. 2022, 62, 2035
+
+===== PAGE 93 =====
+LLMs and Chemistry 
+• LLM can automatically extract information from chemical literature
+J. Chem. Inf. Model. 2022, 62, 2035
+
+===== PAGE 94 =====
+Evo 2
+• LLM can be transferred to chemical 
+domain
+• Evo 2:  a multimodal artificial intelligence 
+model that can interpret and generate 
+genomic sequences at a vast scale.
+https://www.science.org/doi/10.1126/science.ado9336
+
+===== PAGE 95 =====
+Evo 2
+https://www.science.org/doi/10.1126/science.ado9336
+Evo 2 predicts mutational 
+effects on protein, RNA, 
+and organismal fitness 
+across all domains of life.
+
+===== PAGE 96 =====
+AlphaFold2
+• AlphaFold2: The first model realizing the accurate protein structure prediction from 
+sequence
+Science, 2023, 379, 1123
+
+===== PAGE 97 =====
+AlphaFold2
+• Evoformer: The essential part of AlphaFold2, being able to capture the long-range 
+interactions and correlations
+Science, 2023, 379, 1123
+
+===== PAGE 98 =====
+AlphaFold2
+• Structure module:  Single representation and backbone frames are updated through each 
+block of the structure module
+Science, 2023, 379, 1123
+
+===== PAGE 99 =====
+99
+Thank you!

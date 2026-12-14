@@ -1,0 +1,1201 @@
+===== PAGE 1 =====
+Zhang, Jun
+12-Nov-26
+Advanced Chemical Instrumentation
+and
+Data Analysis
+
+===== PAGE 2 =====
+2
+Course Plan
+• Week 10: Quantum Chemistry I
+• Week 11: Quantum Chemistry II
+• Week 12: Artificial Intelligence in Chemistry I
+• Week 13: Artificial Intelligence in Chemistry II
+
+===== PAGE 3 =====
+3
+Contents
+Quantum Chemistry 
+• Potential Energy Surface
+• Intermolecular Interactions
+• Pseudopotentials and Small Effects
+• Solvent Effects
+• Ab Initio Molecular Dynamics
+• Further Reading
+
+===== PAGE 4 =====
+Potential Energy 
+Surface
+
+===== PAGE 5 =====
+5
+Potential Energy Surface
+• Potential energy surface (PES): in the Born-Oppenheimer approximation, the potential energy is a function of 
+nuclear coordinates 𝐑
+෡𝐻 𝐑 𝜓 𝐑 = 𝐸 𝐑 𝜓 𝐑
+𝐸 𝐑 = 𝐸
+• PES contains all information on chemical nature and 
+chemical reactions
+• For a molecule containing 𝑁 atoms, the dimension 
+of PES, or number of internal degrees of freedom 
+(DOFs) is 3𝑁 − 6 (non-linear molecules) or 3𝑁 − 5 
+(linear molecules)
+ This rotational 
+DOF degenerates
+
+===== PAGE 6 =====
+6
+Digression: Stationary Points
+• For a function 𝑓 𝐱 , a stationary point 𝐱0 is a 
+point having zero gradient
+𝐠 = ∇𝑓 𝐱 ቚ
+𝐱=𝐱0
+= 𝟎
+• The Hessian 𝐇 at this point is defined as
+𝐻𝑖𝑗 = 𝜕2𝑓 𝜕𝑥𝑖𝜕𝑥𝑗 ቚ 𝐱=𝐱0
+• The Hessian 𝐇 can be diagonalized
+𝐇 = 𝐏𝚲𝐏⊺ = 𝐏
+𝜆1 0 ⋯ 0
+0 𝜆2 ⋯ 0
+⋮ ⋮ ⋱ ⋮
+0 0 ⋯ 𝜆𝑁
+𝐏⊺
+1. If 0 < 𝜆1 ≤ 𝜆2 ≤ ⋯ ≤ 𝜆𝑁, 𝐱0 is a minimum
+2. If 𝜆1 ≤ 𝜆2 ≤ ⋯ ≤ 𝜆𝑁 < 0, 𝐱0 is a maximum
+3. If 𝜆1 < 0 < 𝜆2 ≤ ⋯ ≤ 𝜆𝑁, 𝐱0 is a first-order 
+saddle point, since it is only a maximum 
+along the dimension of 𝜆1 eigenvector, but 
+minimum along remaining ones
+A minimum A saddle point
+𝚲 = 2 0 0 2 𝚲 = 2 0 0 −2
+𝐠 = 0 0 𝐠 = 0 0
+
+===== PAGE 7 =====
+7
+Geometry Optimization
+• Geometry optimization: Looking for the local minimum (LM) of PES
+• A LM corresponds to a stable geometry of the molecule
+• Geometry optimization is almost always the first thing you should do 
+after building a molecule
+• The condition of a geometry 𝐑0 being a LM:
+1. The gradient is zero ∇𝐸 𝐑 ȁ𝐑=𝐑0 = 𝟎
+2. The Hessian 𝐇ȁ𝐑=𝐑0 is positive definite
+• A common rule:
+1. You can use cheap method (say: B3LYP/def2-SVP) to optimize 
+geometry
+2. Then use expensive method (say: CCSD(T)/cc-pVTZ) to calculate 
+energy
+• This is sometimes denoted as CCSD(T)/cc-pVTZ//B3LYP/def2-SVP
+Energy lowered
+
+===== PAGE 8 =====
+8
+Geometry Optimization
+• Algorithm: All standard numeric optimization 
+algorithms can be applied
+𝐸 𝐑0 + Δ𝐑 = 𝐸 𝐑0 + 𝐠⊺Δ𝐑 + 1 2 Δ𝐑⊺𝐇Δ𝐑 + ⋯
+• At current 𝐑0, the next geometry is predicted as
+Δ𝐑 = −𝐁𝐠 𝐑 = 𝐑0 + 𝛼Δ𝐑
+• 𝐁 is a conditioner, having different form in different 
+algorithms
+• Line search: looking for an optimal step size 𝛼. 
+Sometimes we simply set 𝛼 = 1
+Type 𝐁
+Newton 𝐇−1 
+BFGS 𝑩old + Δ𝐑Δ𝐑⊺
+Δ𝐑⊺Δ𝐠 − 𝐁oldΔ𝐠Δ𝐠⊺𝐁old Δ𝐠⊺𝐁oldΔ𝐠
+Calculate 𝐠, 𝐁
+Line search
+𝐑 = 𝐑0 + 𝛼Δ𝐑
+Converged?
+
+===== PAGE 9 =====
+9
+Geometry Optimization
+• In chemical reactions, a LM on the PES corresponding to reactants, products, or intermediates
+• For a starting geometry, one can use cheap methods (like seme-empirical methods) to do a pre-optimization, 
+then apply DFT to do product optimization
+B3LYP-D3/def2-SVP, 63 steps
+xTB, 0.5 s
+B3LYP-D3/def2-SVP, 17 steps
+• For some purposes, it is also possible to do geometry optimization with constraints, like fixing some atoms, 
+bonds, angles, dihedrals.
+
+===== PAGE 10 =====
+10
+Frequency Analysis
+• A molecule is never static. It will always vibrate even at 0 K
+• At a LM, or equilibrium point, the vibration of a molecule can always be studied with harmonic approximation
+𝐸 𝐑0 + Δ𝐑 = 𝐸 𝐑0 + 𝐠⊺Δ𝐑 + 1 2 Δ𝐑⊺𝐇Δ𝐑 + ⋯
+• At a LM, we have 𝐠 = 𝟎, and we truncate the energy at the second order, thus the energy can be written as
+𝐸 𝐑0 + Δ𝐑 = 𝐸 𝐑0 + 1 2 Δ𝐑⊺𝐇Δ𝐑
+• Assume the nuclei motion can be studies using classic mechanics, then we can obtain vibration equation:
+𝐇mw𝐋 = 𝐋𝚲
+𝐇mw = 𝐌𝐇𝐌 𝐌 =
+𝑀𝐴 0 0 ⋯ 0
+0 𝑀𝐴 0 ⋯ 0
+0 0 𝑀𝐴 ⋯ ⋮
+⋮ ⋮ ⋮ ⋱ ⋮
+0 0 0 ⋯ 𝑀𝑁
+Mass-weighted Hessian:
+𝐇mw, 𝐇, 𝐌 ∈ ℝ3𝑁×𝟑𝑁
+
+===== PAGE 11 =====
+11
+Frequency Analysis
+• By diagonalizing 𝐇mw𝐋 = 𝐋𝚲, we will obtain 3𝑁 motion modes, with
+1. 3 translational motions
+2. 3 (for non-linear molecules) or 2 (for linear molecules) rotational motions
+3. 3𝑁 − 6 (for non-linear molecules) or 3N − 5 (for linear molecules) vibrational motions
+• For vibrational motions, the eigenvalues 𝜆𝑖 in 𝚲 correspond to the wavelength of this motion. The 
+corresponding frequency is
+𝜈𝑖 = 𝜆𝑖 4𝜋2𝑐2
+• Frequency reflects what the motion looks like
+1. Large positive 𝜈𝑖: indicates a high-frequency vibration, like O-H bond stretching
+2. Small positive 𝜈𝑖: indicates a low-frequency, large amplitude vibration, like C-C bond rotation
+3. Imaginary 𝜈𝑖: along this motion direction, the molecule is NOT a minimum, but a maximum!
+
+===== PAGE 12 =====
+12
+Frequency Analysis
+• Example: frequency analysis of H2O, B3LYP/6-31g(d), 3 × 3 − 6 = 3 vibrations
+𝜈 = 1621.38 cm−1 𝜈 = 3821.70 cm−1 𝜈 = 3986.23 cm−1
+• These vibration modes can be used to plot infrared spectroscopy (IR) 
+• After optimizing a geometry, a frequency analysis should be performed to confirm that all frequencies are 
+real/positive to ensure that it is a local minimum
+
+===== PAGE 13 =====
+13
+Frequency Analysis
+• A molecule has a zero-point energy due to the never-stopping vibrations:
+𝐸ZPE = ෍
+𝑖
+ℏ𝜔𝑖
+• With vibrational partition functions, the vibrational contribution to entropy, internal energy, free energy, etc. 
+can be evaluated with statistical physics
+• Thermodynamic quantities can be calculated using vibrations:
+𝑞𝑉 = ෑ
+𝑖
+𝑒
+Θ𝑖
+2𝑇
+1 − 𝑒
+Θ𝑖
+2𝑇
+Vibrational partition function: Θ𝑖 = ℎ𝜈𝑖 𝑘B
+
+===== PAGE 14 =====
+14
+Frequency Analysis
+• The vibrations can be used to plot the IR and Raman spectra
+𝐼IR ∝ 𝜕𝜇 𝜕𝐑 2
+𝐼Raman ∝ 𝜕𝛼 𝜕𝐑 2
+
+===== PAGE 15 =====
+15
+Transition State Optimization
+• Transition state (TS): an unstable configuration representing the point at which the reactants are in the process of 
+being converted into products. Also called the activated complex
+Reactant
+Product
+Transition state
+
+===== PAGE 16 =====
+16
+Transition State Optimization
+• A TS should be minimized in all directions but maximized in the reactive 
+direction,
+• Computationally, the condition of a structure being a TS is:
+1. It must be a stationary point, i.e. 𝐠 = 𝟎
+2. The Hessian has one and only one negative eigenvalue (or 
+imaginary frequency)
+3. The vibration mode corresponding to the imaginary frequency 
+involves the bond formation/breaking in the considered reaction
+TS
+Reactive direction 
+(negative eigenvalue)
+The only mode with imaginary 
+frequency 𝜈 = 325.60𝑖 cm−1
+This mode is indeed the 
+breaking of C-Br and 
+formation of C-Cl bonds
+
+===== PAGE 17 =====
+17
+Transition State Optimization
+• There are 2 classes of algorithms for transition state optimization
+Single-end algorithms: only a single TS guess is needed
+• Partitioned rational function optimization (P-RFO) method: use the exact or approximate Hessian matrix of the initial 
+TS trail structure to find the step that pointing uphill in only one direction
+Δ𝐸 Δ𝐑 =
+𝐠⊺Δ𝐑 + 1 2 Δ𝐑⊺𝐇Δ𝐑
+1 + Δ𝐑⊺𝐒Δ𝐑
+𝜕Δ𝐸 Δ𝐑
+𝜕Δ𝐑 = 0
+𝐇 𝐠
+𝐠⊺ 1 Δ𝐑 1 = 2Δ𝐸 𝐒 𝟎 𝟎 1 Δ𝐑 1
+𝐒 = 𝜆𝐈 • Here 𝜆 is a constant must be larger than the lowest eigenvalue of 𝐇 but smaller than the 
+second lowest eigenvalue  
+• In this case, the augmented Hessian 𝐇 − 𝜆𝐈 will always have one and only one negative 
+eigenvalue, leading to the possible TS
+
+===== PAGE 18 =====
+18
+Transition State Optimization
+Double-end algorithms: A guess of reactant and 
+product structures are needed
+• Nudged elastic band (NEB)
+• Growing string method (GSM)
+• Dimer
+• Synchronous transit guided quasi-Newton (STQN)
+All these algorithms interpolate a TS guess by 
+manipulating reactant and product structures
+Example: NEB give a path for amine-catalyzed aldol reaction
+
+Then with 2 guess structures, a TS is predicted with STQN 
+algorithm
+
+===== PAGE 19 =====
+19
+Transition State Optimization
+Double-end algorithms: A guess of reactant and 
+product structures are needed
+• Nudged elastic band (NEB)
+• Growing string method (GSM)
+• Dimer
+• Synchronous transit guided quasi-Newton (STQN)
+All these algorithms interpolate a TS guess by 
+manipulating reactant and product structures
+Example: NEB give a path for amine-catalyzed aldol reaction
+
+Then with 2 guess structures, a TS is predicted with STQN 
+algorithm
+
+===== PAGE 20 =====
+20
+Transition State Optimization
+Intrinsic reaction path (IRC): Fukui’s steepest-descent path in mass-weighted Cartesian coordinates from a first-order 
+saddle to the neighboring minima:
+
+===== PAGE 21 =====
+21
+Transition State Optimization
+Tunneling effect: quantum mechanical effects, especially for light elements
+T (K) 𝒕 Τ𝟏 𝟐 without 
+tunneling
+𝒕 Τ𝟏 𝟐 with 
+tunneling
+198.15 2×1013 years 1.36 hours
+298.15 75 years 13 min
+398.15 1.182 hours 22 seconds
+• Hydrogen transfer: activation energy > 30 kcal/mol
+• With atom tunneling, this can occur at root temperature.
+
+===== PAGE 22 =====
+22
+Minimum Energy Crossing Point
+• In photochemistry, a molecule can change between singlet and triplet state
+CH2 singlet ⇌ CH2 triplet
+• Each state has a PES: 𝐸S 𝐑  and 𝐸T 𝐑 . There is a 3𝑁 − 1 -dimension subspace that two energy of the 2 states 
+degenerate:
+𝐸T 𝐑 = 𝐸S 𝐑
+𝐸S 𝐑
+𝐸T 𝐑
+𝐸T 𝐑 = 𝐸S 𝐑
+MECP
+• Minimum energy crossing point (MECP): the structure 
+with minimum energy in the subspace of 𝐸S 𝐑 = 𝐸T 𝐑
+• It is believed that MECP is highly related to the 
+conversion between different spin states
+
+===== PAGE 23 =====
+23
+Minimum Energy Crossing Point
+• Algorithm for searching MECP: minimize both Δ𝐸 𝐑 = 𝐸T 𝐑 − 𝐸S 𝐑
+𝟐
+and 𝐸S 𝐑 . Take derivatives:
+𝐠⊥ = 𝜕𝐸S 𝐑 𝜕𝐑 − 𝜕𝐸T 𝐑 𝜕𝐑 𝐸T 𝐑 − 𝐸S 𝐑
+• 𝐠⊥: Ensure that the optimization will decrease the energy 
+difference
+• 𝐠∥: Ensure that the optimization will also decrease 𝐸S 𝐑 , 
+while NOT changing Δ𝐸 𝐑
+• With total 𝐠, we can use any optimization algorithms
+𝑔⊥𝐠∥ = 𝐈 − 𝐠⊥𝐠⊥ ⊺ 𝜕𝐸S 𝐑 𝜕𝐑
+𝐠 = 𝐠⊥ + 𝐠∥
+𝐠⊥
+
+===== PAGE 24 =====
+24
+Minimum Energy Crossing Point
+• Example: MECP of the singlet and triplet states of C6H5 +
+• 𝐸S = −231.05311753 Hartree 
+• 𝐸T = −231.05312475 Hartree
+• Δ𝐸 = 0.00000722 Hartree
+
+===== PAGE 25 =====
+25
+Global Optimization
+• On the PES, there are a lot of local minima, separated 
+by barriers
+• Global minimum (GM): the most stable (lowest) local 
+minimum
+• Given an initial guess, standard algorithms can only 
+optimize it to a local minimum (∇𝐸 = 𝟎)
+• Using different initial guess, local optimization may 
+optimize it to the same or different LM
+• Unfortunately, there is NO mathematical condition to 
+identify is a LM is a GM
+• To do global optimization, specific algorithms are 
+needed
+ LM
+LM and GM
+
+===== PAGE 26 =====
+26
+Global Optimization
+• Global optimization algorithms are almost all 
+heuristic: instead of visiting the PES point by point, 
+the PES is explored from one LM basin to another
+• To escape from a LM basin to another, operations 
+rather than gradient-dependent have to be used
+heuristic
+mating and crossover
+mutation: relocation
+ mutation: exchange
+Int. J. Quantum Chem. 2021, 121, e26553
+
+===== PAGE 27 =====
+27
+Global Optimization
+Individual-based algorithm: explore PES by changing a 
+single structure 
+• Basin hopping (BH)
+• Simulated annealing (SA)
+• Monte-Carlo minimization (MCM)
+• Stochastic surface walking (SSW)
+Int. J. Quantum Chem. 2021, 121, e26553
+Population-based algorithm: explore the PES by 
+manipulating a set of structures
+• Genetic algorithm (GA) 
+• Artificial bee colony (ABC) 
+• Differential evolution (DE) 
+• Kick algorithm 
+• Particle swarming optimization (PSO)
+Software for global optimization:
+• ABCluster
+• HNWPEsSe
+• CALYPSO
+• PDECO
+• GEGA
+• Gmin
+• TGMin
+• AUTOMATON
+
+===== PAGE 28 =====
+28
+Global Optimization
+J. Phys. Chem. Lett. 2020, 11, 6844; J. Am. Chem. Soc. 2016, 138, 11368
+Example: ABCluster was applied to predict the structures found by mass spectroscopy
+Example: ABCluster was applied to predict the structures of Al2Mg2O5 + in gas phase catalysis
+
+===== PAGE 29 =====
+Intermolecular 
+Interactions
+
+===== PAGE 30 =====
+30
+Intermolecular Interactions
+• van der Waals interaction: when two molecules meet, they will interact with each other
+A + B → AB
+Δ𝐸int = 𝐸 AB − 𝐸 A − 𝐸 B
+• Example: H2SO4 NH3 . The interaction is calculated at B3LYP-D3/def2-SVP
+Type Energy
+𝐸 H2SO4 NH3 –756.4131135 Hartree
+𝐸 H2SO4 –699.8611139 Hartree
+𝐸 NH3 –56.51006737 Hartree
+Δ𝐸int –26.31 kcal/mol
+
+===== PAGE 31 =====
+31
+Basis Set Superposition Error
+• Basis set superposition error (BSSE): an artifact of incomplete basis sets in fragment-based calculations, leading to a 
+overstabilization of the complex
+• NH3 here is described by the basis functions from both NH3 
+and H2SO4
+• NH3 here is described only by the basis functions from both NH3
+• It has fewer basis functions than in the complex, so the 
+description of NH3 in the complex and monomer is imbalance
+𝜙NH3 = 𝐶1𝜒NH3 + 𝐶2𝜒H2SO4
+𝜙NH3 = 𝐶1𝜒NH3
+–56.51006737 Hartree
+
+===== PAGE 32 =====
+32
+Basis Set Superposition Error
+• Counterpoise Correction: a way to reduce BSSE, adding ghost basis functions at the monomers
+• For NH3, we add basis functions at the position H2SO4, but not 
+the atoms of H2SO4, so the description of NH3 is at the same 
+level with it in H2SO4 NH3
+𝜙NH3 = 𝐶1𝜒NH3 + 𝐶2𝜒H2SO4
+𝜙NH3 = 𝐶1𝜒NH3 + 𝐶2𝜒H2SO4
+–56.51006737 Hartree
+–56.51503135 Hartree
+• NH3 here is described by the basis functions from both NH3 
+and H2SO4
+
+===== PAGE 33 =====
+33
+Basis Set Superposition Error
+• Example: H2SO4 NH3 . The interaction is calculated at B3LYP-D3/def2-SVP
+• BSSE correction: as large as 4.81 kcal/mol!
+Type Energy
+𝐸 H2SO4 NH3 –756.4131135 Hartree
+𝐸 H2SO4 –699.8611139 Hartree
+𝐸 NH3 –56.51006737 Hartree
+Δ𝐸int –26.31 kcal/mol
+Type Energy
+𝐸 H2SO4 NH3 –756.4131135 Hartree
+𝐸 H2SO4 NH3 –699.8638122 Hartree
+𝐸 H2SO4 NH3 –56.51503135 Hartree
+Δ𝐸int –21.50 kcal/mol
+
+===== PAGE 34 =====
+34
+Phenomenological View
+• van der Waals interaction can be decomposed into several components:
+van der Waals 
+interaction
+Pauli repulsion: due to the Pauli exclusion principles (repulsive)
+Electrostatic 
+origin
+Orientation interaction: by charge or permanent dipole moment 
+(attractive or repulsive)
+Induction interaction : by induced dipole moment (attractive)
+Dispersion interaction: by instantaneous dipole moment 
+(attractive)
+
+===== PAGE 35 =====
+35
+Phenomenological View
+• Polarization: when 2 molecules approach, one’s electron distribution will response due to the existence of the other 
+one’s. Such effect is called polarization
+2 isolated molecules
+One molecule is polarized 
+by the other one
+Orientation 
+interaction
+Dispersion 
+interaction
+Induction 
+interaction
+
+===== PAGE 36 =====
+36
+Phenomenological View
+• For any 2 molecules, the 3 kinds of electrostatic interactions exist (at different ration)
+Na+ ⋯ Cl−
+Orientation interaction
+Ne ⋯ Ne
+Dispersion interaction
+Na+ ⋯ H2O
+Orientation interaction;
+Induction interaction
+• Different interactions decay at different rates
+𝐸disp ∝ 1 𝑟6
+𝐸rep ∝ exp −𝛼𝑟𝐸qq ∝ 1 𝑟 𝐸q𝜇 ∝ 1 𝑟2
+𝐸𝜇𝜇 ∝ 1 𝑟3
+Long-range Short-range
+
+===== PAGE 37 =====
+37
+Energy Decomposition Analysis
+• Energy decomposition analysis (EDA): From a first-principles point of view, the interaction energy can be 
+decomposed into several components:
+∆𝐸int= ∆𝐸el + ∆𝐸e Τx xc + ∆𝐸pl + ∆𝐸ct + ∆𝐸disp
+Δ𝐸el Δ𝐸ex Δ𝐸pl Δ𝐸ct Δ𝐸disp
+• Δ𝐸el: Pure electrostatic interaction
+• Δ𝐸ex: Consider anti-symmetrization of the 2 fragments
+• Δ𝐸pol: Polarization effects of one fragment by the other one
+• Δ𝐸ct: Charge transfer effects (BSSE included here)
+• Δ𝐸disp: Dispersion interactions
+
+===== PAGE 38 =====
+38
+Energy Decomposition Analysis
+• Example: H2SO4 NH3 . The interaction is calculated at B3LYP-D3/def2-SVP
+Type Energy
+Δ𝐸el –30.95 kcal/mol
+Δ𝐸ex +27.55 kcal/mol
+Δ𝐸pl –5.44 kcal/mol
+Δ𝐸ct –10.44 kcal/mol
+Δ𝐸disp –2.22 kcal/mol
+Δ𝐸int –21.50 kcal/mol
+
+===== PAGE 39 =====
+39
+Many-Body Energy Decomposition Analysis
+• Instead of only 2 molecules, a molecular cluster will contain many molecules
+• The total interaction energy can be decomposed into contributions from different many-body levels
+Phys. Chem. Chem. Phys. 2024, 26, 17549
+Δ𝐸int = 𝐸 − ෍
+𝐼=1
+𝑁
+𝐸𝐼 1 = 1 2! ෍
+𝐼≠𝐽
+𝑁
+Δ𝐸𝐼𝐽 2 + 1 3! ෍
+𝐼≠𝐽≠𝐾
+𝑁
+Δ𝐸𝐼𝐽𝐾 3 + ⋯ + 1 𝑛! ෍
+𝐼1≠⋯≠𝐼𝑛
+𝑁
+Δ𝐸𝐼1⋯𝐼𝑛
+𝑛 + ⋯ + Δ𝐸𝐼1⋯𝐼𝑁 𝑁
+pairwise additive
+non-additive
+> 0 anti-cooperative
+< 0 cooperative
+≈ 0 non-cooperative
+
+===== PAGE 40 =====
+40
+Many-Body Energy Decomposition Analysis
+• Incremental expansion of energy change:
+Phys. Chem. Chem. Phys. 2024, 26, 17549
+1
+3
+4
+2
+• 𝐸𝐼 1 = 𝐸𝐼
+• Δ𝐸𝐼𝐽 2 = 𝐸𝐼𝐽 − 𝐸𝐼 1 − 𝐸𝐽 1 = Δ𝐸𝐼𝐽 int
+• Δ𝐸𝐼𝐽𝐾 3 = 𝐸𝐼𝐽𝐾 − Δ𝐸𝐼𝐽 2 − Δ𝐸𝐽𝐾 2 − Δ𝐸𝐼𝐾 2 − 𝐸𝐼 1 − 𝐸𝐽 1 − 𝐸𝐾 1 = Δ𝐸𝐼𝐽𝐾 int − Δ𝐸𝐼𝐽 int − Δ𝐸𝐽𝐾 int − Δ𝐸𝐼𝐾 int
+• For each interaction of species 𝑋 , the energy can be decomposed into 5 terms:
+∆𝐸𝑋 int= ∆𝐸𝑋 el + ∆𝐸𝑋 e Τx xc + ∆𝐸𝑋 pl + ∆𝐸𝑋 ct + ∆𝐸𝑋 disp
+• Thus, the EDA components can be decomposed into many-body contributions. For example:
+Δ𝐸𝐼𝐽𝐾 3 −pl = 𝐸𝐼𝐽𝐾 pl − 𝐸𝐼𝐽 pl − 𝐸𝐽𝐾 pl − 𝐸𝐼𝐾 pl
+
+===== PAGE 41 =====
+41
+Many-Body Energy Decomposition Analysis
+Phys. Chem. Chem. Phys. 2024, 26, 17549
+(H2O)12 
+hydrogen bonded 
+[EMIM]4[BF4]5 -
+Coulombic 
+interactions
+(CH4)3(CH3CN)3
+Dipole-dipole, and 
+dispersion
+cooperative
+anti-cooperative
+almost non-
+cooperative
+∆𝐸int= ∆𝐸el + ∆𝐸e Τx xc + ∆𝐸pl + ∆𝐸ct + ∆𝐸disp
+Highly additive
+Highly non-additive
+
+===== PAGE 42 =====
+Pseudopotentials 
+and Small Effects
+
+===== PAGE 43 =====
+43
+Heavy Elements
+• Heavy elements have many electrons, significantly increasing computational cost
+• In most cases, only valence electrons are important. Most of the electrons are core ones, which change little upon 
+chemical reaction
+C
+1s
+2s
+2p
+Pb
+1s
+2s
+2p 6s
+6p
+
+===== PAGE 44 =====
+44
+Pseudopotential
+• Pseudopotential: replacing core electrons by an effective core potential, and let the valence electrons behave like 
+core electrons are there
+Pb
+1s
+2s
+2p 6s
+6p
+Pb with 
+pseudopotential
+6s
+6p
+
+===== PAGE 45 =====
+45
+Pseudopotential
+• The all-electron (AE) Hamiltonian (in Born-Oppenheimer approximation) is:
+෡𝐻 = ෍
+𝑖=1
+𝑛
+− 1 2 ∇𝑖 2 + ෍
+𝑖=1
+𝑛
+෍
+𝐴=1
+𝑁
+−𝑍𝐴
+𝑟𝑖𝐴
++ ෍
+𝑖=1
+𝑛
+෍
+𝑗<𝑖
+1
+𝑟𝑖𝑗
++ ෍
+𝑖=1
+𝑁
+෍
+𝑗<𝑖
+𝑍𝐴𝑍𝐵
+𝑟𝐴𝐵
+• Assume there are 𝑛v valence electrons and 𝑛c = 𝑛 − 𝑛v core electrons, the AE Hamiltonian can be cast into a 
+valence-only one:
+෡𝐻CV = ෍
+𝑖=1
+𝑛v
+− 1 2 ∇𝑖 2 + ෍
+𝑖=1
+𝑛V
+෍
+𝐴=1
+𝑁
+−𝑄𝐴
+𝑟𝑖𝐴
++ Δ𝑉cv 𝐫𝑖 + ෍
+𝑖=1
+𝑛v
+෍
+𝑗<𝑖
+1
+𝑟𝑖𝑗
++ ෍
+𝑖=1
+𝑁
+෍
+𝑗<𝑖
+𝑄𝐴𝑄𝐵
+𝑟𝐴𝐵
+• 𝑄𝐴 = 𝑍𝐴 − 𝑛v,𝐴: Effective nuclear charge, removing the number core electrons
+• Δ𝑉cv: Core-valence interaction potential (pseudopotential)
+
+===== PAGE 46 =====
+46
+Semi-local Form
+• Core-valence interaction potential (pseudopotential): a semi-local form
+Δ𝑉cv 𝐫 = 𝑉𝐿 𝑟 + ෍
+𝑙=0
+𝐿−1
+𝑉𝑙 𝑟 − 𝑉𝐿 𝑟 ෠𝑃𝑙 𝐫  
+෠𝑃𝑙 𝐫 = ෍
+𝑚=−𝑙
++𝑙
+ȁ ۧ𝑙𝑚 ۦ ȁ𝑙𝑚
+𝑉𝑙 𝑟 = ෍
+𝑘
+𝐴𝑘𝑟𝑛𝑘𝑒−𝑎𝑘𝑟2
+Delocalized part
+Radial part
+• The parameters in 𝑉𝑙 𝑟  are fitted against AE calculations
+
+===== PAGE 47 =====
+47
+Parameterization of Pseudopotentials
+• A decision with respect to the separation between valence and core space has to be made
+• Too large core may be very inaccurate
+• Example: Sc. In large-core potentials, only 4s and 3d orbitals are treated as valence. However, since 3s and 3p have 
+significantly overlap with 4s and 3d, they cannot be put into core
+Δ𝑉cv 𝐫
+1s
+2s
+2p
+3s
+3p
+4s
+3d
+Sc, 𝑍 = 21, AE
+3s
+3p
+4s
+3d
+Sc, 𝑄 = 11, 
+Small-core
+Δ𝑉cv 𝐫
+4s
+3d
+Sc, 𝑄 = 3, 
+Large-core
+
+===== PAGE 48 =====
+48
+Parameterization of Pseudopotentials
+Example: Sc. The pseudopotential core is set to be [Ne]3s23p64s23d1
+• Prepare dataset
+• Fit pseudopotential 𝑉𝑙 𝑟 = σ𝑘 𝐴𝑘𝑟𝑛𝑘𝑒−𝑎𝑘𝑟2  parameters by minimizing σ𝐼 𝑤𝐼 𝐸𝐼 PP − 𝐸𝐼 AE + 𝐸shift 2
+Sc(+3)
+Sc(+2)
+Sc(+1)
+Sc(0)
+Sc(–1)
+Charge states
+[Ne]3s23p63d3
+[Ne]3s23p64s13d2
+[Ne]3s23p64s23d1
+Configuration 
+states
+LS states
+2G
+4F
+2D
+4F9/2
+4F7/2
+4F5/2
+4F3/2
+J states
+Their energies are calculated at 
+non-relativistic (Schrödinger’s 
+equation) or relativistic level of 
+theory
+
+===== PAGE 49 =====
+49
+Some Pseudopotentials
+A lot of pseudopotentials have been 
+developed
+• SDD-ECP work with def2-XZVP and 
+6-31G series
+• LANL-ECP work with def2-XZVP and 
+6-31G series
+• cc-pVXZ-ECP work with cc-pVXZ 
+series
+They can also be download from 
+https://www.basissetexchange.org/
+
+===== PAGE 50 =====
+50
+Advantages of Pseudopotentials
+• Pseudopotentials can reduce computational cost (core electrons and basis functions are replaced)
+• More important, pseudopotentials can take small effects beyond Schrödinger’s equation implicitly into 
+account using standard non-relativistic equations
+෍
+𝐼
+𝑤𝐼 𝐸𝐼 PP − 𝐸𝐼 AE + 𝐸shift 2
+Using standard non-
+relativistic equations
+Using advanced methods 
+considering all small effects
+• Relativistic effects
+• QED effects
+• Weak interactions
+
+===== PAGE 51 =====
+51
+Small Effects: Scalar Relativistic Effects
+• Schrödinger’s equation: a non-relativistic theory
+• For heavy elements, the core electrons (close to the nuclei) are moving very fast, approaching 1% of speed of 
+light
+• In this case, relativistic effects becomes important
+• Quantization of relativistic equation of motion leads to Dirac’s equation
+• Scalar effects: change non-relativistic kinetic operators to the relativistic version
+෡𝐻 = − 1 2 ∇2 + 𝑈 𝐫
+𝑝 = 𝑚𝑣 → 𝑝rel = 𝑚𝑣
+1 − 𝑣2 c2
+
+===== PAGE 52 =====
+52
+Small Effects: Spin-Orbit Coupling
+• Spin-orbit coupling (SOC): a higher order effect. It results from the coupling between the electron spin and 
+orbital angular momenta
+• SOC can lead to the change of spin state
+CH2 singlet ⇌ CH2 triplet
+O2 3Σ𝑔− ⇌ O2 1Σ𝑔+
+መ𝑙, Ƹ𝑠 → Ƹ𝑗 = 𝑓 𝑟 መ𝑙 ⋅ Ƹ𝑠
+
+===== PAGE 53 =====
+53
+Beyond Relativistic: Quantum Electrodynamics
+• Quantum electrodynamics (QED): a higher order effect. Consider the interactions between matter (electrons 
+and nuclei) and radiational field (electromagnetic field)
+ℒ = ℒmatter + ℒrad + ℒint
+• Self-energy and vacuum polarization: the most 2 important QED effects
+• In the spectrum of hydrogen atom, Lamb shift can be interpreted using self-energy and vacuum polarization 
+effects
+
+===== PAGE 54 =====
+54
+Beyond QED: Weak Forces
+• Four fundamental forces:
+Gravitational forces Electromagnetic forces
+ Strong forces
+• Weak forces: producing parity-violating effects
+ • For chiral molecules, the energies of 2 
+enantiomers are NOT the same, due to the weak 
+forces!
+Δ𝐸PV~10−16 Hartree
+• So, weak forces seem to be unable to lead to the 
+asymmetry of life-related molecules
+
+===== PAGE 55 =====
+55
+To the Most Accurate …
+CBS6Z5ZQZTZDZ
+HF
+CISD/CCD
+CISDT/CCSD
+CISDTQ/CCSDT
+FCI
+non-relativistic
+scalar relativistic
+spin-orbit coupling
+quantum 
+electrodynamics effects
+weak interactions
+Real world
+
+===== PAGE 56 =====
+56
+To the Most Accurate …
+CBS6Z5ZQZTZDZ
+HF
+CISD/CCD
+CISDT/CCSD
+CISDTQ/CCSDT
+FCI
+non-relativistic
+scalar relativistic
+spin-orbit coupling
+quantum 
+electrodynamics effects
+weak interactions
+Real world
+DFT/TZ,QZ
+DFT+SR+SOC/TZ,QZ
+
+===== PAGE 57 =====
+Solvent Effects
+
+===== PAGE 58 =====
+58
+Solvent Effects
+• The molecular Schrödinger equation is actually predicting properties in the gas phase or in vacuum
+• Many chemical and biological reactions occur in liquid phase, this solvent effects must be considered
+• Polar solvent
+1. Water
+2. Methanol
+3. Ethanol
+4. Propanol
+5. Isopropanol
+6. Acetone
+7. Acetonitrile
+8. Dimethyl sulfoxide (DMSO)
+9. Dimethylformamide (DMF)
+10. Ethylene glycol
+11. …
+• Nonpolar solvent
+1. Hexane
+2. Heptane
+3. Octane
+4. Benzene
+5. Toluene
+6. Xylene
+7. Chloroform
+8. Carbon tetrachloride
+9. Diethyl ether
+10. Cyclopentane
+11. …
+• Other “solvent”
+1. Ionic liquid
+2. Protein ligand-binding pocket
+3. Liquid surface
+4. Inside the zeolite
+5. …
+
+===== PAGE 59 =====
+59
+Solvent Effects
+Type Polar solvent
+(Large 𝜖 and 𝜇)
+Nonpolar solvent
+(Small 𝜖 and 𝜇)
+Protic 
+(having O − H or N − H bonds)
+Water H2O
+𝜖 = 80.4; 𝜇 = 1.84 Debye
+Aprotic 
+(No O − H or N − H bonds)
+Acetone CH3COCH3
+𝜖 = 20.7; 𝜇 = 2.76 Debye
+Tetrachloromethane CCl4
+𝜖 = 2.24; 𝜇 = 0 Debye
+• Permittivity (𝜖): measure the response ability upon the application of electric field
+• Dipole moment (𝜇): when solvent molecules have large 𝜇, they can response rapidly and strongly with 
+applied electric field, leading to large 𝜖
+Electric fieldPolar solvent Electric fieldNonpolar solvent
+
+===== PAGE 60 =====
+60
+Solvent Effects
+• Polar solvents tend to stabilize charged or charge-
+separated species
+• Solvent can change reaction mechanism significantly
+NH3 + CH3Cl → CH3NH3 + + Cl−
+J. Phys. Chem. B 2024, 128, 10506; J. Photochem. Photobio. A: Chem. 2025, 459, 115992 
+CH3NH3 + + Cl− is 
+stabilized in 
+aqueous solution
+• Solvent can induce blue or red shift in excitation energies
+(De)Stabilization of 
+(ground)CT state 
+results in red shift
+
+===== PAGE 61 =====
+61
+Solvent Models
+• Explicit solvent: add solvent molecules to the system
+☺ Can consider explicit interactions with solvent molecules
+☺ Can study time-depend properties
+ Very expensive
+• Implicit solvent: use a mean-field to represent solvent
+☺ Very cheap and easy to implement
+ Cannot consider strong interactions between solvent 
+and solutes (like ions, hydrogen bonds)
+
+===== PAGE 62 =====
+62
+Implicit Solvent Model
+• Implicit solvent: use a mean-field to represent solvent
+• Self-consistent reaction field (SCRF) theory: the solvent molecules are seen as polarizable continuous model (PCM)
+• Solutes induces polarized charges 𝐪 on the solvent; the polarized charges generate a reaction field 𝐕 to induce 
+solute. Such an interaction reaches convergence to obtain a self-consistent reaction field
+Explicit 
+solvent 
+coarse 
+grained to 
+SCRF
+Polarized 
+charges 𝐪
+Reaction 
+field 𝐕
+
+===== PAGE 63 =====
+63
+Implicit Solvent Model
+• The molecular Hamiltonian in vacuum is ෡𝐻vac, the reaction field is 𝑉, then the total Hamiltonian and energy is
+Polarized 
+charges 𝐪
+Reaction 
+field 𝐕
+෡𝐻PCM = ෡𝐻vac + ෠𝑉 𝐸 = 𝜓 ෡𝐻vac 𝜓 + 𝐸sol
+෡𝐻PCM𝜓 = 𝐸𝜓 𝐸sol = 1 2 𝐪⊺𝐯
+• 𝐸sol is also called solvation free energy, since implicit solvent model is 
+considering an average of solvent molecule configuration ensemble 
+• The polarized charges is solved by (Poisson equation)
+𝐊𝐪 = 𝐑𝐯
+• 𝐪: The polarized charges
+• 𝐯: The electrostatic potential generated by the solute
+• 𝐊, 𝐑: Interaction matrices, depending on PCM
+
+===== PAGE 64 =====
+64
+Cavity
+• To model the bulk solvent, we need to construct cavity around the solute
+• The cavity can be constructed from the union of all atoms’ van der Waals surface by removing interior points 
+𝑟vdW 𝑟vdW Remove 
+• We sample points 𝐫𝑖 on the cavity surface, and calculate polarized 
+charges 𝑞 𝐫𝑖  and electrostatic potential 𝑣 𝐫𝑖  at these points
+𝐫𝑖 
+𝐊𝐪 = 𝐑𝐯
+⋱ ⋮ ⋱
+⋯ 𝐾𝑖𝑗 ⋯
+⋱ ⋮ ⋱
+⋮
+𝑞 𝐫𝑖
+⋮
+=
+⋱ ⋮ ⋱
+⋯ 𝑅𝑖𝑗 ⋯
+⋱ ⋮ ⋱
+⋮
+𝑣 𝐫𝑖
+⋮
+
+===== PAGE 65 =====
+65
+PCM
+Type 𝐊 𝐑 𝑓
+COSMO 𝐒 −𝑓𝐈
+𝜀 − 1
+𝜀 + 1 2
+C-PCM 𝐒 −𝑓𝐈 𝜀 − 1 𝜀
+IEF-PCM 𝐒 − 𝑓 2𝜋 𝐃𝐀𝐒 −𝑓(𝐈 − 1 2𝜋 𝐃𝐀) 𝜀 − 1 𝜀 + 1
+SS(V)PE 𝐒 − 𝑓 4𝜋 (𝐃𝐀𝐒 + 𝐒𝐀𝐃⊺) −𝑓(𝐈 − 1 2𝜋 𝐃𝐀) 𝜀 − 1 𝜀 + 1
+𝐊𝐪 = 𝐑𝐯
+𝑆𝑖𝑗 =
+1
+𝑟𝑖𝑗
+ 𝑖 ≠ 𝑗
+1.0694 4𝜋 𝑎𝑖  𝑖 = 𝑗 𝐷𝑖𝑗 =
+− 𝐫𝑗𝑖 ⋅ 𝐧𝑗
+𝑟𝑖𝑗 3  𝑖 ≠ 𝑗
+− 1 𝑎𝑖 2𝜋 + ෍ 𝑖≠𝑗 𝐷𝑖𝑗𝑎𝑗  𝑖 = 𝑗 𝐴𝑖𝑗 = 𝑎𝑖𝛿𝑖𝑗
+
+===== PAGE 66 =====
+Ab Initio Molecular 
+Dynamics
+
+===== PAGE 67 =====
+67
+Ab Initio Molecular Dynamics
+• Molecular dynamics (MD): model the detailed microscopic dynamical behavior of chemical systems by solving the 
+equation of motions of atoms
+• Ab initio MD (AIMD): the forces of atoms are calculated using quantum chemical methods, and the atoms are 
+moving using classic mechanics
+Quantum 
+mechanically
+Classical 
+mechanically
+Classical 
+mechanically
+
+===== PAGE 68 =====
+68
+Equation of Motion
+• Classic Hamiltonian of atoms:
+𝐻 = ෍
+𝑖=1
+𝑁
+𝐩𝑖 2
+2𝑚𝑖
++ 𝑈 𝐪1, ⋯ , 𝐪𝑁
+𝐟𝑖 = −∇𝑖𝑈 𝐪1, ⋯ , 𝐪𝑁
+• Solving Hamilton’s equation (equivalent to Newton’s second 
+law):
+ሶ𝐪𝑖 = 𝜕𝐻 𝜕𝐩𝑖 = 𝐩𝑖 𝑚𝑖
+ሶ𝐩𝑖 = − 𝜕𝐻 𝜕𝐪𝑖 = − 𝜕𝑈 𝜕𝐪𝑖
+Trajectory: 𝐪𝑖 𝑡
+
+===== PAGE 69 =====
+69
+Control Temperature
+• An MD simulation is done under some fixed temperature
+• To do this, during MD simulations, one or more extra degrees of 
+freedom are introduced to control temperature
+• Nosé-Hoover chain thermostat: a powerful method to control 
+temperature
+𝐻 = ෍
+𝑖=1
+𝑁
+𝐩𝑖 2
+2𝑚𝑖
++ 𝑈 𝐪1, ⋯ , 𝐪𝑁 + ෍
+𝑘=1
+𝐾
+1
+2 𝑄𝑘 ሶ𝜉𝑘 2 + ෍
+𝑘=2
+𝐾
+𝑘B𝑇𝜉𝑘 + 𝑔𝑘B𝑇𝜉1
+1
+2
+K
+• Solving the above Hamilton’s 
+equation, the distribution of 
+velocities should follow the 
+Boltzmann’s distribution at
+temperature 𝑇
+
+===== PAGE 70 =====
+70
+Applications of AIMD
+• Example 1: MD simulation for bullvalene. The system does not exchange energy with environment, thus it is an 
+isolated system, the energy will relax within its internal degrees of freedom
+• The trajectory corresponds to the following reaction:
+
+===== PAGE 71 =====
+71
+Applications of AIMD
+• Example 2: dynamic effects for carbocation reaction
+
+===== PAGE 72 =====
+72
+Enhanced Sampling
+• Chemical reactions need the system to overcome a barrier, which is very difficult and needs long MD simulation time. 
+This is called a rare event
+• For standard MD, sampling rare events is very difficult. To enable rare event sampling, we need enhanced sampling
+reactant
+product
+barrier
+The system may be 
+trapped here for a 
+long time
+
+===== PAGE 73 =====
+73
+Metadynamics
+• Metadynamics: add Gaussians to fill the basins to make the barrier disappeared
+𝑉 𝐬, 𝑡 = ෍
+𝑘𝜏<𝑡
+𝑊 𝑘𝜏 exp − ෍
+𝑖=1
+𝑑 𝐬𝑖 − 𝐬𝑖 0 𝑘𝜏 2
+2𝜎𝑖 2
+𝐻 = ෍
+𝑖=1
+𝑁
+𝐩𝑖 2
+2𝑚𝑖
++ 𝑈 𝐪1, ⋯ , 𝐪𝑁 + 𝑉 𝐬, 𝑡
+• It can be proved that the free energy 𝐹 𝐬  profile is
+𝐹 𝐬 = − lim
+𝑡→∞
+𝑉 𝐬, 𝑡
+
+===== PAGE 74 =====
+74
+Metadynamics
+• When all basins are filled up, metadynamics will become diffusion along this coordinate
+exp − ෍
+𝑖=1
+𝑑 𝐬𝑖 − 𝐬𝑖 0 𝑘𝜏 2
+2𝜎𝑖 2
+The system can move freely 
+along this coordinate
+
+===== PAGE 75 =====
+75
+Metadynamics
+Example: Proton transfer reaction of malonaldehyde. Level: xTB, 10 ns
+• Using 𝑑1 − 𝑑2  as reaction coordinate 
+• The free energy curve can be obtained
+
+===== PAGE 76 =====
+76
+Metadynamics
+
+===== PAGE 77 =====
+Further Reading
+
+===== PAGE 78 =====
+78
+Further Reading
+Books on applications
+• Molecular Modelling by Leach
+• Essentials of Computational Chemistry by Cramer
+Books on theory
+• Modern Quantum Chemistry by Szabo and Ostlund
+• Molecular Electronic Structure Theory by Helgaker, Jфrgensen, and Olsen
+And latest reviews and papers
+• Quantum chemistry is a vast field. NO books can cover everything
+
+===== PAGE 79 =====
+Thank you!

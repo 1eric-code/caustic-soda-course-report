@@ -1,0 +1,1632 @@
+===== PAGE 1 =====
+Zhang, Jun
+12-Nov-26
+Advanced Chemical Instrumentation
+and
+Data Analysis
+
+===== PAGE 2 =====
+2
+Course Plan
+• Week 10: Quantum Chemistry I
+• Week 11: Quantum Chemistry II
+• Week 12: Artificial Intelligence in Chemistry I
+• Week 13: Artificial Intelligence in Chemistry II
+
+===== PAGE 3 =====
+3
+Contents
+Quantum Chemistry 
+• Quantum Mechanics
+• Quantum Chemistry
+• Basis Sets
+• Ab initio Methods
+• Density Functional Theory
+• Semi-Empirical Method
+• Further Reading
+
+===== PAGE 4 =====
+Quantum Mechanics
+
+===== PAGE 5 =====
+5
+Digression: Complex Number
+Complex number
+• Imaginary unit: 𝑖2 = −1
+• Complex number: 𝑧 = 𝑎 + 𝑏𝑖
+• Complex conjugate: 𝑎 + 𝑏𝑖 ∗ = 𝑎 − 𝑏𝑖
+• Real part: Re 𝑧 = 𝑎; Re 𝑧 =
+𝑧+𝑧∗
+2
+• Imaginary part: Im 𝑧 = 𝑎; Im 𝑧 =
+𝑧−𝑧∗
+2
+• Norm: 𝑎 + 𝑏𝑖 = 𝑎2 + 𝑏2
+• 𝑎 + 𝑏𝑖 = 𝑎 + 𝑏𝑖 𝑎 + 𝑏𝑖 ∗ = 𝑎2 + 𝑏2
+• Euler’s formular: 𝑒𝑖𝜃 = cos 𝜃 + 𝑖 sin 𝜃
+
+===== PAGE 6 =====
+6
+Digression: Linear Algebra
+Vector and Matrix
+• Vector: 𝐫 = 𝑥, 𝑦, 𝑧
+• Norm: 𝑟 = 𝐫 = 𝑥2 + 𝑦2 + 𝑧2
+• Function: 𝜓 𝐫, 𝑡 = 𝜓 𝑥, 𝑦, 𝑧, 𝑡
+• Matrix: 𝐀 =
+𝑎11 𝑎12 ⋯ 𝑎1𝑁
+𝑎21 𝑎22 ⋯ 𝑎2𝑁
+⋮ ⋮ ⋱ ⋮
+𝑎𝑁1 𝑎𝑁2 ⋯ 𝑎𝑁𝑁
+∈ ℝ𝑁×𝑁
+• Diagonalization: 𝐀 = 𝐏𝚺𝐏⊺
+𝚺 =
+𝜎1 0 ⋯ 0
+0 𝜎2 ⋯ 0
+⋮ ⋮ ⋱ ⋮
+0 0 ⋯ 𝜎𝑁
+Determinant
+• Determinant: 𝐴 =
+𝑎11 𝑎12 ⋯ 𝑎1𝑁
+𝑎21 𝑎22 ⋯ 𝑎2𝑁
+⋮ ⋮ ⋱ ⋮
+𝑎𝑁1 𝑎𝑁2 ⋯ 𝑎𝑁𝑁
+• 𝐴 = 𝑎11 𝑎12 𝑎21 𝑎22 = 𝑎11𝑎22 − 𝑎12𝑎21
+•
+𝑎11 𝑎12 ⋯ 𝑎1𝑁
+𝑎21 𝑎22 ⋯ 𝑎2𝑁
+⋮ ⋮ ⋱ ⋮
+𝑎𝑁1 𝑎𝑁2 ⋯ 𝑎𝑁𝑁
+= −
+𝑎21 𝑎22 ⋯ 𝑎2𝑁
+𝑎11 𝑎12 ⋯ 𝑎1𝑁
+⋮ ⋮ ⋱ ⋮
+𝑎𝑁1 𝑎𝑁2 ⋯ 𝑎𝑁𝑁
+•
+𝑎11 𝑎12 ⋯ 𝑎1𝑁
+𝑎11 𝑎12 ⋯ 𝑎1𝑁
+⋮ ⋮ ⋱ ⋮
+𝑎𝑁1 𝑎𝑁2 ⋯ 𝑎𝑁𝑁
+= 0
+
+===== PAGE 7 =====
+7
+Black Body Radiation: Energy is Quantized
+• Quantum mechanics was invented due to the failure of classic mechanics in several physical problems
+Black Body Radiation
+• The classical physics predicts that the intensity of radiation from a black-body at wavelength 𝜆 is 
+proportional to 𝜆−2, which is not agreed with experiments
+• In 1901, Plank assumed that the radiated energy can not take on any values but is quantized according to
+𝐸 = 𝑛ℎ𝜈
+• Based on this hypothesis, the derived intensity agrees well with experiments
+• Then, quantum mechanics appears!
+• 𝑛 ∈ ℤ
+• 𝜈: the frequency of the radiation
+• Plank’s constant: ℎ = 6.62607015 × 10−34 J·s
+
+===== PAGE 8 =====
+8
+Photoelectric Effect: Light is Particle?
+Photoelectric Effect
+• When light of sufficiently high frequency impinges on a metallic surface, electrons are ejected from the 
+surface with a kinetic energy that depends on the light’s frequency
+• Classic physics predicts that the energy depends on amplitude instead of frequency 
+• In 1905, using Planck’s hypothesis, Einstein was able to provide a correct explanation of the photoelectric 
+effect:
+𝐾 = ℎ𝜈 − 𝑊
+• It seems that light acts like particle to transfer energy to electrons
+• 𝐾: electron kinetic energy
+• 𝑊: work function
+
+===== PAGE 9 =====
+9
+Interference Pattern: Electron is Wave?
+Davisson-Germer Experiment
+• Electrons are impinged on nickel surface and will scatter, giving an 
+angle distribution, which exactly agrees well with the one calculated 
+from crystalline nickel by X-ray scattering:
+• This (Bragger’s) formular, derived by considering interference of light
+• Where an individual electron strikes the detector cannot be predicted. 
+All that can be predicted is the probability that the electron will strike 
+the detector in some small region
+• It seems that electron behaves like wave to exhibit interference and 
+diffraction
+NickelElectron Gun 𝜃
+Detector
+Electron
+Beam𝑛 ℎ 2𝑚𝐾 = 2𝑑 sin 90° − 𝜃 2
+• 𝐾: electron kinetic energy
+• 𝑚: electron mass
+• 𝑑: spacing of the crystalline planes of nickel
+https://en.wikipedia.org/wiki/Davisson%E2%80%93Germer_experiment
+
+===== PAGE 10 =====
+10
+Wave-Particle Duality: Wave
+• Wave-particle Duality: Both light and electrons can behave like particle and wave
+• de Broglie's hypothesis: particles can have wave properties
+𝜆 = ℎ 𝑝 • 𝑝: particle kinetic energy • 𝜆: wavelength of the matter wave
+𝑃 𝐫, 𝑡 d𝐫 = 𝜓 𝐫, 𝑡 2d𝐫
+• Wave: a type of field describing something that can vary 
+over an extended region, described by amplitude 𝐴 𝐫, 𝑡  
+• There is no deterministic trajectory of wave, but only a 
+probability amplitude 𝜓 𝐫, 𝑡
+• The probability that a particle is detected in a small 
+region d𝐫 around 𝐫 at time 𝑡:
+Electron 
+Gun
+Detector
+Electron
+Beam
+𝑃 𝐫, 𝑡
+https://en.wikipedia.org/wiki/Double-slit_experiment
+
+===== PAGE 11 =====
+11
+Interference
+• Interference: we use 𝜓 𝐫, 𝑡 2 instead of 𝜓 𝐫, 𝑡  because this form can introduce superposition of waves, or 
+interference that detected in experiments
+• Wave for electron 1 and 2: 𝜓1 𝐫, 𝑡 , 𝜓2 𝐫, 𝑡
+• Sum of wave: 𝜓1 𝐫, 𝑡 + 𝜓2 𝐫, 𝑡
+Naïve probability: 𝑃 𝐫, 𝑡 = 𝜓1 𝐫, 𝑡 + 𝜓2 𝐫, 𝑡
+Amplitude probability:
+𝑃 𝐫, 𝑡 = 𝜓1 𝐫, 𝑡 + 𝜓2 𝐫, 𝑡 2
+= 𝑃1 𝐫, 𝑡 + 𝑃2 𝐫, 𝑡 + 2Re 𝜓1 𝐫, 𝑡 ∗𝜓2 𝐫, 𝑡
+Interference term
+= 𝑃1 𝐫, 𝑡 + 𝑃2 𝐫, 𝑡
+= 𝜓1 𝐫, 𝑡 2 + 𝜓2 𝐫, 𝑡 2 + 2Re 𝜓1 𝐫, 𝑡 ∗𝜓2 𝐫, 𝑡
+https://en.wikipedia.org/wiki/Wave_interference
+
+===== PAGE 12 =====
+12
+Double-Slit Experiment
+• Interference from individual electrons: when an electron pass a double-slit, it seems that it 
+“simultaneously” passes the two slits and interference occurs between the 2 wave
+Electron 
+Gun
+Detector
+Electron
+Beam
+Electron 
+Gun
+Detector
+Electron
+Beam
+𝑃1 𝐫, 𝑡 + 𝑃2 𝐫, 𝑡
++2Re 𝜓1 𝐫, 𝑡 ∗𝜓2 𝐫, 𝑡
+𝑃1 𝐫, 𝑡
+https://en.wikipedia.org/wiki/Double-slit_experiment
+
+===== PAGE 13 =====
+13
+Wave-Particle Duality: Particle
+• Feymann: assumes that a particle it moving in many paths simultaneously. Each path has a probability
+• Particle: when the probability of one path (classic trajectory) is much higher than others
+• The wave property will dominate when the spatial scaling in close to its de Brogie wavelength
+𝑃c 𝐫, 𝑡 ≫ ohter 𝑃 𝐫, 𝑡 Detector DetectorAll 𝑃 𝐫, 𝑡 are 
+close to others
+https://en.wikipedia.org/wiki/Electron_gun
+Particle Wave
+𝜆 = ℎ 𝑝
+
+===== PAGE 14 =====
+14
+Basic Postulates
+• By summarizing many experimental results and theoretical works, quantum mechanics is a theory based on 
+postulates
+• Postulates are NOT derived. We admit them when using quantum mechanics
+• Postulate 1: The state of the system is described by a wave function 𝝍 𝐫, 𝒕
+• Postulate 2: The mechanical quantities that describe the particle are represented by linear operator
+• Postulate 3: The time-evolution of the wave function is given by the Schrödinger equation
+• Postulate 4: The result of a single measurement of a mechanical quantity can be only an eigenvalue of its 
+operator
+• Postulate 5: An elementary particle has an internal angular momentum
+• Postulate 6: The wave function for many identical particles is symmetric for bosons and anti-symmetric 
+for fermions
+
+===== PAGE 15 =====
+15
+Postulate 1: System State
+• Postulate 1: The state of the system is described by a wave function 𝝍 𝐫, 𝒕
+• A particle does NOT move in a deterministic trajectory. Its position can only be described with a probability, which 
+is computed from probability amplitude, or wave function
+H e
+Classic hydrogen atom
+HH e
+Quantum hydrogen atom
+𝐫 𝑡 = 𝑟0 cos 𝜔𝑡 , 𝑟0 sin 𝜔𝑡 , 0 𝑃 𝐫, 𝑡 d𝐫 = 𝜓 𝐫, 𝑡 𝟐d𝐫
+𝜓 𝐫, 𝑡 = 1 𝜋 exp −𝑟
+Example: the probability density of finding 
+the electron at position 1,2,3  is:
+𝑟 = 𝑥2 + 𝑦2 + 𝑧2
+𝑃 𝐫, 𝑡 = 1 𝜋 exp − 12 + 22 + 32
+2
+= 5.7 × 10−5
+
+===== PAGE 16 =====
+16
+Postulate 1: System State
+• Postulate 1: The state of the system is described by a wave function 𝝍 𝐫, 𝒕
+• A valid wave function is square integrable:
+න 𝜓 𝐫, 𝑡 2d𝐫 = 𝐴 < ∞
+• In this case, any wave function can be normalized:
+𝜓 𝐫, 𝑡 → 1
+𝐴
+𝜓 𝐫, 𝑡 න 𝜓 𝐫, 𝑡 2d𝐫 = 1
+• For many-particles, the normalization is a multi-integral:
+න 𝜓 𝐫1, 𝐫𝟐, ⋯ , 𝐫𝑛, 𝑡 2d𝐫1d𝐫2 ⋯ d𝐫𝑛 = 𝐴 < ∞
+
+===== PAGE 17 =====
+17
+Postulate 2: Physical Observables
+• Postulate 2: The mechanical quantities that describe the particle are represented by linear operator
+Observable Classic Quantum
+position 𝐫 ො𝐫 = 𝐫
+momentum 𝐩 = 𝑚𝐯 ෝ𝒑 = −iℏ∇
+Angular 
+momentum
+𝐥 = 𝐫 × 𝐩 መ𝒍 = 𝐫 × −iℏ∇
+Total energy/ 
+Hamiltonian 𝐸 = 𝒑𝟐 2𝑚 + 𝑉 𝐫 ෡𝐻 = − ℏ𝟐 2𝑚 ∇2 + 𝑉 𝐫
+• Operator: a map that transforms a wave function to 
+another wave function
+መ𝐴𝜓 = 𝜙
+ℏ = ℎ 2𝜋 ∇= 𝜕 𝜕𝑥 , 𝜕 𝜕𝑦 , 𝜕 𝜕𝑧
+Example: the 𝑥-component of momentum 
+operator on hydrogen atom wave function:
+Ƹ𝑝𝑥𝜓 𝐫, 𝑡 = −𝑖ℏ 𝜕 𝜕𝑥 1 𝜋 exp −𝑟
+= 𝑖ℏ 1 𝜋 exp −𝑟 𝑟 𝑥
+
+===== PAGE 18 =====
+18
+Postulate 2: Physical Observables
+• Postulate 2: The mechanical quantities that describe the particle are represented by linear operator
+• Dirac notation: a way to simplify quantum 
+mechanical calculations
+Observable Analytic Dirac Notation
+Wave function 𝜓 𝐫 ȁ ۧ𝜓
+Complex 
+conjugate
+𝜓 𝐫 ∗ ۦ ȁ𝜓
+Inner product
+න 𝜙 𝐫 ∗𝜓 𝐫 d𝐫 𝜙 𝜓
+Matrix element 
+of operator න 𝜙 𝐫 ∗ መ𝐴𝜓 𝐫 d𝐫 𝜙 መ𝐴 𝜓
+• An operator is Hermitian, if
+න 𝜙 𝐫 ∗ መ𝐴𝜓 𝐫 d𝐫 = න መ𝐴𝜙 𝐫 ∗ 𝜓 𝐫 d𝐫
+• Or in Dirac notation:
+𝜙 መ𝐴 𝜓 = መ𝐴𝜙 𝜓
+
+===== PAGE 19 =====
+19
+Postulate 2: Physical Observables
+• Postulate 2: The mechanical quantities that describe the particle are represented by linear operator
+Example: momentum operator is Hermitian
+𝜙 Ƹ𝑝𝑥 𝜓 = න 𝜙 𝐫 ∗ −𝑖ℏ 𝜕 𝜕𝑥 𝜓 𝐫 d𝑥 = න 𝜙∗ −𝑖ℏ d𝜓 = −𝑖ℏ 𝜙∗𝜓 ቚ −∞ +∞ − න 𝜓 −𝑖ℏ d𝜙∗
+= න 𝜓 𝑖ℏ 𝜕 𝜕𝑥 𝜙∗d𝑥 = න 𝜓 −𝑖ℏ 𝜕 𝜕𝑥 𝜙 ∗ d𝑥 = Ƹ𝑝𝑥𝜙 𝜓
+Proof.
+
+===== PAGE 20 =====
+20
+Postulate 3: Equation of Motion
+• Postulate 3:  The time-evolution of the wave function is given by the Schrödinger equation
+𝑖ℏ 𝜕 𝜕𝑡 𝜓 𝐫, 𝑡 = ෡𝐻𝜓 𝐫, 𝑡
+෡𝐻 = − ℏ𝟐
+2𝑚 ∇2 + 𝑉 𝐫
+• In this course, we only consider time-independent Schrödinger equation:
+෡𝐻𝜓 𝐫 = 𝐸𝜓 𝐫
+• ෡𝐻: The Hamiltonian operator, the sum of kinetic and potential energy operator
+• 𝐸: The energy, or the eigenvalue of the Hamiltonian operator
+
+===== PAGE 21 =====
+21
+Postulate 3: Equation of Motion
+• Postulate 3:  The time-evolution of the wave function is given by the Schrödinger equation
+• For a molecule, containing 𝑁 nuclei and 𝑛 electrons:
+෡𝐻 = ෍
+𝐴=1
+𝑁
+− ℏ2
+2𝑀𝐴
+∇𝐴 2 + ෍
+𝑖=1
+𝑛
+− ℏ2
+2𝑚e
+∇𝑖 2 + ෍
+𝑖=1
+𝑛
+෍
+𝐴=1
+𝑁
+𝑍𝐴 −𝑒
+𝑟𝑖𝐴
++ ෍
+𝑖=1
+𝑛
+෍
+𝑗<𝑖
+𝑒2
+𝑟𝑖𝑗
++ ෍
+𝑖=1
+𝑁
+෍
+𝑗<𝑖
+𝑍𝐴𝑍𝐵
+𝑟𝐴𝐵
+H
+e
+Li
+e
+e
+e
+• Term 1: Kinetic energy of nuclei
+• Term 2: Kinetic energy of electrons
+• Term 3: Attraction potential between electrons and nuclei
+• Term 4: Repulsion potential between electrons
+• Term 5: Repulsion potential between nuclei
+
+===== PAGE 22 =====
+22
+Postulate 4: Observables and Measurement
+• Postulate 4:  The result of a single measurement of a mechanical quantity can be only an eigenvalue of its 
+operator
+• For an operator መ𝐴, its eigenvalues 𝑎𝑛 and eigenstates 𝜙𝑛 is defined as
+መ𝐴𝜙𝑛 = 𝑎𝑛𝜙𝑛
+• Theorem: For a Hermitian operator መ𝐴, its eigenvalues must be real
+• For every physical observables, there must be a Hermitian operator
+• Postulate: for a single measurement, the observable must be an eigenvalue of this operator
+𝜙𝑛 𝜙𝑚 = 𝛿𝑛𝑚 Orthonormalization condition
+
+===== PAGE 23 =====
+23
+Postulate 4: Observables and Measurement
+• Postulate 4:  The result of a single measurement of a mechanical quantity can be only an eigenvalue of its 
+operator
+• An operator መ𝐴 may have one, or finite, or infinite number of eigenvalues 𝑎𝑛 and eigenstates 𝜙𝑛 is defined as
+• If several different states have the same eigenvalue, they are called degenerate
+Example: Orbital angular momentum operator መ𝒍 = 𝐫 × −iℏ∇  has an infinite number of eigenvalues
+By solving መ𝒍2𝜓 = 𝑎2𝜓, we get
+• Eigenvalues: 𝑎 = 𝑙 𝑙 + 1 ℏ, 𝑙 = 0,1,2, ⋯
+• Eigenstate: for each 𝑙 𝑙 + 1 ℏ, there are 2𝑙 + 1 
+degenerate states 𝜓𝑙𝑚, 𝑚 = −𝑙, −𝑙 + 1, ⋯ , 𝑙 − 1, 𝑙 0,0
+1, −1 1,0 1,1
+2,0 2,1 2,22, −12, −2
+𝑎𝑙 = 0ℏ
+𝑎𝑙 = 2ℏ
+𝑎𝑙 = 6ℏ
+
+===== PAGE 24 =====
+24
+Postulate 4: Observables and Measurement
+• Postulate 4:  The result of a single measurement of a mechanical quantity can be only an eigenvalue of its 
+operator
+Example: 
+• The energy of a hydrogen atom is 
+an observable 
+• The corresponding operator is the 
+Hamiltonian operator ෡𝐻 which is 
+Hermitian
+• Solving ෡𝐻𝜓𝑛 = 𝐸𝑛𝜓𝑛 
+• Although we do NOT know what 
+state the hydrogen atom is, the 
+measurement of its energy must 
+be one of 𝐸𝑛
+HH e 𝐸0
+Measure
+HH e 𝐸2
+Measure
+HH e Not any of 𝐸𝑛
+Measure
+
+===== PAGE 25 =====
+25
+Postulate 4: Observables and Measurement
+• Postulate 4:  The result of a single measurement of a mechanical quantity can be only an eigenvalue of its 
+operator
+• A state can be in a superposed state, which is a linear combination of eigenstates:
+𝜙 = ෍
+𝑛
+𝑐𝑛𝜙𝑛
+• When measuring this system, the probability of getting 𝑎𝑛 is 𝑐𝑛 2
+HH e HH e
+HH e 𝐸0 (𝐸2) with a probability of 𝑐0 2 ( 𝑐2 2)
+Measure
+𝑐0 +𝑐2
+
+===== PAGE 26 =====
+26
+Postulate 4: Observables and Measurement
+• Postulate 4:  The result of a single measurement of a mechanical quantity can be only an eigenvalue of its 
+operator
+• Hypothesis: no matter what state the system was in, after measurement, the system will collapse to that eigenstate
+HH eHH e 𝐸0
+Measure
+𝐸0
+Measure
+Collapse
+• This is one of the strangest aspect of quantum mechanics!
+
+===== PAGE 27 =====
+27
+Postulate 4: Observables and Measurement
+• Postulate 4:  The result of a single measurement of a mechanical quantity can be only an eigenvalue of its 
+operator
+• Schrödinger’s cat: a cat is in a superposed state, we do NOT know it is alive or dead until we open the box
+The bottle of toxicity is 
+controlled by a radiated 
+material, which is a 
+superposition state of 50% 
+open and 50% close
+50% alive
+50% dead
+• So, what is                          ?
+• The cat is in a superposed state
+• What is a superposed state?
+• I do NOT know
+
+===== PAGE 28 =====
+28
+Postulate 4: Observables and Measurement
+• Postulate 4:  The result of a single measurement of a mechanical quantity can be only an eigenvalue of its 
+operator
+• Expectation of observables: 𝐴 = 𝜙 መ𝐴 𝜙
+• If 𝜙 is an eigenstate 𝜙𝑛:
+• If 𝜙 is a superposed state 𝜙 = σ𝑛 𝑐𝑛𝜙𝑛:
+𝐴 = 𝑎𝑛
+𝐴 = ෍
+𝑛
+𝑐𝑛 2 𝑎𝑛
+• For an operator, we define the variance of measurement:
+Δ𝐴2 = 𝜙 መ𝐴 − 𝐴 2 𝜙
+H
+𝐴
+Δ𝐴2
+
+===== PAGE 29 =====
+29
+Postulate 4: Observables and Measurement
+• Postulate 4:  The result of a single measurement of a mechanical quantity can be only an eigenvalue of its 
+operator
+• Commutator: መ𝐴, ෠𝐵 = መ𝐴 ෠𝐵 − ෠𝐵 መ𝐴
+Example: The 𝑥-component of coordinate and 𝑦-
+component of momentum operator commute
+ො𝑥, Ƹ𝑝𝑦 𝑓 = −𝑖ℏ 𝑥 𝜕𝑓 𝜕𝑦 − 𝜕 𝜕𝑦 𝑥𝑓 = 0
+Example: The 𝑥-component of coordinate and 𝑥-
+component of momentum operator does NOT commute
+ො𝑥, Ƹ𝑝𝑥 𝑓 = −𝑖ℏ 𝑥 𝜕𝑓 𝜕𝑥 − 𝜕 𝜕𝑥 𝑥𝑓
+= −𝑖ℏ 𝑥 𝜕𝑓 𝜕𝑥 − 𝑓 − 𝑥 𝜕𝑓 𝜕𝑥 = 𝑖ℏ𝑓
+ො𝑥, Ƹ𝑝𝑦 = 0 ො𝑥, Ƹ𝑝𝑥 = 𝑖ℏ
+Proof: Proof:
+
+===== PAGE 30 =====
+30
+Postulate 4: Observables and Measurement
+• Postulate 4:  The result of a single measurement of a mechanical quantity can be only an eigenvalue of its 
+operator
+• For two operators, we have Cauchy inequality:
+Δ𝐴Δ𝐵 ≥ 1 2 𝜙 መ𝐴, ෠𝐵 𝜙
+Δ𝑥Δ𝑝𝑥 ≥ ℏ 2
+• Let Δ መ𝐴 = ො𝑥, Δ ෠𝐵 = Ƹ𝑝𝑥, we get Heisenberg uncertainty principle:
+• When Δ𝑥 → 0, Δ𝑝𝑥 → ∞
+• This means that we can NEVER 
+measure position and momentum of 
+a particle accurately simultaneously!
+Δ𝑥 ≈ 0
+Electron
+Beam
+Δ𝑝 → ∞
+
+===== PAGE 31 =====
+31
+Postulate 4: Observables and Measurement
+• Postulate 4:  The result of a single measurement of a mechanical quantity can be only an eigenvalue of its 
+operator
+• If መ𝐴, ෠𝐵 = 0, it is possible to measure the quantity A and B accurately simultaneously:
+• For operators መ𝐴, ෠𝐵, if መ𝐴, ෠𝐵 = 0, then they have common eigenstates:
+Δ𝐴Δ𝐵 ≥ 0
+መ𝐴𝜙𝑛 = 𝑎𝑛𝜙𝑛
+෠𝐵𝜙𝑛 =
+𝑏𝑛𝜙𝑛, 𝜙𝑛 is non−degenerate
+𝑏𝑛 ෍ 𝑐𝑖 𝜙𝑛𝑖, 𝜙𝑛𝑖 is degeneratge
+Example: መ𝒍2, መ𝑙𝑧 = 0, so they have common eigenstates:
+መ𝒍2𝜓𝑙𝑚 = 𝑙 𝑙 + 1 ℏ2𝜓𝑙𝑚
+መ𝑙𝑧𝜓𝑙𝑚 = 𝑚ℏ𝜓𝑙𝑚
+Example: መ𝑙𝑥, መ𝑙𝑧 ≠ 0, so they do not have common 
+eigenstates:
+መ𝑙𝑧𝜓𝑙𝑚 = 𝑚ℏ𝜓𝑙𝑚
+መ𝑙𝑥𝜓𝑙𝑚 ≠ 𝑎𝜓𝑙𝑚
+
+===== PAGE 32 =====
+32
+Postulate 5: Spin
+• Postulate 5: An elementary particle has an internal angular momentum
+• An electron does not only have an orbital angular momentum (due to the motion around the nuclear), but also 
+has an internal angular momentum, which is called spin
+• We do not know what spin is (in this course), but we find that that quantity called spin followed all rules of an 
+angular momentum
+• Electron is spin-1/2 particle. Thus, a spin wave function can be the eigenstate of spin angular momentum operator 
+መ𝑆2 and its 𝑧-component መ𝑆𝑧 simultaneously
+• Its degeneracy, or spin multiplicity, is 2𝑆 + 1. Here, is 2
+መ𝑆2𝜎 𝑠 = 1 2 1 2 + 1 ℏ2𝜎 𝑠
+መ𝑆𝑧𝜎 𝛼 = + 1 2 ℏ𝜎 𝛼 መ𝑆𝑧𝜎 𝛽 = − 1 2 ℏ𝜎 𝛽𝑆 = 1 2
+
+===== PAGE 33 =====
+33
+Postulate 5: Spin
+• Postulate 5: An elementary particle has an internal angular momentum
+• For a molecule of many electrons, their spins can couple
+• For 𝑛 electrons, the maximum spin they can couple is 𝑆 =
+1
+2 𝑛, others are: 𝑆 − 1, 𝑆 − 2, ⋯ , 0 or
+1
+2
+• In all cases, the spin multiplicity is 2𝑆 + 1, where 𝑆𝑧 = −𝑆, −𝑆 + 1, ⋯ , 𝑆 − 1, 𝑆
+Example: 2 electrons can couple to 𝑆 = 1,0
+𝑆 = 1
+𝑆𝑧 = −1,0,1
+𝑆 = 0
+𝑆𝑧 = 0
+Example: 3 electrons can couple to 𝑆 =
+3
+2 ,
+1
+2
+𝑆 = 3 2
+𝑆𝑧 = − 3 2 , − 1 2 , 1 2 , 3 2
+𝑆 = 1 2
+𝑆𝑧 = − 1 2 , 1 2
+Quartet DoubletTriplet Singlet
+
+===== PAGE 34 =====
+34
+Postulate 5: Spin
+• Postulate 5: An elementary particle has an internal angular momentum
+Example: methyl radical CH3
+• It has 9 electrons, 8 of them 
+paired to a closed shell: 𝑆 = 0
+• The last electron 𝑆 =
+1
+2
+• So, methyl radical is doublet
+Example: carbene CH2
+• It has 6 electrons paired to a closed shell and 2 
+unpaired electrons
+• The 2 electrons can couple to 𝑆 = 1,0
+• So, carbene can be either triplet or singlet
+Triplet SingletDoublet
+
+===== PAGE 35 =====
+35
+Postulate 5: Spin
+• Postulate 5: An elementary particle has an internal angular momentum
+• Chemical reactivity depends strongly on the spin multiplicity!
+Singlet
+No 
+change
+Triplet Triplet
+
+===== PAGE 36 =====
+36
+Postulate 6: Pauli Exclusion Principle
+• Postulate 6: The wave function for many identical particles is symmetric for bosons and anti-symmetric for 
+fermions
+• A molecule has many electrons, and the wave function takes the form
+𝜓 𝐱1, 𝐱2 ⋯ , 𝐱𝑛
+𝜓 𝐱1, 𝐱2, ⋯ , 𝐱𝑛 2 = 𝜓 𝐱2, 𝐱1, ⋯ , 𝐱𝑛 2
+• Electrons are identical, so exchange of indices should NOT change the observables:
+• This gives
+𝜓 𝐱1, 𝐱2, ⋯ , 𝐱𝑛 = 𝑒𝑖𝜃𝜓 𝐱2, 𝐱1, ⋯ , 𝐱𝑛
+• Spin-1/2 electrons are called fermions, and experiments suggest that for fermions, the wave function is 
+anti-symmetric:
+𝜓 𝐱1, 𝐱2, ⋯ , 𝐱𝑛 = −𝜓 𝐱2, 𝐱1, ⋯ , 𝐱𝑛
+𝜃 ∈ ℝ
+
+===== PAGE 37 =====
+37
+Postulate 6: Pauli Exclusion Principle
+• Postulate 6: The wave function for many identical particles is symmetric for bosons and anti-symmetric for 
+fermions
+• Pauli exclusion principle: no two identical fermions can 
+occupy the same quantum state simultaneously
+• This is fundamental for electronic 
+structure of atoms and molecules
+• Aufbau principle: electrons are occupied 
+from low to high energy orbitals while 
+satisfying Pauli exclusion principle
+𝜓 𝐱1, 𝐱2 = 𝐱1, ⋯ , 𝐱𝑛 = 0
+1s
+2s
+2p
+3s
+3p
+4s
+4p
+3d
+5s
+5p
+4d
+6s
+4f
+5d
+6p
+7s
+5f
+
+===== PAGE 38 =====
+Quantum Chemistry
+
+===== PAGE 39 =====
+39
+Quantum Chemistry
+• Quantum chemistry: Application of quantum mechanics in chemistry
+• Born-Oppenheimer approximation: since nuclei are much heavier than electrons, we can consider only electronic 
+coordinates in wave functions. The nuclei are considered as parameters:
+෡𝐻 = ෍
+𝑖=1
+𝑛
+− 1 2 ∇𝑖 2 + ෍
+𝑖=1
+𝑛
+෍
+𝐴=1
+𝑁
+− 𝑍𝐴
+𝑟𝑖𝐴
++ ෍
+𝑖=1
+𝑛
+෍
+𝑗<𝑖
+1
+𝑟𝑖𝑗
++ ෍
+𝑖=1
+𝑁
+෍
+𝑗<𝑖
+𝑍𝐴𝑍𝐵
+𝑅𝐴𝐵
+෡𝐻 Born−Oppenheimer approximation
+• In this formular, we also apply atomic unit: ℏ = 1; 𝑒 = 1; 𝑚e = 1
+𝑟𝐴𝐵 → 𝑅𝐴𝐵 Fixed nucleic coordinates  
+(NOT variables)
+• In atomic unit: 1. Length: 1 Bohr = 0.529177249 Å
+2. Energy: 1 Hartree = 627.5 kcal/mol
+
+===== PAGE 40 =====
+40
+Quantum Chemistry
+• The central task of quantum chemistry: solving time-independent Schrödinger equation under Born-Oppenheimer 
+approximation:
+෡𝐻 = ෍
+𝑖=1
+𝑛
+− 1 2 ∇𝑖 2 + ෍
+𝑖=1
+𝑛
+෍
+𝐴=1
+𝑁
+− 𝑍𝐴
+𝑟𝑖𝐴
++ ෍
+𝑖=1
+𝑛
+෍
+𝑗<𝑖
+1
+𝑟𝑖𝑗
++ ෍
+𝑖=1
+𝑁
+෍
+𝑗<𝑖
+𝑍𝐴𝑍𝐵
+𝑅𝐴𝐵
+෡𝐻𝜓 = 𝐸𝜓
+• Of course, there are other types of tasks, but in this course, we only consider the first one
+1. Time-independent Schrödinger equation
+2. Time-dependent Schrödinger equation
+3. Dirac equation
+4. Beyond Born-Oppenheimer approximation
+5. …
+
+===== PAGE 41 =====
+41
+Quantum Chemistry Software
+• Solving Schrödinger equation for ෡𝐻𝜓 = 𝐸𝜓 molecules is very difficult and impossible manually
+• A lot of quantum chemistry software have been developed, so people can use them as a black-box to study their own 
+problems without being an expert in theoretical chemistry
+Molecule 
+structure 
+and task
+Results Interpreting experiments
+• Theoretical chemistry
+• Numeric methods
+• Software engineering
+
+===== PAGE 42 =====
+42
+Quantum Chemistry Software
+• Solving Schrödinger equation
+1. Gaussian
+2. ORCA
+3. Qbics
+4. NWChem
+5. ADF
+6. Psi4
+7. MOPAC
+8. Dalton
+9. GAMESS (US)
+10. GAMESS (UK)
+11. Molpro
+12. OpenMolcas
+13. DFTB+
+14. Jaguar
+15. CFOUR
+16. TURBOMOLE
+17. ACES II
+• Molecular building and visualization
+1. GaussView
+2. VMD
+3. Qbics-MolStar
+4. PyMOL
+5. Chimera
+6. Avogadro
+7. MOE Yasara
+8. Swiss-PdbViewer
+9. Jmol
+10. Chem3D
+11. Maestro
+12. Vina
+
+===== PAGE 43 =====
+43
+Gaussian
+Nobel Prize in Chemistry 1998
+John A. Pople
+"for his development of computational 
+methods in quantum chemistry"
+https://www.nobelprize.org/prizes/chemistry/1998/summary/
+Gaussian
+• The first quantum chemical software
+• Very friendly to non-experts
+• Stable and robust
+• The first software that makes people aware of the 
+importance of quantum chemistry 
+• It was developed in the darkest era of theoretical 
+chemistry
+
+===== PAGE 44 =====
+44
+Qbics and Qbics-MolStar
+Developed by our team
+Qbics
+• A QM/MM quantum chemistry software
+• Freely available: https://qbics.info 
+• Powerful for TSO, EDA, QM/MM, etc.
+Qbics-MolStar
+• A visualization and building system for chemistry
+• Online: https://molstar.szbl.ac.cn/viewer/
+• Powerful and AI-assisted
+
+===== PAGE 45 =====
+45
+Exercise: Building a Molecule
+Qbics-MolStar
+• Online: https://molstar.szbl.ac.cn/viewer/
+
+===== PAGE 46 =====
+Basis Sets
+
+===== PAGE 47 =====
+47
+Molecular Wave Function
+• Schrödinger equation for the molecule is a many-electron problem:
+𝜓(𝐱1, ⋯ , 𝐱𝑛) Wave function containing 𝑛 electrons
+• Except for a few cases, Schrödinger equation for many-electron problems are unsolvable in analytic form.
+• Single-electron approximation: assume electrons are moving independently in its orbital:
+𝜓 𝐱1, ⋯ , 𝐱𝑛 = 𝐶𝜙1 𝐱1 ⋯ 𝜙𝑛 𝐱𝑛
+Wave function is written in product of 
+𝑛 single electron orbitalHartree product:
+𝜙𝑘 𝐱𝑘 Wave function for electron 𝑘Molecular orbital (MO):
+• Hartree product do NOT satisfy Pauli-exclusion principle!
+𝜓 𝐱1, 𝐱2, ⋯ , 𝐱𝑛 ≠ −𝜓 𝐱2, 𝐱1, ⋯ , 𝐱𝑛
+
+===== PAGE 48 =====
+48
+Molecular Wave Function
+• Slater determinant: an anti-symmetric many-electron wave functional form (assume MOs are orthogonal):
+𝜓 𝐱1, ⋯ , 𝐱𝑛 = 1 𝑛!
+𝜙1 𝐱1 𝜙1 𝐱2 ⋯ 𝜙1 𝐱𝑛
+𝜙2 𝐱1 𝜙2 𝐱2 ⋯ 𝜙2 𝐱𝑛
+⋮ ⋮ ⋱ ⋮
+𝜙𝑛 𝐱1 𝜙𝑛 𝐱2 ⋯ 𝜙𝑛 𝐱𝑛
+≡ ȁ ۧ𝜙1𝜙2 ⋯ 𝜙𝑛
+• Slater determinants satisfy Pauli exclusion principle: 
+1. It is anti-symmetric with respect to the exchange of 2 electrons
+2. It vanishes when more than 1 electrons occupy the same orbital
+𝜓 𝐱1, 𝐱2, ⋯ , 𝐱𝑛 = −𝜓 𝐱2, 𝐱1, ⋯ , 𝐱𝑛
+𝜓 𝐱1, ⋯ , 𝐱𝑛 = 1 𝑛!
+𝜙1 𝐱1 𝜙1 𝐱2 ⋯ 𝜙1 𝐱𝑛
+𝜙1 𝐱1 𝜙1 𝐱2 ⋯ 𝜙1 𝐱𝑛
+⋮ ⋮ ⋱ ⋮
+𝜙𝑛 𝐱1 𝜙𝑛 𝐱2 ⋯ 𝜙𝑛 𝐱𝑛
+= 0
+
+===== PAGE 49 =====
+49
+Molecular Orbital
+• With a Slater determinant, we only say electrons occupy 𝜙1, ⋯ , 𝜙𝑛, we do NOT say which electron occupies 
+a specific MO. All electrons are equivalent.
+• Molecular orbital: spatial + spin part
+𝜙 𝐱 = 𝜙 𝐫 𝜎 𝑠
+Spatial 
+coordinate
+Spin 
+coordinate
+• Two MOs are the same when both the spatial and spin part are identical:
+𝜙 𝐫 𝛼 𝑠 ≠ 𝜙 𝐫 𝛽 𝑠
+• It is reasonable to assume that a molecule contains pair of MOs sharing the same spatial part but alpha 
+and beta spin:
+𝜙1 𝐫 𝛼 𝑠 , 𝜙1 𝐫 𝛽 𝑠 , 𝜙2 𝐫 𝛼 𝑠 , 𝜙2 𝐫 𝛽 𝑠 , ⋯
+
+===== PAGE 50 =====
+50
+Molecular Orbital
+• So, it is OK to say that two electrons with the opposite spin can occupy the same spatial orbital:
+𝜓 𝐱1, ⋯ , 𝐱𝑛 = 1 𝑛!
+𝜙1 𝐫1 𝛼 𝑠1 𝜙1 𝐫2 𝛼 𝑠2 ⋯ 𝜙1 𝐫𝑛 𝛼 𝑠𝑛
+𝜙1 𝐫1 𝛽 𝑠1 𝜙1 𝐫2 𝛽 𝑠2 ⋯ 𝜙1 𝐱𝑛 𝛽 𝑠𝑛
+⋮ ⋮ ⋱ ⋮
+𝜙𝑛 𝐱1 𝜙𝑛 𝐱2 ⋯ 𝜙𝑛 𝐱𝑛
+≠ 0
+• Pauli exclusion principle again:
+1. In a molecule, each MO (spatial + spin) can be occupied by a single electron
+2. But each spatial MO can be occupied by two electrons with the opposite spin
+𝜙 𝐫
+
+===== PAGE 51 =====
+51
+Water Molecular Orbitals
+• Example: H2O, 10 electrons (5 alpha electrons and 5 beta electrons)
+1s orbital of oxygen OH bonds electron long pair of oxygen
+• Each spatial MO can occupy 1 alpha and 1 beta electron
+• Blue and red region: represent different phases (+/−)
+
+===== PAGE 52 =====
+52
+Basis Set Expansion
+• Although we have the anti-symmetric wave functional form (Slater determinant), we still do not know what 
+the MO looks like
+• For a molecule, the set of all basis functions 𝜒𝜇  are called basis set
+• In this case, we can transform solving function 𝜙 𝐫  (analytic problem) into solving coefficient 𝐶𝜇 (algebraic problem)
+𝜓 𝐱1, ⋯ , 𝐱𝑛 = 1 𝑛!
+𝜙1 𝐱1 𝜙1 𝐱2 ⋯ 𝜙1 𝐱𝑛
+𝜙2 𝐱1 𝜙2 𝐱2 ⋯ 𝜙2 𝐱𝑛
+⋮ ⋮ ⋱ ⋮
+𝜙𝑛 𝐱1 𝜙𝑛 𝐱2 ⋯ 𝜙𝑛 𝐱𝑛
+𝜙 𝐫 = ?
+• Thus, we expand spatial MO using known functions 𝜒𝜇 𝐫 , called basis functions:
+𝜙 𝐫 = ෍
+𝜇
+𝐶𝜇𝜒𝜇 𝐫
+
+===== PAGE 53 =====
+53
+Gaussian Type Basis Sets
+• Gaussian type orbital (GTO): the most widely-used basis set. Below is the primitive Cartesian GTO:
+𝜒 𝐫 = 𝑁 𝑥 − 𝐴𝑥 𝑙𝑥 𝑦 − 𝐴𝑦 𝑙𝑦 𝑧 − 𝐴𝑧 𝑙𝑧exp −𝛼 𝐫 − 𝐀 2
+• 𝑁: normalization constant
+• 𝐀: position atomic center
+• 𝛼: exponent
+• 𝑙𝑥, 𝑙𝑦, 𝑙𝑧: angular momentum
+• 𝑙 = 𝑙𝑥 + 𝑙𝑦 + 𝑙𝑧: total angular momentum
+• Exponent: describe the radial distribution of electrons
+1. A small 𝛼 indicate a diffusive electron distribution
+2. A large 𝛼 indicate a tight one
+
+===== PAGE 54 =====
+54
+Cartesian GTO
+• Angular momentum: describe the angular distribution of electrons
+• All basis functions with the same 𝐀, 𝛼, 𝑙 is called a shell
+Notation 𝑙 = 𝑙𝑥 + 𝑙𝑦 + 𝑙𝑧 𝑙𝑥, 𝑙𝑦, 𝑙𝑧 #shell
+s 0 0,0,0 1
+p 1 1,0,0 , 0,1,0 , 0,0,1 3
+d 2 2,0,0 , 1,1,0 , 1,0,1 0,2,0 , 0,1,1 , 0,0,2 6
+F 3 3,0,0 , 2,1,0 , ⋯ , 0,0,3 10
+g 4 4,0,0 , 3,1,0 , ⋯ , 0,0,4 15
+• The number of Cartesian basis function in a shell: 𝑁 = 𝑙 + 1 𝑙 + 2 2
+• Cartesian basis function is NOT the s/p/d/f orbitals we usually talk about!
+• Cartesian GTOs are used in integral evaluation
+
+===== PAGE 55 =====
+55
+Spherical GTO
+• In practice, we will transform them into spherical GTOs:
+𝜒 𝐫 = 𝑁 𝑆𝑙𝑚 𝐫 − 𝐀 exp −𝛼 𝐫 − 𝐀 2 linear combination of 𝑥 − 𝐴𝑥 𝑙𝑥 𝑦 − 𝐴𝑦 𝑙𝑦 𝑧 − 𝐴𝑧 𝑙𝑧exp −𝛼 𝐫 − 𝐀 2
+𝑚 = −𝑙, −𝑙 + 1, ⋯ , −1,0,1, ⋯ , 𝑙 − 1, 𝑙
+• Example: Spherical and Cartesian d functions
+𝑆22 𝐫 = 3 2 𝑥2 − 𝑦2
+𝑆21 𝐫 = 3𝑥𝑧
+𝑆2,−2 𝐫 = 3𝑦𝑧
+𝑆2,−1 𝐫 = 3𝑥𝑦
+𝑆20 𝐫 = 1 2 2𝑧2 − 𝑥2 − 𝑦2
+𝐶200 𝐫 = 𝑥2
+𝐶110 𝐫 = 𝑥𝑦
+𝐶101 𝐫 = 𝑥𝑧
+𝐶020 𝐫 = 𝑦2
+𝐶011 𝐫 = 𝑦𝑧
+𝐶002 𝐫 = 𝑧2
+• The number of spherical basis function in a shell: 𝑁 = 2𝑙 + 1
+
+===== PAGE 56 =====
+56
+Contracted GTO
+• In practice, some primitive GTOs of different exponents are further contracted into contracted GTOs:
+𝜒 𝐫 = 𝑁 𝑆𝑙𝑚 𝐫 − 𝐀 ෍
+𝑘=1
+𝐾
+𝐶𝑘exp −𝛼𝑘 𝐫 − 𝐀 2
+• 𝐾: degree of contraction
+• 𝐶𝑘: contraction coefficient
+• In practice, the basis function is this contracted spherical GTOs
+𝜙 𝐫 = ෍
+𝜇
+𝐶𝜇𝜒𝜇 𝐫 contracted spherical GTOs
+• But in programs, they must be evaluated from primitive Cartesian GTOs (transparent to users)
+contracted 
+spherical GTOs
+contracted 
+Cartesian GTOs
+primitive Cartesian 
+GTOs Calculating …
+
+===== PAGE 57 =====
+57
+Multiple-Zeta Functions
+• Naïve Gaussian basis sets: basis functions corresponding to atomic orbitals
+• People have developed several sets of basis functions, which are the de facto standard
+• One atomic orbital can be represented by more than one basis functions. 
+• The more basis functions, the more accurate
+• Example: O, 1s22s22p4
+Basis Set 6-31g 6-311g
+Components 3 s shells
+2 p shells
+4 s shells
+3 p shells
+# basis functions 3×1+2×3 = 9 4×1+3×3=13
+• 6-31g: The core orbital (1s) is represented by 1 basis 
+function (𝐾 = 6)
+• 6-31g: Every valence orbital (2s and 2p) is represented by 
+2 basis functions (double-zeta) (𝐾 = 3,1)
+• 6-311g: Every valence orbital (2s and 2p) is represented by 
+3 basis functions (triple-zeta) (𝐾 = 3,1,1)
+
+===== PAGE 58 =====
+58
+Polarization Functions
+• Naïve Gaussian basis sets are of too low accuracy
+• Polarization functions: the basis functions of angular momenta higher the than the ones in the atom
+• Example: O, 1s22s22p4
+Basis Set 6-311g(d) 6-311g(2d,f)
+Components 4 s shells
+3 p shells
+1 d shells
+4 s shells
+3 p shells
+2 d shells
+1 f shells
+# basis functions 4×1+3×3+1×6=19 4×1+3×3+2×6+1×10=35
+• The more and high angular momentum of the basis functions is, the more accurate
+• And more expensive!
+
+===== PAGE 59 =====
+59
+Polarization Functions
+• Polarization functions take in account the polarization of molecular environment on the atom
+• For hypervalent molecules, polarization functions are highly important
+𝑠 𝐫 = exp −𝑟2 in isolated atom
+𝑠 𝐫 + 𝛿𝑧𝐞𝑧 = exp −𝑟2 + 2𝑧exp −𝑟2 𝛿𝑧 + 1 + 2𝑧2 exp −𝑟2 𝛿𝑧 2 + ⋯
+s p001 s+d002
+SO4 2−S [Ne]3s23p4 [Ne](sp3)43d2
+in molecule
+
+===== PAGE 60 =====
+60
+Diffusive Functions
+• Diffusive functions: the basis functions with small exponents
+• They are needed when one has to accurately consider the electron distribution far away from the molecule
+• Example: O, 1s22s22p4
+Basis Set 6-311+g(d)
+Components 4+1 s shells
+3+1 p shells
+1 d shells
+# basis functions 5×1+4×3+1×6=23
+• They are expensive, and sometimes make the calculation difficult to converge
+𝛼 = 0.0845
+
+===== PAGE 61 =====
+61
+Diffusive Functions
+• In the following cases, diffusive functions must be used:
+1. Anions: the electron may stay far away from the molecule (loosely bound)
+2. Molecular properties: subtle response must be considered
+3. Excited states: electron distribution may change a lot
+4. Noncovalent interactions: electron distribution far away from molecules are essential
+Hydrated electron 
+H2O −
+Halogen bond in 
+HCN (GeH3F)
+
+===== PAGE 62 =====
+62
+Commonly Used GTOs
+• A lot of basis sets have been developed
+Pople’s basis set Karsruhe basis set Correlation-consistent 
+basis set
+6-31g
+6-31g(d)
+6-31+g(d)
+6-311g
+6-311g(d)
+6-311+g(d)
+6-311g(d,p)
+6-311+g(d,p)
+6-311g(2d,f)
+…
+def2-SVP
+def2-TZVP
+def2-QZVP
+def2-SVPD
+def2-TZVPD
+def2-QZVPD
+…
+cc-pVDZ
+cc-pVTZ
+cc-pVQZ
+aug-cc-pVDZ
+aug-cc-pVTZ
+aug-cc-pVQZ
+• Multi-zeta: 311, D/T/Q
+• Polarization: (d), (d,p), D/T/Q
+• Diffusive: +, D, aug-
+
+===== PAGE 63 =====
+63
+Commonly Used GTOs
+• Quantum chemistry programs have pre-distributed basis sets
+• Or, download them from the basis set database: https://www.basissetexchange.org/
+
+===== PAGE 64 =====
+64
+Complete Basis Set
+• The more basis functions we have, the more accurate results we get
+• And more expensive
+• Complete basis set (CBS): the result reaches limit of infinite number of basis functions
+CBS6Z5ZQZTZDZ
+
+===== PAGE 65 =====
+65
+Other Types of Basis Sets
+• Slater type orbital (STO): satisfies cusp condition, yet difficult in integral evaluation
+𝜒 𝐫 = 𝑆𝑙𝑚 exp 𝑖𝐤 ⋅ 𝐫 − 𝐀
+• Plane wave orbital: highly important in periodic systems
+𝜒 𝐫 = 𝑁𝑆𝑙𝑚 exp −𝛼 𝐫 − 𝐀
+• Numeric orbital: discrete table of values
+
+===== PAGE 66 =====
+Ab Initio Methods
+
+===== PAGE 67 =====
+67
+Ab Initio Methods
+• Ab initio: Solving problems completely from 
+fundamental physical principles without any 
+empirical or phenomenological parameters
+• Also known as first-principles in material sciences
+☺ Reliable: As long as physics is reliable
+☺ Robust: Can be applied to any systems and any 
+processes
+☺ Extensible: Can be systematically improved
+ Very expensive!
+Empirical formular: fit from experiments
+𝑣𝑛 = 𝑅H 1 − 1 𝑛2
+Ab initio: Solving Schrödinger equation
+𝑣𝑛 = 𝑚ee4 2 4𝜋𝜖0 2ℏ2ℎ𝑐 1 − 1 𝑛2
+Lyman series of Hydrogen Atom
+
+===== PAGE 68 =====
+68
+• Variational principle: For the energy functional
+If 𝜓 is the stationary point of the energy functional
+Then it is the solution of time-independent Schrödinger equation
+• The ground state energy of the Schrödinger equation represent the lower bound of the energy functional
+Variational Principle
+෡𝐻𝜓 = 𝐸𝜓
+𝐸 𝜓 = 𝜓 ෡𝐻 𝜓 𝜓 𝜓
+𝛿𝐸 𝜓 = 0
+𝐸 𝜓 ≤ 𝐸 𝜙
+• 𝜓 meets ෡𝐻𝜓 = 𝐸𝜓
+• 𝜙 is an arbitrary wave function
+
+===== PAGE 69 =====
+69
+• Hartree-Fock theory (HF): the wave function is approximated by a single Slater determinant
+• By optimizing energy with respect to variations of the MOs, We get Fock equations for single electron orbitals:
+Hartree-Fock Theory: Fock Equation
+𝜓 𝐱1, ⋯ , 𝐱𝑛 = 1 𝑛!
+𝜙1 𝐱1 𝜙1 𝐱2 ⋯ 𝜙1 𝐱𝑛
+𝜙2 𝐱1 𝜙2 𝐱2 ⋯ 𝜙2 𝐱𝑛
+⋮ ⋮ ⋱ ⋮
+𝜙𝑛 𝐱1 𝜙𝑛 𝐱2 ⋯ 𝜙𝑛 𝐱𝑛
+≡ ȁ ۧ𝜙1𝜙2 ⋯ 𝜙𝑛
+෠𝐹𝜙𝑖 = 𝜖𝑖𝜙𝑖
+• ෠𝐹: Fock operator. Effective operator for one-electron wave functions
+• 𝜖𝑖: The orbital energy for 𝜙𝑖
+𝛿𝐸 𝜓 = 0
+• Total energy of the molecule: 𝐸 = 𝜓 ෡𝐻 𝜓
+• Warning: total energy is not the sum of orbital energies: 𝐸 ≠ ෍
+𝑖=1
+𝑛
+𝜖𝑖
+
+===== PAGE 70 =====
+70
+• By invoking basis function expansion of MOs, we get a matrix equation (Roothaan-Hall equation):
+Hartree-Fock Theory: Roothaan-Hall Equation
+𝐅 𝐂 𝐂 = 𝐒𝐂𝛜
+𝛿𝐸 𝜓 = 0
+𝜙𝑝 𝐫 = ෍
+𝜇
+𝐶𝜇𝑝𝜒𝜇 𝐫
+• This is the practical equation to apply HF theory
+• Restricted HF (RHF): alpha and beta spatial orbital are forced to be identical
+• Unrestricted HF (UHF): alpha and beta spatial orbital are not forced to be identical
+• 𝐅: Fock matrix, depending on 𝐂
+• 𝐂: MO coefficient matrix
+• 𝐒: overlap matrix
+• 𝛜: orbital energies
+RHF UHF
+
+===== PAGE 71 =====
+71
+• In HF, each electron in moving in the mean field generated by remaining 
+electrons, the equation has to be solved as the field and motion reach self 
+consistent. Thus, this is also called self-consistent field (SCF) method
+• If the number of basis functions is 𝑁, then
+Hartree-Fock Theory: Self-Consistent Field
+𝐅 𝐂 𝐂 = 𝐒𝐂𝛜
+Field by 
+electrons
+Electrons 
+motion
+𝐅 ∈ ℝ𝑁×𝑁, 𝐒 ∈ ℝ𝑁×𝑁, 𝐂 ∈ ℝ𝑁×𝑁, 𝛜 ∈ ℝ𝑁×𝑁
+𝐂 =
+𝐶11 𝐶12 ⋯ 𝐶1𝑁
+𝐶21 𝐶22 ⋯ 𝐶2𝑁
+⋮ ⋮ ⋱ ⋮
+𝐶𝑁1 𝐶𝑁2 ⋯ 𝐶𝑁𝑁
+Each column is a set of 
+MO coefficients 𝜙 𝐫 = 𝐶12𝜒1 r + 𝐶22𝜒2 r + ⋯ 𝐶𝑁2𝜒𝑁 r
+𝛜 =
+𝜖1 0 ⋯ 0
+0 𝜖2 ⋯ 0
+⋮ ⋮ ⋱ ⋮
+0 0 ⋯ 𝜖𝑁
+Each diagonal element 
+is the MO energy
+
+===== PAGE 72 =====
+72
+• In RHF, for a molecule of 𝑛 electrons, their will be 𝑛/2 occupied and N − 𝑛/2 un-occupied/virtual MOs
+Hartree-Fock Theory: Molecular Orbitals
+RHF
+…
+…
+Occupied MOs
+𝑛/2
+Un-occupied/
+Virtual MOs
+𝑁 − 𝑛/2
+HOMO: Highest occupied MO
+LUMO: Lowest un-occupied MO
+HOMO-LUMO gap: 𝜖LUMO − 𝜖HOMO
+
+===== PAGE 73 =====
+73
+• In UHF, for a molecule of 𝑛 electrons, their will be 𝑛𝛼 occupied alpha MOs and 𝑛𝛽 occupied beta MOs
+Hartree-Fock Theory: Molecular Orbitals
+UHF
+…
+…
+Occupied 
+alpha MOs
+𝑛𝛼
+Un-occupied 
+alpha MOs
+𝑁 − 𝑛𝛼
+…
+…
+Occupied 
+beta MOs
+𝑛𝛽
+Un-occupied 
+beta MOs
+𝑁 − 𝑛𝛽
+
+===== PAGE 74 =====
+74
+☺ Very simple to apply
+☺ The cornerstone of all quantum chemical methods
+ Low accuracy
+ Sometimes gives unphysical or chemically incorrect pictures
+Hartree-Fock Theory: Limitations
+H + F → HF Δ𝐸 = −95.4 kcal/mol
+Hydrogen fluoride is stable!
+F + F → F2 Δ𝐸 = +142.2 kcal/mol
+Fluorine does not exist! Wrong dissociation limit!
+H2 → H+ + H−
+
+===== PAGE 75 =====
+75
+• Correlation energy: The energy difference between the exact energy of Schrödinger equation ෡𝐻𝜓 = 𝐸𝜓 and the 
+Hartree-Fock energy
+Electron Correlation
+𝐸corr = 𝐸 − 𝐸HF
+• In HF theory, the motion of electrons in MOs are independent. However, their motions are correlated
+• To take this correlation effect into account, we extend our trail wave function from single determinant to many 
+determinant:
+𝜓 𝐱1, ⋯ , 𝐱𝑛 = 𝑐1ȁ ۧ𝜙1𝜙2 ⋯ 𝜙𝑛 + 𝑐2ȁ ۧ𝜙1𝜙𝑛+1 ⋯ 𝜙𝑛 + ⋯
+• Excited determinant: replacing occupied MOs by a 
+virtual ones
+• Single excitation: replacing 1 occupied MO
+• Double excitation: replacing 2 occupied MO
+• Triple excitation: replacing 3 occupied MOs
+ȁ ۧ𝑖 → 𝑎 : replacing MO 𝑖 by MO 𝑎
+ȁ ۧ𝑖 → 𝑎, 𝑗 → 𝑏 : replacing 𝑖 by 𝑎, 𝑗 by 𝑏
+ȁ ۧ𝑖 → 𝑎, 𝑗 → 𝑏, 𝑘 → 𝑐 : replacing 𝑖 by 𝑎, 𝑗 by 𝑏, 𝑘 by 𝑐
+
+===== PAGE 76 =====
+76
+• Full configuration interaction (FCI) : Use the wave function that containing all possible excited determinants
+Full Configuration Interaction
+FCI equation
+𝜓 𝐱1, ⋯ , 𝐱𝑛 = 𝑐0ȁ ۧ𝜙1𝜙2 ⋯ 𝜙𝑛 + 𝑐Sȁ ۧS + 𝑐Dȁ ۧD + 𝑐Tȁ ۧT ⋯
+𝛿𝐸 𝜓 = 0
+• FCI is the most accurate method. Theoretically, it can 
+produce the exact solution of Schrödinger equation
+• However, it is TOO expensive. Currently, it can only be 
+applied to very small systems
+• To calculate correlation energy beyond HF theory, we 
+must truncate FCI expansion, that is, use only a part of 
+excited determinants to reduce computational cost 
+while keeping accuracy
+Example: CH3CH2CH3, 23 basis functions
+FCI dimension: 1.3 × 1012 × 1.3 × 1012
+Wall time: 512 processes, 113.6 hours
+Total time: 512×113.6= 2423 days = 6.6 years
+J. Chem. Theory Comput. 2024, 20, 1185
+
+===== PAGE 77 =====
+77
+• Configuration interactions (CI): Truncate the FCI 
+expansion by specific excitation level
+• Coupled cluster (CC): Truncate the FCI 
+expansion using exponential ansatz
+• Mфller-Plesset (MP): A perturbation expansion 
+of FCI wave function
+Electron Correlation Methods
+ȁ ۧCIS = 𝑐0ȁ ۧ𝜙1𝜙2 ⋯ 𝜙𝑛 + 𝑐Sȁ ۧS
+ȁ ۧCISD = 𝑐0ȁ ۧ𝜙1𝜙2 ⋯ 𝜙𝑛 + 𝑐Sȁ ۧS + 𝑐Dȁ ۧD
+ȁ ۧCCS = exp ෠𝑇1 ȁ ۧ𝜙1𝜙2 ⋯ 𝜙𝑛
+ȁ ۧCCSD = exp ෠𝑇1 + ෠𝑇2 ȁ ۧ𝜙1𝜙2 ⋯ 𝜙𝑛
+ȁ ۧMP2 = 𝑐0ȁ ۧ𝜙1𝜙2 ⋯ 𝜙𝑛 + 𝑐Dȁ ۧD
+• All methods can be improved systematically by including higher level of excited determinant
+CIS → CISD → CISDT → CISTDQ → …
+CCS → CCSD → CCSD(T) → CCSDT → CISTD(Q) → CISTDQ → …
+MP2 → MP3 → MP4 → MP5 → …
+FCI
+• CCSD(T): The gold standard, exhibiting the best accuracy with affordable cost
+• (T): perturbative (approximately) treatment of T
+
+===== PAGE 78 =====
+78
+Benchmarks of Electron Correlation Methods
+• A lot of benchmarks have been done for electron correlation methods
+J. Chem. Theory Comput. 2012, 8, 4285; Nature 2013, 493, 365
+Example: Benchmark for halogen-bonded dimers Example: Benchmark for solids
+
+===== PAGE 79 =====
+79
+Systematically Improvable
+• Although very expensive, ab initio methods can be systematically improved to reach FCI/CBS accuracy!
+CBS6Z5ZQZTZDZ
+HF
+CISD/CCD
+CISDT/CCSD
+CISDTQ/CCSDT
+FCI
+
+===== PAGE 80 =====
+Density Functional 
+Theory
+
+===== PAGE 81 =====
+81
+Density Functional Theory
+• Solving Schrödinger equation with FCI is too 
+expensive
+• Even nowadays, CCSD(T) is too expensive to 
+be used for large scale calculations
+• Fortunately, the advent of density functional 
+theory (DFT) enables people to get results of 
+acceptable accuracy only at a cost of HF!
+• DFT is the essential tool for material sciences 
+and computational organic chemistry
+Nobel Prize in Chemistry 1998
+Walter Kohn 
+“for his development of the 
+density-functional theory”
+https://www.nobelprize.org/prizes/chemistry/1998/summary/
+
+===== PAGE 82 =====
+82
+Electron Density
+• Given a wave function 𝜓 𝐱1, ⋯ , 𝐱𝑛 , there is an energy functional
+𝐸 𝜓 = 𝜓 ෡𝐻 𝜓 𝜓 𝜓
+• Electron density: the density of electron in space
+𝜌 𝐫 = 𝑛 න 𝜓 𝐱1, 𝐱𝟐, ⋯ , 𝐱𝑛 2 d𝑠1d𝐱2 ⋯ d𝐱𝑛
+න 𝜌 𝐫 d𝐫 = 𝑛 number of electrons
+• Electron density is always non-negative: 𝜌 𝐫 ≥ 0
+
+===== PAGE 83 =====
+83
+First Hohenberg-Kohn Theorem
+• First Hohenberg-Kohn Theorem: The external potential 𝑣 𝐫  is determined, within a trivial additive constant, by the 
+electron density 𝜌 𝐫
+• Here: “external potential 𝑣 𝐫 ” can be considered as the molecular atomic geometry
+• Since 𝜌 𝐫  determines the number of electron (by definition) and molecular atomic geometry (by this theorem), it 
+also determines the ground state wave function 𝜓 𝐱1, ⋯ , 𝐱𝑛  and other properties
+𝜓 𝐱1, ⋯ , 𝐱𝑛𝜌 𝐫  𝑣 𝐫  
+• Therefore, the energy functional can task electron density as the function, or a density functional:
+𝐸 𝜓 = 𝐸 𝜌
+
+===== PAGE 84 =====
+84
+Second Hohenberg-Kohn Theorem
+• Second Hohenberg-Kohn Theorem: Given an external potential 𝑣 𝐫 , its density functional is 𝐸 𝜌  and ground state 
+electron density is 𝜌 𝐫 . Then, for a trail electron density ෤𝜌 𝐫  potential,
+𝜓 𝐱1, ⋯ , 𝐱𝑛𝜌 𝐫  𝑣 𝐫  
+• Therefore, the energy functional can task electron density as the function:
+𝐸 𝜌 ≤ 𝐸 ෤𝜌
+• Thus, we can transform solving Schrödinger equation by minimizing the following density functional
+min
+𝜌
+𝐸 𝜌
+
+===== PAGE 85 =====
+85
+Density Functional
+• The density functional can be rewritten as
+𝐸 𝜌 = 𝑇 𝜌 + 𝑣 𝜌 + 𝑊 𝜌
+• Unfortunately, we do NOT know what 𝑇 𝜌  and W 𝜌  look like
+• Kohn-Sham theory: rewrite the density functional
+• 𝑇 𝜌 : kinetic energy functional
+• 𝑣 𝜌 : external potential functional
+• 𝑊 𝜌 : Coulomb energy functional
+𝐸 𝜌 = 𝑇s 𝜌 + 𝑣 𝜌 + 𝐽 𝜌 + 𝐸XC 𝜌 • 𝑇s 𝜌 : noninteracting kinetic energy functional • 𝑣 𝜌 : external potential functional
+• 𝐽 𝜌 : classic Coulomb energy functional
+• 𝐸XC 𝜌 : exchange-correlation (XC) functional
+• Now, the only thing we do NOT know is 𝐸XC 𝜌
+
+===== PAGE 86 =====
+86
+Kohn-Sham Theory
+• Kohn-Sham (KS) theory: a fictious non-interacting system containing 𝑛 electrons is introduced, each moving in a KS 
+orbital 𝜙𝑖 𝐫 , then the electron density becomes
+𝜌 𝐫 = ෍
+𝑖=1
+𝑛
+𝜙𝑖 𝐫 2
+• This 𝜌 𝐫  is identical to our considered molecule, so according to the first Hohenberg-Kohn theorem, it will give the 
+same energy as the molecule
+• Let 𝛿𝐸 𝜌 = 0, and introduce basis function expansion, we get Kohn-Sham equation:
+𝐅 𝐂 𝐂 = 𝐒𝐂𝛜
+𝐹𝜇𝜈 = 𝑇𝜇𝜈 + 𝑣𝜇𝜈 + 𝐽𝜇𝜈 + 𝑣xc 𝜇𝜈
+• This is almost identical to HF equation, except for the exchange-correlation term 𝑣xc 𝜇𝜈, related to the unknown 
+𝐸XC 𝜌
+𝑣xc 𝐫 = 𝛿𝐸xc 𝜌 𝐫 𝛿𝜌 𝐫
+
+===== PAGE 87 =====
+87
+Kohn-Sham Theory
+• The cost of Kohn-Sham equation is very close to Hartree-Fock equation, but is formally exact
+• 𝐸xc 𝜌  is unknown, and approximate XC functionals have been developed
+𝐅 𝐂 𝐂 = 𝐒𝐂𝛜
+𝐹𝜇𝜈 = 𝑇𝜇𝜈 + 𝑣𝜇𝜈 + 𝐽𝜇𝜈 + 𝑣xc 𝜇𝜈
+• There are at least more than 20 kinds of 𝐸xc 𝜌 . They are developed by fitting to data or satisfying exact conditions 
+(like Lieb-Oxford condition)
+• An important aspect of using DFT is to select suitable XC functionals for a specific system
+𝑣xc 𝐫 = 𝛿𝐸xc 𝜌 𝐫 𝛿𝜌 𝐫
+
+===== PAGE 88 =====
+88
+Exchange-Correlation Functionals
+Type Form Example
+Local density 
+approximation (LDA)
+𝐸xc 𝜌 SVNW
+Generalized-gradient 
+approximation (GGA)
+𝐸xc 𝜌, ∇𝜌 BP86
+BLYP
+BPW91
+PBE
+Meta-GGA 𝐸xc 𝜌, ∇𝜌, 𝜏 TPSS
+M06
+M06-2X
+Hybrid functional 𝐸xc 𝜌, ∇𝜌 + 𝛼𝐸HF
+𝐸xc 𝜌, ∇𝜌, 𝜏 + 𝛼𝐸HF
+B3LYP
+B3PW91
+PBE0
+TPSS0
+M06-HF
+O3LYP
+X3LYP
+Double-hybrid 
+functional
+𝐸xc 𝜌, ∇𝜌 + 𝛼𝐸HF + 𝛽𝐸PT2 XYG3
+B2PLYP
+
+===== PAGE 89 =====
+89
+Exchange-Correlation Functionals
+• For most chemistry applications, B3LYP, M06-2X are always not bad
+• For material systems, PBE is widely used. PBE0 is better, but too expensive
+• Range-separated hybrid functionals: For problems containing charge-transfer effects, a range-separation can 
+reduce errors at long-range:
+1. LC-PBE, LC-BLYP: the range-separated version of PBE and BLYP
+2. CAM-B3LYP: the range-separated version of B3LYP
+3. wB97XD: the range-separated version of B97
+
+===== PAGE 90 =====
+90
+Dispersion Correction
+• Traditional DFT can NOT consider dispersion interactions well
+• Example: benzene dimer is not bound calculated by B3LYP and PBE, 
+which is incorrect confirmed by reference data (CCSD(T))
+• Reason: dispersion interactions decay as 𝑅−6, but standard DFT 
+decays much faster than this.
+• Deeper reason: dispersion interactions originate from the electron 
+density fluctuations (implicitly involving electron transition) and 
+standard DFT do not contain transition information
+WIREs. Comput. Mol. Sci. 2011, 1, 211
+Standard DFT:
+True dispersion: …
+
+===== PAGE 91 =====
+91
+Dispersion Correction
+• To include dispersion effects in DFT, a 
+dispersion correction is needed
+• The most popular method: DFT-D3, DFT-D4
+𝐸DFT−D = 𝐸DFT + 𝐸D3
+𝐸D3 = − 1 2 ෍
+𝐴≠𝐵
+෍
+𝑛=6,8
+𝑠𝑛
+𝐶𝑛𝐴𝐵
+𝑅𝐴𝐵 𝑛 𝑓damp,𝑛 𝑅𝐴𝐵
+• Without DFT-D, DFT is of little value for 
+dispersion systems
+• DFT-D is the de facto standard of DFT
+Method E ( syn ) − E ( anti )
+B3LYP/TZVPP +4.87 kcal/mol
+B3LYP-D3/TZVPP −5.19 kcal/mol
+Only with dispersion correction can DFT correctly 
+predict that syn conformation is more stable!
+Eur. J. Chem. 2014, 20, 13909
+
+===== PAGE 92 =====
+92
+Benchmark of DFT
+• In the best case, one should calibrate the system against accurate data (like CCSD(T)) to choose the most 
+suitable XC functional
+• Example: calibrating three-body Intermolecular Interactions against CCSD(T)
+J. Chem. Theory Comput. 2015, 11, 3065
+
+===== PAGE 93 =====
+Semi-Empirical 
+Methods
+
+===== PAGE 94 =====
+94
+Semi-Empirical Methods
+• While DFT is highly successful in applications, it is still too slow for large scale applications
+• More approximations can be introduced to reduce computational cost while keeping an acceptable accuracy
+• Semi-empirical quantum chemical methods: introducing empirical data to parameterize certain methods
+• They can be 100 times faster than DFT
+
+===== PAGE 95 =====
+95
+NDDO Family
+• Neglect of diatomic differential overlap (NDDO): introduce approximations for some integrals in Fock matrix
+𝐅 𝐂 𝐂 = 𝐒𝐂𝛜 𝐹𝜇𝜈 = ⋯ 𝜇𝜈 𝜌𝜎 ⋯ 𝜇𝜈 𝜌𝜎 ≈ 𝛿𝜇𝐴𝜈𝐴𝛿𝜌𝐴𝜎𝐴 ෤𝜇 ǁ𝜈 ෤𝜌 ෤𝜎
+• With different approximation details, many semi-
+empirical methods have been developed:
+1. AM1
+2. PM3
+3. PM6
+4. PM7
+5. OM1
+6. OM2
+7. OM3
+• The number of integrals to be calculated are reduced
+• The integral ෤𝜇 ǁ𝜈 ෤𝜌 ෤𝜎  are computed with some 
+empirical formular, and the parameters in them are 
+fitted from experimental data
+𝑠𝑠 𝑠𝑠 ≈ 1 𝑅 + 1 4 27.21 𝐺𝑠𝑠𝐴 + 27.21 𝐺𝑠𝑠𝐵
+2
+𝐺𝑠𝑠𝐴, 𝐺𝑠𝑠𝐵 are fitted
+• NDDO covers elements from H to Cl, and some parameters are incomplete
+
+===== PAGE 96 =====
+96
+Tight-Binding Family
+• Tight-binding (TB): Based on tight-binding theory in chemistry and physics
+𝐅 𝐂 𝐂 = 𝐒𝐂𝛜 𝐻𝜇𝜈 = ⋯ designed formular ⋯
+• With different approximation details, many semi-
+empirical methods have been developed:
+1. DFTB-D3
+2. GFN0-xTB
+3. GFN1-xTB
+4. GFN2-xTB
+• Parameters are fitted to yield reasonable structures, 
+vibrational frequencies, and noncovalent interactions 
+for molecules across the periodic table. 
+𝐸 𝜌 = 𝐸 0 𝜌0 + 𝐸 1 𝜌0, 𝛿𝜌 + 𝐸 2 𝜌0, , 𝛿𝜌 2 + ⋯
+• xTB covers elements from H to Rn
+• xTB is widely applied since it was invented in 2017
+𝐸 0 𝜌0 = 𝐸rep 0 + 𝐸disp 0 + ෍
+𝐴
+𝐸𝐴,core 0 + 𝐸𝐴,valence 0
+
+===== PAGE 97 =====
+97
+Comparison of NDDO and TB
+Reaction BarriesNoncovalent Energies
+J. Chem. Theory Comput. 2019, 15, 1652
+• Now, xTB is more popular than NDDO due to its better performance
+
+===== PAGE 98 =====
+Further Reading
+
+===== PAGE 99 =====
+99
+Further Reading
+Books on applications
+• Molecular Modelling by Leach
+• Essentials of Computational Chemistry by Cramer
+Books on theory
+• Modern Quantum Chemistry by Szabo and Ostlund
+• Molecular Electronic Structure Theory by Helgaker, Jфrgensen, and Olsen
+And latest reviews and papers
+• Quantum chemistry is a vast field. NO books can cover everything
+
+===== PAGE 100 =====
+100
+Further Reading
+Quantum Chemistry Software
+• Gaussian (Commercial) https://gaussian.com/
+• ORCA (free, closed source) https://www.faccts.de/orca/
+• Qbics (free and open source) https://qbics.info developed by our team
+Visualization Software
+• Qbics-MolStar https://molstar.szbl.ac.cn/viewer/ developed by our team
+
+===== PAGE 101 =====
+Thank you!
