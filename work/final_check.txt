@@ -1,0 +1,39 @@
+slides=19  size=13.33x7.50
+[01] 汇报时间：2026.11.24
+     shapes=12 notes=134ch oob=-
+[02] 01 研究背景 ｜ 从大领域到具体问题
+     shapes=36 notes=138ch oob=-
+[03] 01 研究背景 ｜ 领域版图
+     shapes=31 notes=164ch oob=-
+[04] 01 研究背景 ｜ 为什么瞄准肿瘤
+     shapes=46 notes=146ch oob=-
+[05] 01 研究背景 ｜ 问题收窄
+     shapes=46 notes=132ch oob=-
+[06] 02 文献检索 ｜ Web of Science
+     shapes=44 notes=160ch oob=-
+[07] 02 文献检索 ｜ 检索过程
+     shapes=42 notes=202ch oob=-
+[08] 02 文献检索 ｜ 选文依据
+     shapes=74 notes=158ch oob=-
+[09] 03 三篇文献的逻辑
+     shapes=47 notes=123ch oob=-
+[10] 04 原始研究 01 ｜ JACS 2021
+     shapes=27 notes=142ch oob=-
+[11] 04 原始研究 01 ｜ JACS 2021
+     shapes=37 notes=140ch oob=-
+[12] 04 原始研究 02 ｜ Nano Today 2024
+     shapes=27 notes=129ch oob=-
+[13] 04 原始研究 02 ｜ Nano Today 2024
+     shapes=29 notes=154ch oob=-
+[14] 04 原始研究 03 ｜ Adv. Healthcare Mater. 2024
+     shapes=35 notes=151ch oob=-
+[15] 04 原始研究 03 ｜ Adv. Healthcare Mater. 2024
+     shapes=29 notes=157ch oob=-
+[16] 三篇工作的递进：问题尺度升级，而不是材料替换
+     shapes=59 notes=117ch oob=-
+[17] 研究进展：从“高活性”走向“可控、适配、精准”
+     shapes=34 notes=89ch oob=-
+[18] 挑战与未来：机制定量、选择性与可转化
+     shapes=32 notes=91ch oob=-
+[19] 四篇文献的完整题录与 DOI；原图均在对应页标注图号与来源。
+     shapes=21 notes=70ch oob=-

@@ -1,0 +1,8 @@
+LAYOUT 0 '空白' shapes=0
+LAYOUT 1 '1_空白' shapes=3
+   AUTO_SHAPE (1) '矩形 1' (11.86,6.98) 1.20x0.40 txt=''
+   TEXT_BOX (17) '文本框 4' (0.00,6.93) 3.94x0.57 txt='红专并进 理实交融'
+   PICTURE (13) '图片 5' (10.53,0.13) 2.67x0.76 txt=''
+MASTER shapes:
+   TEXT_BOX (17) '文本框 3' (0.00,6.93) 3.94x0.57 txt='红专并进 理实交融'
+   PICTURE (13) '图片 4' (10.53,0.13) 2.67x0.76 txt=''

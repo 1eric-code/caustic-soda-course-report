@@ -1,0 +1,562 @@
+SIZE 13.33 x 7.50
+SLIDES 17
+======================================================================
+SLIDE 1 layout=空白
+  background fill type=BACKGROUND (5)
+  [PICTURE (13)] '图片 7' pos=(8.52,1.81) size=(4.52x4.48)
+      IMG image.png (268, 266) ext=png
+  [AUTO_SHAPE (1)] '矩形 21' pos=(3.71,5.44) size=(1.62x0.39)
+      P: '汇报人：'[17.0,True,微软雅黑,RGB (1)] || '程筑'[17.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 5' pos=(6.71,5.44) size=(2.68x0.39)
+      P: '汇报时间：20'[17.0,True,微软雅黑,RGB (1)] || '26.11.24'[17.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] '矩形 20' pos=(3.69,4.69) size=(7.96x0.52)
+      P: '活性中心构筑 → 代谢异质性适应 → 溶酶体靶向组装'[18.0,True,微软雅黑,SCHEME (2)]
+  [AUTO_SHAPE (1)] '矩形 22' pos=(3.59,3.41) size=(8.51x0.67)
+      P: '从缺陷活性中心到细胞器精准组装'[34.0,True,微软雅黑,RGB (1)]
+  [LINE (9)] '直接连接符 23' pos=(3.71,4.56) size=(7.34x0.00)
+  [AUTO_SHAPE (1)] '矩形 28' pos=(3.71,2.74) size=(5.57x0.42)
+      P: '逯乐慧课题组纳米酶肿瘤治疗研究进展'[19.0,True,微软雅黑,RGB (1)]
+  [FREEFORM (5)] 'Freeform 5' pos=(0.00,1.70) size=(2.61x4.18)
+  [FREEFORM (5)] 'Freeform 6' pos=(2.51,3.21) size=(0.20x2.47)
+  [TEXT_BOX (17)] '文本框 1' pos=(9.01,6.84) size=(4.33x0.57)
+      P: '红专并进 理实交融'[28.0,False,隶书,None]
+  [PICTURE (13)] '图片 5' pos=(3.59,1.39) size=(4.62x1.31)
+      IMG image.png (2475, 701) ext=png
+======================================================================
+SLIDE 2 layout=1_空白
+  background fill type=SOLID (1)
+  [TEXT_BOX (17)] 'TextBox 3' pos=(0.70,0.25) size=(9.38x0.57)
+      P: '从天然酶到纳米酶：为什么需要人工催化？'[30.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 4' pos=(0.68,1.17) size=(5.21x4.32)
+  [AUTO_SHAPE (1)] 'Shape 5' pos=(7.45,1.17) size=(5.21x4.32)
+  [TEXT_BOX (17)] 'TextBox 6' pos=(1.04,1.51) size=(4.48x0.70)
+      P: '天然酶｜高选择性，但受微环境约束'[21.0,True,微软雅黑,SCHEME (2)]
+  [TEXT_BOX (17)] 'TextBox 7' pos=(1.15,2.29) size=(4.27x2.29)
+      P: '蛋白质活性中心决定底物识别与催化特异性'[16.0,None,微软雅黑,SCHEME (2)]
+      P: '极端 pH、温度与蛋白水解环境易削弱稳定性'[16.0,None,微软雅黑,SCHEME (2)]
+      P: '复杂制备、递送与体内保存限制治疗场景'[16.0,None,微软雅黑,SCHEME (2)]
+  [AUTO_SHAPE (1)] 'Shape 8' pos=(6.15,2.86) size=(1.04x0.73)
+  [TEXT_BOX (17)] 'TextBox 9' pos=(7.81,1.51) size=(4.48x0.70)
+      P: '纳米酶｜把类酶活性写入无机/框架材料'[21.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 10' pos=(7.92,2.29) size=(4.27x2.29)
+      P: '组成、缺陷、尺寸与表面化学均可调控'[16.0,None,微软雅黑,SCHEME (2)]
+      P: '稳定性与可重复制备更适配复杂生物环境'[16.0,None,微软雅黑,SCHEME (2)]
+      P: '可与光热、氧化还原及代谢干预协同'[16.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 11' pos=(1.82,5.78) size=(9.69x0.60)
+  [TEXT_BOX (17)] 'TextBox 12' pos=(2.14,5.92) size=(9.06x0.35)
+      P: '研究目标随之改变：从“能催化”走向“可设计、可耦合、可递送”'[19.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 13' pos=(0.68,6.50) size=(11.82x0.25)
+      P: '背景依据：Huang, Ren & Qu, Chemical Reviews 2019, 119, 4357–4412. DOI: 10.1021/acs.chemrev.8b00672'[11.0,None,Arial,RGB (1)]
+======================================================================
+SLIDE 3 layout=1_空白
+  background fill type=SOLID (1)
+  [TEXT_BOX (17)] 'TextBox 3' pos=(0.70,0.25) size=(10.00x0.57)
+      P: '纳米酶研究版图：分类—机制—调控—应用'[30.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 4' pos=(0.70,0.92) size=(11.88x0.36)
+      P: '一篇高被引综述建立共同语言；后文三篇原始研究再沿“活性调控”深入。'[16.0,None,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 5' pos=(0.68,1.51) size=(2.71x3.33)
+  [AUTO_SHAPE (1)] 'Shape 6' pos=(3.65,1.51) size=(2.71x3.33)
+  [AUTO_SHAPE (1)] 'Shape 7' pos=(6.61,1.51) size=(2.71x3.33)
+  [AUTO_SHAPE (1)] 'Shape 8' pos=(9.58,1.51) size=(2.71x3.33)
+  [TEXT_BOX (17)] 'TextBox 9' pos=(0.89,1.81) size=(2.29x0.50)
+      P: '01  分类'[22.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 10' pos=(0.94,2.55) size=(2.19x1.67)
+      P: '金属 / 金属氧化物'[16.0,None,微软雅黑,RGB (1)]
+      P: '碳基 / 金属有机框架'[16.0,None,微软雅黑,RGB (1)]
+      P: '单原子与复合纳米材料'[16.0,None,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 11' pos=(3.85,1.81) size=(2.29x0.50)
+      P: '02  催化机制'[22.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 12' pos=(3.91,2.55) size=(2.19x1.83)
+      P: '表面吸附与底物活化'[16.0,None,微软雅黑,RGB (1)]
+      P: '电子转移与活性氧生成'[16.0,None,微软雅黑,RGB (1)]
+      P: '类氧化酶 / 过氧化物酶等'[16.0,None,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 13' pos=(6.82,1.81) size=(2.29x0.50)
+      P: '03  活性调控'[22.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 14' pos=(6.88,2.55) size=(2.19x1.77)
+      P: '组成、缺陷与晶面'[16.0,True,微软雅黑,RGB (1)]
+      P: '尺寸、形貌与表面修饰'[16.0,None,微软雅黑,RGB (1)]
+      P: '外场与微环境响应'[16.0,None,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 15' pos=(9.79,1.81) size=(2.29x0.50)
+      P: '04  生物医学应用'[20.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 16' pos=(9.84,2.55) size=(2.19x1.77)
+      P: '生物传感与诊断'[16.0,None,微软雅黑,RGB (1)]
+      P: '肿瘤催化治疗'[16.0,True,微软雅黑,RGB (1)]
+      P: '抗菌与组织修复'[16.0,None,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 17' pos=(1.51,5.23) size=(10.31x0.89)
+  [TEXT_BOX (17)] 'TextBox 18' pos=(1.88,5.42) size=(9.58x0.52)
+      P: '本报告聚焦：缺陷 / 活性中心调控 → 肿瘤氧化还原与代谢治疗'[20.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 19' pos=(0.68,6.41) size=(11.88x0.35)
+      P: '综述：Huang, Y.; Ren, J.; Qu, X. Nanozymes: Classification, Catalytic Mechanisms, Activity Regulation, and Applications. Chem. Rev. 2019, 119, 4357–4412. DOI: 10.1021/acs.chemrev.8b00672。示意图据综述框架整理。'[10.0,None,微软雅黑,RGB (1)]
+======================================================================
+SLIDE 4 layout=1_空白
+  background fill type=SOLID (1)
+  [TEXT_BOX (17)] 'TextBox 3' pos=(0.70,0.25) size=(11.46x0.57)
+      P: '聚焦肿瘤治疗：催化活性之外，还要回答三个问题'[30.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 4' pos=(0.70,0.92) size=(11.56x0.42)
+      P: '肿瘤不是均一反应器：材料、细胞代谢状态与亚细胞区室共同决定治疗结果。'[16.0,None,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 5' pos=(0.68,1.56) size=(3.65x3.65)
+  [AUTO_SHAPE (1)] 'Shape 6' pos=(4.84,1.56) size=(3.65x3.65)
+  [AUTO_SHAPE (1)] 'Shape 7' pos=(9.01,1.56) size=(3.65x3.65)
+  [TEXT_BOX (17)] 'TextBox 8' pos=(0.99,1.88) size=(3.02x1.32)
+      P: '01'[34.0,True,Arial,RGB (1)]
+      P: '活性中心如何协同？'[20.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 9' pos=(0.99,3.28) size=(3.02x1.61)
+      P: '人工酶常缺少天然酶的尺度与构型匹配'[16.0,None,微软雅黑,RGB (1)]
+      P: '底物结合、电子转移与光响应难以同步优化'[16.0,None,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 10' pos=(5.16,1.88) size=(3.02x0.98)
+      P: '02'[34.0,True,Arial,RGB (1)]
+      P: '代谢异质性如何适应？'[20.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 11' pos=(5.16,2.97) size=(3.02x1.61)
+      P: '常氧与缺氧细胞依赖不同能量代谢通路'[16.0,None,微软雅黑,RGB (1)]
+      P: '单一氧化应激并不必然覆盖全部细胞亚群'[16.0,None,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 12' pos=(9.32,1.88) size=(3.02x0.98)
+      P: '03'[34.0,True,Arial,RGB (1)]
+      P: '催化应发生在哪里？'[20.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 13' pos=(9.32,2.97) size=(3.02x1.61)
+      P: '肿瘤微环境 pH 可能限制纳米酶活性'[16.0,None,微软雅黑,RGB (1)]
+      P: '若不能进入特定细胞器，局部活性难以转化为选择性损伤'[16.0,None,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 14' pos=(1.72,5.62) size=(9.90x0.67)
+  [TEXT_BOX (17)] 'TextBox 15' pos=(2.03,5.78) size=(9.27x0.38)
+      P: '递进主线：构筑活性中心 → 适应代谢状态 → 锁定溶酶体区室'[20.0,True,微软雅黑,RGB (1)]
+======================================================================
+SLIDE 5 layout=1_空白
+  background fill type=SOLID (1)
+  [TEXT_BOX (17)] 'TextBox 3' pos=(0.70,0.25) size=(9.38x0.57)
+      P: '逯乐慧课题组切入点：让催化发生在正确的位置与代谢状态'[25.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 4' pos=(0.70,0.92) size=(11.77x0.40)
+      P: '功能纳米探针与分子识别研究基础之上，进一步用纳米酶重写肿瘤氧化还原与代谢稳态。'[16.0,None,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 5' pos=(0.73,1.61) size=(3.33x3.54)
+  [AUTO_SHAPE (1)] 'Shape 6' pos=(4.27,2.92) size=(0.68x0.57)
+  [AUTO_SHAPE (1)] 'Shape 7' pos=(5.16,1.61) size=(3.33x3.54)
+  [AUTO_SHAPE (1)] 'Shape 8' pos=(8.70,2.92) size=(0.68x0.57)
+  [AUTO_SHAPE (1)] 'Shape 9' pos=(9.58,1.61) size=(3.02x3.54)
+  [TEXT_BOX (17)] 'TextBox 10' pos=(1.04,1.93) size=(2.71x0.94)
+      P: '活性中心构筑'[23.0,True,微软雅黑,RGB (1)]
+      P: 'JACS 2021'[15.0,None,Arial,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 11' pos=(1.04,3.07) size=(2.71x1.51)
+      P: 'Fe–MoO_v'[20.0,True,Arial,RGB (1)]
+      P: 'Fe 取代 + 氧空位'[17.0,None,微软雅黑,RGB (1)]
+      P: '解决“中心协同不足”'[16.0,None,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 12' pos=(5.47,1.93) size=(2.71x0.94)
+      P: '代谢异质性适应'[23.0,True,微软雅黑,RGB (1)]
+      P: 'Nano Today 2024'[15.0,None,Arial,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 13' pos=(5.47,3.07) size=(2.71x1.51)
+      P: 'Cu₂₋ₓSe'[20.0,True,Arial,RGB (1)]
+      P: '铜缺陷 + NOX 样催化'[17.0,None,微软雅黑,RGB (1)]
+      P: '解决“细胞亚群敏感性不同”'[16.0,None,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 14' pos=(9.84,1.93) size=(2.50x0.94)
+      P: '溶酶体精准组装'[22.0,True,微软雅黑,RGB (1)]
+      P: 'Adv. Healthcare Mater. 2024'[13.0,None,Arial,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 15' pos=(9.84,3.07) size=(2.50x1.51)
+      P: 'COF_FePc NSs'[20.0,True,Arial,RGB (1)]
+      P: '酸响应自组装'[17.0,None,微软雅黑,RGB (1)]
+      P: '解决“活性位置不精准”'[16.0,None,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 16' pos=(1.25,5.57) size=(10.83x0.73)
+  [TEXT_BOX (17)] 'TextBox 17' pos=(1.56,5.73) size=(10.21x0.46)
+      P: '材料电子结构 → 细胞代谢网络 → 亚细胞器动态结构：调控层级逐级提高'[19.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 18' pos=(0.68,6.46) size=(11.88x0.25)
+      P: '三篇均为原始研究；递进依据是共同科学问题、作者延续与引文关联，而非简单按年份拼接。'[12.0,None,微软雅黑,RGB (1)]
+======================================================================
+SLIDE 6 layout=1_空白
+  background fill type=SOLID (1)
+  [TEXT_BOX (17)] 'TextBox 3' pos=(0.68,0.26) size=(10.94x0.57)
+      P: '检索策略：从作者与机构出发，沿主题和引文扩展'[30.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 4' pos=(0.70,0.90) size=(11.88x0.38)
+  [AUTO_SHAPE (1)] 'Shape 5' pos=(0.68,1.51) size=(2.19x1.93)
+  [AUTO_SHAPE (1)] 'Shape 6' pos=(3.07,1.51) size=(2.19x1.93)
+  [AUTO_SHAPE (1)] 'Shape 7' pos=(5.47,1.51) size=(2.19x1.93)
+  [AUTO_SHAPE (1)] 'Shape 8' pos=(7.86,1.51) size=(2.19x1.93)
+  [AUTO_SHAPE (1)] 'Shape 9' pos=(10.26,1.51) size=(2.19x1.93)
+  [TEXT_BOX (17)] 'TextBox 10' pos=(0.85,1.72) size=(1.83x1.46)
+      P: '01  作者 / 机构'[18.0,True,微软雅黑,RGB (1)]
+      P: 'AU = Lu, Lehui'[14.0,None,Arial,SCHEME (2)] || 'AD = Changchun Inst.'[14.0,None,Arial,SCHEME (2)] || 'Appl. Chem.'[14.0,None,Arial,SCHEME (2)]
+  [TEXT_BOX (17)] 'TextBox 11' pos=(3.25,1.72) size=(1.83x1.46)
+      P: '02  主题组合'[18.0,True,微软雅黑,RGB (1)]
+      P: 'TS = nanozyme*'[13.0,None,Arial,SCHEME (2)] || 'AND tumor*'[13.0,None,Arial,SCHEME (2)] || 'AND defect* / active center*'[13.0,None,Arial,SCHEME (2)]
+  [TEXT_BOX (17)] 'TextBox 12' pos=(5.65,1.72) size=(1.83x1.46)
+      P: '03  物质 / 反应'[18.0,True,微软雅黑,RGB (1)]
+      P: 'Fe–MoO_v'[14.0,None,Arial,SCHEME (2)] || 'Cu₂₋ₓSe / FePc COF'[14.0,None,Arial,SCHEME (2)] || 'NADH oxidation'[14.0,None,Arial,SCHEME (2)]
+  [TEXT_BOX (17)] 'TextBox 13' pos=(8.04,1.72) size=(1.83x1.46)
+      P: '04  引文追踪'[18.0,True,微软雅黑,RGB (1)]
+      P: '被引频次排序'[14.0,None,微软雅黑,SCHEME (2)] || '参考文献回溯'[14.0,None,微软雅黑,SCHEME (2)] || '后续工作前向追踪'[14.0,None,微软雅黑,SCHEME (2)]
+  [TEXT_BOX (17)] 'TextBox 14' pos=(10.44,1.72) size=(1.83x1.46)
+      P: '05  类型 / 证据'[18.0,True,微软雅黑,RGB (1)]
+      P: 'Review 单独作背景'[14.0,None,微软雅黑,SCHEME (2)]
+      P: 'Article 进入主体'[14.0,None,微软雅黑,SCHEME (2)]
+      P: '核心文献均核验全文'[14.0,None,微软雅黑,SCHEME (2)]
+  [LINE (9)] 'Straight Connector 15' pos=(2.86,2.45) size=(0.21x0.01)
+  [LINE (9)] 'Straight Connector 16' pos=(5.26,2.45) size=(0.21x0.01)
+  [LINE (9)] 'Straight Connector 17' pos=(7.66,2.45) size=(0.21x0.01)
+  [LINE (9)] 'Straight Connector 18' pos=(10.05,2.45) size=(0.21x0.01)
+  [AUTO_SHAPE (1)] 'Shape 19' pos=(0.68,3.85) size=(11.77x1.93)
+  [TEXT_BOX (17)] 'TextBox 20' pos=(1.04,4.11) size=(11.04x0.40)
+      P: '筛选漏斗'[19.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 21' pos=(0.70,4.69) size=(11.75x0.73)
+      P: '作者 / 机构 →  主题与材料相关性  →  去重与文献类型核验  →  原图 / 摘要证据审查  →  3 篇递进主线'[18.0,True,微软雅黑,SCHEME (2)]
+======================================================================
+SLIDE 7 layout=1_空白
+  background fill type=SOLID (1)
+  [TEXT_BOX (17)] 'TextBox 3' pos=(0.70,0.25) size=(9.38x0.57)
+      P: '筛选依据：1 篇综述建立坐标，3 篇原始研究构成递进'[26.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 4' pos=(0.68,0.82) size=(11.88x0.35)
+      P: '优先级：科学问题相关性 ＞ 递进完整性 ＞ 高被引与近五年代表性。'[16.0,None,微软雅黑,SCHEME (2)]
+  [AUTO_SHAPE (1)] 'Shape 5' pos=(0.68,1.35) size=(11.77x0.99)
+  [AUTO_SHAPE (1)] 'Shape 6' pos=(0.68,2.45) size=(11.77x0.99)
+  [AUTO_SHAPE (1)] 'Shape 7' pos=(0.68,3.54) size=(11.77x0.99)
+  [AUTO_SHAPE (1)] 'Shape 8' pos=(0.68,4.64) size=(11.77x0.99)
+  [TEXT_BOX (17)] 'TextBox 9' pos=(0.94,1.56) size=(1.35x0.57)
+      P: 'REVIEW'[16.0,True,Arial,RGB (1)]
+      P: '背景坐标'[13.0,None,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 10' pos=(2.50,1.52) size=(7.60x0.68)
+      P: 'Huang / Ren / Qu｜纳米酶分类、机制、调控与应用'[17.0,True,微软雅黑,RGB (1)]
+      P: 'Chemical Reviews, 2019｜DOI 10.1021/acs.chemrev.8b00672'[13.0,None,Arial,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 11' pos=(10.42,1.53) size=(1.67x0.65)
+      P: '3670'[28.0,True,Arial,RGB (1)]
+      P: ' 引用'[11.0,None,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 12' pos=(0.94,2.66) size=(1.35x0.57)
+      P: 'ORIGINAL 1'[15.0,True,Arial,RGB (1)]
+      P: '活性中心'[13.0,None,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 13' pos=(2.50,2.61) size=(7.60x0.68)
+      P: 'Yu 等｜缺陷工程实现类酶活性中心协同'[17.0,True,微软雅黑,RGB (1)]
+      P: 'JACS, 2021｜DOI 10.1021/jacs.1c03510'[13.0,None,Arial,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 14' pos=(10.42,2.62) size=(1.67x0.65)
+      P: '336'[28.0,True,Arial,RGB (1)]
+      P: '引用'[11.0,None,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 15' pos=(0.94,3.75) size=(1.35x0.57)
+      P: 'ORIGINAL 2'[15.0,True,Arial,RGB (1)]
+      P: '代谢异质性'[13.0,None,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 16' pos=(2.50,3.71) size=(7.60x0.68)
+      P: 'Liu 等｜金属缺陷 NOX 纳米酶应对肿瘤异质性'[17.0,True,微软雅黑,RGB (1)]
+      P: 'Nano Today, 2024｜DOI 10.1016/j.nantod.2023.102113'[13.0,None,Arial,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 17' pos=(10.42,3.72) size=(1.67x0.65)
+      P: '40'[28.0,True,Arial,RGB (1)]
+      P: '引用'[11.0,None,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 18' pos=(0.94,4.84) size=(1.35x0.57)
+      P: 'ORIGINAL 3'[15.0,True,Arial,RGB (1)]
+      P: '细胞器组装'[13.0,None,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 19' pos=(2.50,4.80) size=(7.60x0.68)
+      P: 'Rong 等｜溶酶体自组装增强多酶活性并诱导铁死亡'[17.0,True,微软雅黑,RGB (1)]
+      P: 'Adv. Healthcare Mater., 2024｜DOI 10.1002/adhm.202400325'[13.0,None,Arial,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 20' pos=(10.42,4.81) size=(1.67x0.65)
+      P: '20'[28.0,True,Arial,RGB (1)]
+      P: '引用'[11.0,None,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 21' pos=(0.68,6.38) size=(11.77x0.68)
+      P: '引用计数来源：OpenAlex。'[12.0,None,微软雅黑,RGB (1)]
+======================================================================
+SLIDE 8 layout=1_空白
+  background fill type=SOLID (1)
+  [TEXT_BOX (17)] 'TextBox 3' pos=(0.70,0.21) size=(4.38x0.29)
+      P: '原始研究 01｜JACS 2021'[14.0,True,Arial,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 4' pos=(0.70,0.53) size=(11.67x0.50)
+      P: 'Gap + Idea：如何构筑协同的类酶活性中心？'[29.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 5' pos=(0.68,1.30) size=(3.70x4.17)
+  [TEXT_BOX (17)] 'TextBox 6' pos=(0.99,1.61) size=(3.07x0.47)
+      P: 'RESEARCH GAP'[17.0,True,Arial,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 7' pos=(0.99,2.29) size=(3.07x2.45)
+      P: '多数人工酶缺少天然酶的活性中心尺度与构型'[17.0,None,微软雅黑,SCHEME (2)]
+      P: '底物结合与催化转换难以同时优化'[17.0,None,微软雅黑,SCHEME (2)]
+      P: '单靠活性增强，未必足以高效破坏肿瘤稳态'[17.0,None,微软雅黑,SCHEME (2)]
+  [TEXT_BOX (17)] 'TextBox 8' pos=(0.99,4.84) size=(3.07x0.42)
+      P: '痛点：活性中心各自为战'[17.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 9' pos=(4.74,1.30) size=(7.92x4.17)
+  [TEXT_BOX (17)] 'TextBox 10' pos=(5.05,1.61) size=(7.29x0.47)
+      P: 'CORE IDEA｜Fe 取代与氧空位协同调控 Fe–MoO_v'[20.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 11' pos=(5.10,2.40) size=(1.88x0.89)
+  [TEXT_BOX (17)] 'TextBox 12' pos=(5.26,2.58) size=(1.56x0.60)
+      P: 'Fe 取代'[18.0,True,微软雅黑,RGB (1)] || '+ 氧空位'[18.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 13' pos=(7.14,2.60) size=(0.62x0.44)
+  [AUTO_SHAPE (1)] 'Shape 14' pos=(7.92,2.29) size=(1.98x1.09)
+  [TEXT_BOX (17)] 'TextBox 15' pos=(8.07,2.48) size=(1.67x0.80)
+      P: '底物作用增强'[16.0,True,微软雅黑,RGB (1)] || '+'[16.0,True,微软雅黑,RGB (1)] || '能带结构重构'[16.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 16' pos=(10.05,2.60) size=(0.62x0.44)
+  [AUTO_SHAPE (1)] 'Shape 17' pos=(10.83,2.29) size=(1.46x1.09)
+  [TEXT_BOX (17)] 'TextBox 18' pos=(10.94,2.48) size=(1.25x0.75)
+      P: '离域电子'[17.0,True,微软雅黑,RGB (1)] || 'NIR-II SPR'[17.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 19' pos=(8.49,3.54) size=(0.57x0.57)
+  [TEXT_BOX (17)] 'TextBox 20' pos=(5.42,4.25) size=(6.67x0.73)
+      P: 'NIR-II 增强级联催化 → 协同破坏肿瘤氧化还原 / 代谢稳态'[19.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 21' pos=(1.46,5.80) size=(10.42x0.57)
+  [TEXT_BOX (17)] 'TextBox 22' pos=(1.77,5.94) size=(9.79x0.35)
+      P: '关键推进：不是“多掺一种元素”，而是把化学活性与光电子响应写入同一缺陷结构'[17.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 23' pos=(0.68,6.50) size=(11.88x0.26)
+      P: 'Yu, B. et al. J. Am. Chem. Soc. 2021, 143, 8855–8865. DOI: 10.1021/jacs.1c03510'[10.0,None,微软雅黑,RGB (1)]
+======================================================================
+SLIDE 9 layout=1_空白
+  background fill type=SOLID (1)
+  [TEXT_BOX (17)] 'TextBox 3' pos=(0.70,0.21) size=(4.38x0.29)
+      P: '原始研究 01｜JACS 2021'[14.0,True,Arial,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 4' pos=(0.70,0.53) size=(11.77x0.50)
+      P: '全文证据｜缺陷协同驱动氧化还原与代谢稳态破坏'[27.0,True,微软雅黑,RGB (1)]
+  [PICTURE (13)] 'Picture 5' pos=(0.52,1.30) size=(6.44x2.04)
+      IMG image.png (1697, 426) ext=png
+  [AUTO_SHAPE (1)] 'Shape 6' pos=(7.19,1.30) size=(5.26x1.30)
+  [TEXT_BOX (17)] 'TextBox 7' pos=(7.45,1.51) size=(4.74x0.92)
+      P: '结构证据｜Fe 取代 + 氧空位'[16.0,True,微软雅黑,RGB (1)] || 'DFT 揭示：OV 结合并解离 H₂O₂，Fe 优化'[16.0,True,微软雅黑,RGB (1)] || 'OH*/O* 吸附，Mo 位点促进 O₂ 脱附。'[16.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 8' pos=(7.19,2.81) size=(5.26x1.30)
+  [TEXT_BOX (17)] 'TextBox 9' pos=(7.45,3.02) size=(4.74x0.92)
+      P: '电子与催化证据｜SPR + 多酶样级联'[16.0,True,微软雅黑,RGB (1)] || 'Fe 辅助能带重构产生离域电子；NIR-II 增强'[16.0,True,微软雅黑,RGB (1)] || 'CAT、OXD、POD 与 NADH 氧化酶样反应。'[16.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 10' pos=(7.19,4.32) size=(5.26x1.41)
+  [TEXT_BOX (17)] 'TextBox 11' pos=(7.45,4.53) size=(4.74x1.02)
+      P: '功能结果｜代谢扰动与体内治疗'[16.0,True,微软雅黑,RGB (1)]
+      P: 'NADH 氧化、线粒体损伤与 ATP 下降互证；'[16.0,True,微软雅黑,RGB (1)]
+      P: 'NIR-II 联合组显著抑制 4T1 肿瘤。'[16.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 12' pos=(0.70,3.48) size=(6.15x2.55)
+      P: '• 氧空位含量：25.0%（MoOₓ：4.2%）'[17.0,None,微软雅黑,SCHEME (2)] || '• 1064 nm 光热转换效率：61.5%'[17.0,None,微软雅黑,SCHEME (2)] || '• GSH 转化率：80%（MoOₓ：50%）'[17.0,None,微软雅黑,SCHEME (2)] || '• Fe–MoOᵥ + NIR-II：4 d 肿瘤消退，16 d 未复发'[17.0,None,微软雅黑,SCHEME (2)]
+  [TEXT_BOX (17)] 'TextBox 13' pos=(0.68,6.10) size=(11.77x0.21)
+      P: '图源：Yu et al., JACS 2021, Scheme 1. DOI: 10.1021/jacs.1c03510；结果与图注已由用户提供全文核验。'[9.0,None,微软雅黑,RGB (1)]
+======================================================================
+SLIDE 10 layout=1_空白
+  background fill type=SOLID (1)
+  [TEXT_BOX (17)] 'TextBox 3' pos=(0.70,0.21) size=(5.21x0.29)
+      P: '原始研究 02｜Nano Today 2024'[14.0,True,Arial,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 4' pos=(0.70,0.53) size=(11.77x0.50)
+      P: 'Gap + Idea：同一种纳米酶如何适应肿瘤异质性？'[29.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 5' pos=(0.68,1.30) size=(3.70x4.17)
+  [TEXT_BOX (17)] 'TextBox 6' pos=(0.99,1.61) size=(3.07x0.47)
+      P: 'RESEARCH GAP'[17.0,True,Arial,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 7' pos=(0.99,2.24) size=(3.07x2.45)
+      P: 'NOX 纳米酶可通过 NADH 氧化扰动 NAD 稳态'[17.0,None,微软雅黑,RGB (1)]
+      P: '但常氧与缺氧肿瘤细胞的敏感性并不一致'[17.0,True,微软雅黑,RGB (1)]
+      P: '单一细胞模型难覆盖代谢共生与空间异质性'[17.0,None,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 8' pos=(0.99,4.84) size=(3.07x0.53)
+      P: '痛点：从单一肿瘤到'[16.0,True,微软雅黑,RGB (1)]
+      P: '多种代谢状态'[16.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 9' pos=(4.74,1.30) size=(7.92x4.17)
+  [TEXT_BOX (17)] 'TextBox 10' pos=(5.05,1.59) size=(7.29x0.50)
+      P: 'CORE IDEA｜Cu₂₋ₓSe 铜缺陷活性中心 + NOX 样催化'[20.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 11' pos=(5.21,2.34) size=(2.14x0.99)
+  [TEXT_BOX (17)] 'TextBox 12' pos=(5.36,2.54) size=(1.82x0.85)
+      P: 'NADH → NAD⁺'[16.0,True,微软雅黑,RGB (1)]
+      P: '扰动氧化还原稳态'[16.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 13' pos=(7.50,2.60) size=(0.62x0.44)
+  [AUTO_SHAPE (1)] 'Shape 14' pos=(8.28,2.19) size=(1.88x1.35)
+  [TEXT_BOX (17)] 'TextBox 15' pos=(8.44,2.40) size=(1.56x1.07)
+      P: '常氧细胞'[16.0,True,微软雅黑,RGB (1)] || 'OXPHOS / ATP'[16.0,True,微软雅黑,RGB (1)] || '供能受扰'[16.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 16' pos=(10.42,2.19) size=(1.88x1.35)
+  [TEXT_BOX (17)] 'TextBox 17' pos=(10.57,2.40) size=(1.56x0.94)
+      P: '缺氧细胞'[16.0,True,微软雅黑,RGB (1)] || '糖酵解 / 乳酸'[16.0,True,微软雅黑,RGB (1)] || '通路受抑'[16.0,True,微软雅黑,RGB (1)]
+  [LINE (9)] 'Straight Connector 18' pos=(9.11,3.65) size=(0.01x0.57)
+  [LINE (9)] 'Straight Connector 19' pos=(11.35,3.65) size=(0.01x0.57)
+  [TEXT_BOX (17)] 'TextBox 20' pos=(5.62,4.38) size=(6.15x0.68)
+      P: '以 NAD/NADH 稳态为共同节点，联结两类代谢依赖；NIR-II 用于增强治疗'[18.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 21' pos=(1.46,5.80) size=(10.42x0.57)
+  [TEXT_BOX (17)] 'TextBox 22' pos=(1.77,5.94) size=(9.79x0.35)
+      P: '关键推进：调控对象由材料活性中心扩展到肿瘤细胞的代谢分工'[18.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 23' pos=(0.68,6.46) size=(11.88x0.33)
+      P: 'Liu, J. et al. Nano Today 2024, 54, 102113. DOI: 10.1016/j.nantod.2023.102113'[10.0,None,微软雅黑,RGB (1)]
+======================================================================
+SLIDE 11 layout=1_空白
+  background fill type=SOLID (1)
+  [TEXT_BOX (17)] 'TextBox 3' pos=(0.70,0.21) size=(5.21x0.29)
+      P: '原始研究 02｜Nano Today 2024'[14.0,True,Arial,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 4' pos=(0.70,0.53) size=(11.77x0.50)
+      P: '全文证据｜NADH 氧化抑制双代谢通路'[27.0,True,微软雅黑,RGB (1)]
+  [PICTURE (13)] 'Picture 5' pos=(0.68,1.25) size=(6.77x5.31)
+      IMG image.png (807, 632) ext=png
+  [AUTO_SHAPE (1)] 'Shape 6' pos=(7.76,1.30) size=(4.69x1.30)
+  [TEXT_BOX (17)] 'TextBox 7' pos=(8.02,1.51) size=(4.17x1.16)
+      P: 'Fig. 4A–C｜代谢读出'[15.0,True,微软雅黑,RGB (1)]
+      P: '常氧/缺氧下 NAD(P)H 均下降；'[15.0,True,微软雅黑,RGB (1)]
+      P: '缺氧乳酸受抑，ATP 均低于对照 30%。'[15.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 8' pos=(7.76,2.81) size=(4.69x1.30)
+  [TEXT_BOX (17)] 'TextBox 9' pos=(8.02,3.02) size=(4.17x0.92)
+      P: 'Fig. 4D–G｜细胞与球体响应'[15.0,True,微软雅黑,RGB (1)]
+      P: 'pH、细胞骨架与 MCTS 活/死染色'[15.0,True,微软雅黑,RGB (1)]
+      P: '共同连接代谢扰动、ROS 与细胞死亡。'[15.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 10' pos=(7.76,4.32) size=(4.69x1.41)
+  [TEXT_BOX (17)] 'TextBox 11' pos=(8.02,4.55) size=(4.17x0.97)
+      P: '关键推进｜双半反应协同'[15.0,True,微软雅黑,RGB (1)]
+      P: 'Cu 空位协同 NADH 脱氢与偏四电子还原'[15.0,True,微软雅黑,RGB (1)]
+      P: '（O₂：n ≈ 3.3；H₂O 选择性约 62%）。'[15.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 12' pos=(7.76,5.94) size=(4.69x0.60)
+      P: '全文补充：NOX 样 Km = 1.18 mM，Vmax = 0.395 μM s⁻¹；\nCu₂₋ₓSe + NIR-II 组肿瘤抑制率 91.8%（14 d，n = 5）。'[10.0,None,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 13' pos=(0.68,6.64) size=(6.77x0.21)
+      P: '图源：Liu et al., Nano Today 2024, Fig. 4. DOI: 10.1016/j.nantod.2023.102113；结果与图注已由全文核验。'[9.0,None,微软雅黑,RGB (1)]
+======================================================================
+SLIDE 12 layout=1_空白
+  background fill type=SOLID (1)
+  [TEXT_BOX (17)] 'TextBox 3' pos=(0.70,0.21) size=(6.46x0.29)
+      P: '原始研究 03｜Advanced Healthcare Materials 2024'[14.0,True,Arial,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 4' pos=(0.70,0.53) size=(11.77x0.50)
+      P: 'Gap + Idea：如何把活性增强精准锁定在溶酶体？'[29.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 5' pos=(0.68,1.30) size=(3.70x4.17)
+  [TEXT_BOX (17)] 'TextBox 6' pos=(0.99,1.61) size=(3.07x0.47)
+      P: 'RESEARCH GAP'[17.0,True,Arial,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 7' pos=(0.99,2.24) size=(3.07x2.45)
+      P: '肿瘤微环境 pH 6.5–6.9，可能限制纳米酶催化活性'[17.0,None,微软雅黑,RGB (1)]
+      P: '溶酶体 pH 3.5–5.5，提供更酸性反应区室'[17.0,None,微软雅黑,RGB (1)]
+      P: '但多数纳米酶难以在溶酶体有效富集'[17.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 8' pos=(0.99,4.84) size=(3.07x0.42)
+      P: '痛点：活性与细胞器定位脱节'[16.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 9' pos=(4.74,1.30) size=(7.92x4.17)
+  [TEXT_BOX (17)] 'TextBox 10' pos=(5.05,1.59) size=(7.29x0.50)
+      P: 'CORE IDEA｜COF_FePc 纳米片的酸响应溶酶体自组装'[20.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 11' pos=(5.10,2.34) size=(1.88x1.04)
+  [TEXT_BOX (17)] 'TextBox 12' pos=(5.26,2.54) size=(1.56x0.85)
+      P: '富负电羟基'[15.0,True,微软雅黑,RGB (1)]
+      P: '+ 刚性二维结构'[15.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 13' pos=(7.14,2.60) size=(0.62x0.44)
+  [AUTO_SHAPE (1)] 'Shape 14' pos=(7.92,2.19) size=(1.98x1.35)
+  [TEXT_BOX (17)] 'TextBox 15' pos=(8.07,2.40) size=(1.67x0.94)
+      P: '酸性溶酶体'[17.0,True,微软雅黑,RGB (1)] || '触发自组装'[17.0,True,微软雅黑,RGB (1)] || '局部富集'[17.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 16' pos=(10.05,2.60) size=(0.62x0.44)
+  [AUTO_SHAPE (1)] 'Shape 17' pos=(10.83,2.19) size=(1.46x1.35)
+  [TEXT_BOX (17)] 'TextBox 18' pos=(10.94,2.40) size=(1.25x0.94)
+      P: '多酶样活性'[16.0,True,微软雅黑,RGB (1)] || '随 pH 降低'[16.0,True,微软雅黑,RGB (1)] || '而增强'[16.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 19' pos=(8.49,3.70) size=(0.57x0.57)
+  [TEXT_BOX (17)] 'TextBox 20' pos=(5.31,4.43) size=(6.77x0.60)
+      P: 'ROS 生成 + GSH 氧化 → 溶酶体损伤 → 铁死亡 / 凋亡，并与光热协同'[18.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 21' pos=(1.46,5.80) size=(10.42x0.57)
+  [TEXT_BOX (17)] 'TextBox 22' pos=(1.77,5.94) size=(9.79x0.35)
+      P: '关键推进：把酸性从“限制条件”转化为细胞器定位与活性增强信号'[18.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 23' pos=(0.68,6.46) size=(11.88x0.33)
+      P: 'Rong, M.; Liu, J.; Lu, L. Adv. Healthcare Mater. 2024, 13, e2400325. DOI: 10.1002/adhm.202400325（原始研究；摘要级核验；机制图据摘要整理）'[10.0,None,微软雅黑,RGB (1)]
+======================================================================
+SLIDE 13 layout=1_空白
+  background fill type=SOLID (1)
+  [TEXT_BOX (17)] 'TextBox 3' pos=(0.70,0.21) size=(6.46x0.29)
+      P: '原始研究 03｜Advanced Healthcare Materials 2024'[14.0,True,Arial,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 4' pos=(0.70,0.53) size=(11.77x0.50)
+      P: '全文证据｜溶酶体组装驱动多酶级联与铁死亡'[27.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 29' pos=(0.68,6.27) size=(11.77x0.52)
+      P: '图源：Rong et al., Adv. Healthcare Mater. 2024, Scheme 1. DOI: 10.1002/adhm.202400325；结果与图注已由用户提供全文核验。'[9.0,None,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 30' pos=(5.68,1.30) size=(6.77x1.30)
+  [TEXT_BOX (17)] 'TextBox 31' pos=(5.94,1.48) size=(6.25x0.99)
+      P: '定位与组装｜Fig. 2–3'[16.0,True,None,RGB (1)]
+      P: '4 h 溶酶体共定位 PCC = 0.91；Bio-TEM 显示'[15.0,None,None,RGB (1)] || '溶酶体内聚集，酸性 pH 触发粒径增长。'[15.0,None,None,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 32' pos=(5.68,2.81) size=(6.77x1.30)
+  [TEXT_BOX (17)] 'TextBox 33' pos=(5.94,2.99) size=(6.25x1.04)
+      P: '多酶级联与细胞死亡｜Fig. 4–5'[16.0,True,None,RGB (1)]
+      P: '酸性增强 OXD/SOD/POD 样活性；808 nm 联合组'[15.0,None,None,RGB (1)] || '凋亡率 49.6%，GSH 下降、LPO 上升、GPX4 下调。'[15.0,None,None,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 34' pos=(5.68,4.32) size=(6.77x1.41)
+  [TEXT_BOX (17)] 'TextBox 35' pos=(5.94,4.53) size=(6.25x1.08)
+      P: '关键推进'[17.0,True,None,RGB (1)]
+      P: '先在溶酶体内聚集并增强催化，再通过 LMP、'[16.0,None,None,RGB (1)] || 'GSH 消耗与 GPX4 下调连接凋亡和铁死亡。'[16.0,None,None,RGB (1)]
+  [PICTURE (13)] 'Picture 36' pos=(0.68,1.30) size=(4.90x4.69)
+      IMG image.png (1500, 1621) ext=png
+======================================================================
+SLIDE 14 layout=1_空白
+  background fill type=SOLID (1)
+  [TEXT_BOX (17)] 'TextBox 3' pos=(0.70,0.25) size=(11.56x0.57)
+      P: '三篇工作的递进：不是材料替换，而是问题尺度升级'[30.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 4' pos=(0.70,0.92) size=(11.77x0.36)
+      P: '每一步都保留上一层的催化基础，同时加入新的生物学约束。'[16.0,None,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 5' pos=(0.68,1.51) size=(3.65x4.06)
+  [AUTO_SHAPE (1)] 'Shape 6' pos=(4.84,1.51) size=(3.65x4.06)
+  [AUTO_SHAPE (1)] 'Shape 7' pos=(9.01,1.51) size=(3.65x4.06)
+  [TEXT_BOX (17)] 'TextBox 8' pos=(0.99,1.77) size=(3.02x0.64)
+      P: '01｜材料活性中心'[21.0,True,微软雅黑,RGB (1)]
+      P: 'JACS 2021'[13.0,None,Arial,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 9' pos=(0.99,2.60) size=(3.02x2.40)
+      P: 'Gap'[13.0,True,Arial,RGB (1)]
+      P: '类酶中心协同不足'[17.0,True,微软雅黑,RGB (1)]
+      P: 'Strategy'[13.0,True,Arial,RGB (1)]
+      P: 'Fe 取代 + 氧空位 + NIR-II'[17.0,None,微软雅黑,RGB (1)]
+      P: 'Advance'[13.0,True,Arial,RGB (1)]
+      P: '化学催化与光电子响应协同'[17.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 10' pos=(5.16,1.77) size=(3.02x0.64)
+      P: '02｜细胞代谢网络'[21.0,True,微软雅黑,RGB (1)]
+      P: 'Nano Today 2024'[13.0,None,Arial,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 11' pos=(5.16,2.60) size=(3.02x2.65)
+      P: 'Gap'[13.0,True,Arial,RGB (1)]
+      P: '常氧 / 缺氧敏感性不同'[17.0,True,微软雅黑,RGB (1)]
+      P: 'Strategy'[13.0,True,Arial,RGB (1)]
+      P: 'Cu₂₋ₓSe + NOX 样 NADH 氧化'[17.0,None,微软雅黑,RGB (1)]
+      P: 'Advance'[13.0,True,Arial,RGB (1)]
+      P: '共同代谢节点连接双通路干预'[17.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 12' pos=(9.32,1.77) size=(3.02x0.62)
+      P: '03｜亚细胞动态结构'[21.0,True,微软雅黑,RGB (1)]
+      P: 'Adv. Healthcare Mater. 2024'[12.0,None,Arial,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 13' pos=(9.32,2.60) size=(3.02x2.40)
+      P: 'Gap'[13.0,True,Arial,RGB (1)]
+      P: '活性与溶酶体定位脱节'[17.0,True,微软雅黑,RGB (1)]
+      P: 'Strategy'[13.0,True,Arial,RGB (1)]
+      P: 'COF_FePc 酸响应自组装'[17.0,None,微软雅黑,RGB (1)]
+      P: 'Advance'[13.0,True,Arial,RGB (1)]
+      P: '定位组装增强多酶活性与铁死亡'[17.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 14' pos=(4.38,3.18) size=(0.42x0.47)
+  [AUTO_SHAPE (1)] 'Shape 15' pos=(8.54,3.18) size=(0.42x0.47)
+  [AUTO_SHAPE (1)] 'Shape 16' pos=(0.99,5.89) size=(11.35x0.60)
+  [TEXT_BOX (17)] 'TextBox 17' pos=(1.25,6.02) size=(10.83x0.36)
+      P: '递进不是“Fe → Cu → Fe”，而是“中心构筑 → 代谢适配 → 细胞器精准化”'[19.0,True,微软雅黑,RGB (1)]
+======================================================================
+SLIDE 15 layout=1_空白
+  background fill type=SOLID (1)
+  [TEXT_BOX (17)] 'TextBox 3' pos=(0.70,0.25) size=(11.56x0.57)
+      P: '研究进展：从“高活性”走向“可控、适配、精准”'[30.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 4' pos=(0.68,1.35) size=(3.65x3.65)
+  [AUTO_SHAPE (1)] 'Shape 5' pos=(4.84,1.35) size=(3.65x3.65)
+  [AUTO_SHAPE (1)] 'Shape 6' pos=(9.01,1.35) size=(3.65x3.65)
+  [TEXT_BOX (17)] 'TextBox 7' pos=(0.99,1.67) size=(3.02x0.87)
+      P: '可控'[34.0,True,微软雅黑,RGB (1)]
+      P: '缺陷中心协同'[18.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 8' pos=(1.04,2.76) size=(2.92x1.56)
+      P: '把底物作用、电子结构与 NIR-II 响应合并设计'[17.0,None,微软雅黑,RGB (1)]
+      P: '提高破坏氧化还原 / 代谢稳态的能力'[17.0,None,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 9' pos=(5.16,1.67) size=(3.02x0.87)
+      P: '适配'[34.0,True,微软雅黑,RGB (1)]
+      P: '代谢异质性干预'[18.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 10' pos=(5.21,2.76) size=(2.92x1.56)
+      P: '以 NAD/NADH 稳态连接常氧与缺氧细胞'[17.0,None,微软雅黑,RGB (1)]
+      P: '由单一 ROS 杀伤拓展至能量代谢与乳酸通路'[17.0,None,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 11' pos=(9.32,1.67) size=(3.02x0.87)
+      P: '精准'[34.0,True,微软雅黑,RGB (1)]
+      P: '细胞器定位组装'[18.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 12' pos=(9.38,2.76) size=(2.92x1.56)
+      P: '用溶酶体酸性触发原位结构变化'[17.0,None,微软雅黑,RGB (1)]
+      P: '把多酶样活性、GSH 消耗与铁死亡联动'[17.0,None,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 13' pos=(1.51,5.42) size=(10.31x0.89)
+  [TEXT_BOX (17)] 'TextBox 14' pos=(1.88,5.60) size=(9.58x0.60)
+      P: '共同趋势：纳米酶不再只是“催化剂”，而是可响应、可组装、可重写细胞稳态的功能材料'[18.0,True,微软雅黑,RGB (1)]
+======================================================================
+SLIDE 16 layout=1_空白
+  background fill type=SOLID (1)
+  [TEXT_BOX (17)] 'TextBox 3' pos=(0.70,0.25) size=(11.77x0.57)
+      P: '挑战与未来：机制定量、体内复杂性与可转化评价'[30.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 4' pos=(0.68,1.25) size=(5.68x2.19)
+  [AUTO_SHAPE (1)] 'Shape 5' pos=(6.77,1.25) size=(5.68x2.19)
+  [AUTO_SHAPE (1)] 'Shape 6' pos=(0.68,3.80) size=(5.68x2.19)
+  [AUTO_SHAPE (1)] 'Shape 7' pos=(6.77,3.80) size=(5.68x2.19)
+  [TEXT_BOX (17)] 'TextBox 8' pos=(0.99,1.51) size=(5.05x0.42)
+      P: '01｜活性中心的原位证据'[20.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 9' pos=(0.99,2.10) size=(5.05x0.99)
+      P: '挑战：缺陷在反应与体内环境中可能动态重构。'[16.0,None,微软雅黑,RGB (1)]
+      P: '未来：原位 /  Operando 谱学 + 同位素动力学 + 理论计算闭环定量。'[16.0,None,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 10' pos=(7.08,1.51) size=(5.05x0.42)
+      P: '02｜选择性与正常组织安全'[20.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 11' pos=(7.08,2.10) size=(5.05x0.99)
+      P: '挑战：ROS、GSH 与 NADH 干预并非肿瘤专属。'[16.0,None,微软雅黑,RGB (1)]
+      P: '未来：空间 / 时间双重门控，系统评价脱靶氧化与长期毒性。'[16.0,None,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 12' pos=(0.99,4.06) size=(5.05x0.42)
+      P: '03｜异质模型与药代真实性'[20.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 13' pos=(0.99,4.66) size=(5.05x1.21)
+      P: '挑战：单一细胞 / 小鼠模型难覆盖患者代谢与免疫差异。'[16.0,None,微软雅黑,RGB (1)]
+      P: '未来：类器官、空间组学、蛋白冠与清除路径联合评估。'[16.0,None,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 14' pos=(7.08,4.06) size=(5.05x0.42)
+      P: '04｜治疗窗口与可重复制造'[20.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 15' pos=(7.08,4.66) size=(5.05x1.21)
+      P: '挑战：NIR-II 穿透、剂量、组装一致性与批次差异需统一。'[16.0,None,微软雅黑,RGB (1)]
+      P: '未来：标准化缺陷表征、剂量—光照窗口和可放大制备。'[16.0,None,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 16' pos=(0.68,6.30) size=(11.77x0.36)
+      P: '下一步的核心不是继续堆叠功能，而是建立“结构—活性—定位—体内结局”的可验证因果关系。'[18.0,True,微软雅黑,RGB (1)]
+======================================================================
+SLIDE 17 layout=1_空白
+  background fill type=SOLID (1)
+  [TEXT_BOX (17)] 'TextBox 3' pos=(0.70,0.25) size=(10.42x0.57)
+      P: '核心参考文献｜谢谢聆听'[30.0,True,微软雅黑,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 4' pos=(0.68,1.15) size=(11.77x1.04)
+  [TEXT_BOX (17)] 'TextBox 5' pos=(0.94,1.32) size=(11.25x0.73)
+      P: '[综述] '[14.0,True,微软雅黑,RGB (1)] || 'Huang, Y.; Ren, J.; Qu, X. Nanozymes: Classification, Catalytic Mechanisms, Activity Regulation, and Applications. '[13.0,None,Arial,RGB (1)] || 'Chemical Reviews'[13.0,None,Arial,RGB (1)] || ' 2019, 119(6), 4357–4412. DOI: 10.1021/acs.chemrev.8b00672.'[13.0,None,Arial,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 6' pos=(0.68,2.34) size=(11.77x1.04)
+  [TEXT_BOX (17)] 'TextBox 7' pos=(0.94,2.52) size=(11.25x0.73)
+      P: '[原始研究 1] '[14.0,True,微软雅黑,RGB (1)] || 'Yu, B.; Wang, W.; Sun, W.; Jiang, C.; Lu, L. Defect Engineering Enables Synergistic Action of Enzyme-Mimicking Active Centers for High-Efficiency Tumor Therapy. '[13.0,None,Arial,RGB (1)] || 'J. Am. Chem. Soc.'[13.0,None,Arial,RGB (1)] || ' 2021, 143(23), 8855–8865. DOI: 10.1021/jacs.1c03510.'[13.0,None,Arial,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 8' pos=(0.68,3.54) size=(11.77x1.04)
+  [TEXT_BOX (17)] 'TextBox 9' pos=(0.94,3.72) size=(11.25x0.73)
+      P: '[原始研究 2] '[14.0,True,微软雅黑,RGB (1)] || 'Liu, J.; Yu, B.; Rong, M.; Sun, W.; Lu, L. A new strategy to fight tumor heterogeneity: Integrating metal-defect active centers within NADH oxidase nanozymes. '[13.0,None,Arial,RGB (1)] || 'Nano Today'[13.0,None,Arial,RGB (1)] || ' 2024, 54, 102113. DOI: 10.1016/j.nantod.2023.102113.'[13.0,None,Arial,RGB (1)]
+  [AUTO_SHAPE (1)] 'Shape 10' pos=(0.68,4.74) size=(11.77x1.04)
+  [TEXT_BOX (17)] 'TextBox 11' pos=(0.94,4.92) size=(11.25x0.73)
+      P: '[原始研究 3] '[14.0,True,微软雅黑,RGB (1)] || 'Rong, M.; Liu, J.; Lu, L. Self-Assembly of 2D Polyphthalocyanine in Lysosome Enables Multienzyme Activity Enhancement to Induce Tumor Ferroptosis. '[13.0,None,Arial,RGB (1)] || 'Advanced Healthcare Materials'[13.0,None,Arial,RGB (1)] || ' 2024, 13(15), e2400325. DOI: 10.1002/adhm.202400325.'[13.0,None,Arial,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 12' pos=(0.68,6.04) size=(11.77x0.50)
+      P: '谢谢聆听｜请批评指正'[28.0,True,微软雅黑,RGB (1)]
+  [TEXT_BOX (17)] 'TextBox 13' pos=(0.68,6.58) size=(11.77x0.23)
+      P: '引用计数：OpenAlex；论文原图均在对应页标注来源。'[10.0,None,微软雅黑,RGB (1)]
