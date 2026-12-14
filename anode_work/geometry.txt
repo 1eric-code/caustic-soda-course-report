@@ -1,0 +1,128 @@
+===== slide 27 | layout=3_标题幻灯片
+图片 11                        type=PICTURE (13)           L=23.30 T=0.48 W=9.85 H=1.89
+    image: blob
+    ext=png dpi=(192, 192) px=800x360
+圆角矩形 14                      type=AUTO_SHAPE (1)         L=0.03 T=17.25 W=8.41 H=1.80
+    text: 01  背景与原理
+圆角矩形 15                      type=AUTO_SHAPE (1)         L=8.49 T=17.25 W=8.41 H=1.80
+    text: 02  碳基、金属与硅基
+圆角矩形 16                      type=AUTO_SHAPE (1)         L=16.96 T=17.25 W=8.41 H=1.80
+    text: 03  氧化物与硫化物
+圆角矩形 17                      type=AUTO_SHAPE (1)         L=25.43 T=17.25 W=8.41 H=1.80
+    text: 04  框架材料与展望
+圆角矩形 1                       type=AUTO_SHAPE (1)         L=0.37 T=0.40 W=22.23 H=1.80
+    text: 共价有机框架与碳纳米管共同储锂
+TextBox 18                   type=TEXT_BOX (17)          L=31.67 T=16.17 W=1.59 H=0.79
+    text: 27
+TextBox 19                   type=TEXT_BOX (17)          L=0.77 T=2.65 W=16.01 H=1.16
+    text: 光谱跟踪亚胺键及芳香环在循环中的变化
+图4 | 10.1038/s41467-018-02889-7 type=PICTURE (13)           L=2.49 T=4.05 W=12.63 H=10.13
+    image: blob
+    ext=jpg dpi=(72, 72) px=1077x864
+TextBox 21                   type=TEXT_BOX (17)          L=0.71 T=14.23 W=16.19 H=0.77
+    text: Nat. Commun. 2018, 9(1), 576
+TextBox 22                   type=TEXT_BOX (17)          L=17.99 T=2.86 W=15.00 H=1.03
+    text: 在导电碳管上原位生长 COF
+TextBox 23                   type=TEXT_BOX (17)          L=17.99 T=4.02 W=15.03 H=2.22
+    text: 让醛基与氨基单体在碳纳米管表面缩合，室温反应 5 小时，得到亚胺连接的薄层框架。
+TextBox 24                   type=TEXT_BOX (17)          L=17.99 T=6.96 W=15.00 H=1.03
+    text: 光谱揭示有机位点参与反应
+TextBox 25                   type=TEXT_BOX (17)          L=17.99 T=8.12 W=15.03 H=2.22
+    text: 比较不同电位的拉曼和红外光谱，跟踪C=N 键与芳香环相关谱带的可逆变化。
+TextBox 26                   type=TEXT_BOX (17)          L=17.99 T=11.06 W=15.00 H=1.03
+    text: 复合物第 500 圈容量为 1021 mAh/g
+TextBox 27                   type=TEXT_BOX (17)          L=17.99 T=12.22 W=15.03 H=2.22
+    text: 电流密度为 100 mA/g。仅按 COF 组分估算得到 1536 mAh/g，首效仅为 41.3%。
+TextBox 28                   type=TEXT_BOX (17)          L=0.95 T=15.27 W=30.59 H=1.67
+    text: 比较材料时应采用复合物的实测容量，并单独核算低首效造成的锂损失。
+===== slide 28 | layout=3_标题幻灯片
+图片 11                        type=PICTURE (13)           L=23.30 T=0.48 W=9.85 H=1.89
+    image: blob
+    ext=png dpi=(192, 192) px=800x360
+圆角矩形 14                      type=AUTO_SHAPE (1)         L=0.03 T=17.25 W=8.41 H=1.80
+    text: 01  背景与原理
+圆角矩形 15                      type=AUTO_SHAPE (1)         L=8.49 T=17.25 W=8.41 H=1.80
+    text: 02  碳基、金属与硅基
+圆角矩形 16                      type=AUTO_SHAPE (1)         L=16.96 T=17.25 W=8.41 H=1.80
+    text: 03  氧化物与硫化物
+圆角矩形 17                      type=AUTO_SHAPE (1)         L=25.43 T=17.25 W=8.41 H=1.80
+    text: 04  框架材料与展望
+圆角矩形 1                       type=AUTO_SHAPE (1)         L=0.37 T=0.40 W=22.23 H=1.80
+    text: 共价有机框架也能调节金属锂沉积
+TextBox 18                   type=TEXT_BOX (17)          L=31.67 T=16.17 W=1.59 H=0.79
+    text: 28
+TextBox 19                   type=TEXT_BOX (17)          L=0.77 T=2.65 W=16.01 H=1.16
+    text: 多孔 COF 界面层的合成和离子输运示意
+图1 | 10.1002/anie.202319355  type=PICTURE (13)           L=0.71 T=4.61 W=16.19 H=9.00
+    image: blob
+    ext=jpg dpi=(72, 72) px=2079x1156
+TextBox 21                   type=TEXT_BOX (17)          L=0.71 T=13.67 W=16.19 H=0.77
+    text: Angew. Chem. Int. Ed. 2024, 63(11), e202319355
+TextBox 22                   type=TEXT_BOX (17)          L=17.99 T=2.86 W=15.00 H=1.03
+    text: 制备多孔框架并覆盖金属界面
+TextBox 23                   type=TEXT_BOX (17)          L=17.99 T=4.02 W=15.03 H=2.22
+    text: 以 HAHATN 和 PMDA 为单体，在 180 °C溶剂热反应 5 天，再在铜或锂表面制备涂层。
+TextBox 24                   type=TEXT_BOX (17)          L=17.99 T=6.96 W=15.00 H=1.03
+    text: 检查成膜质量与沉积形貌
+TextBox 25                   type=TEXT_BOX (17)          L=17.99 T=8.12 W=15.03 H=2.22
+    text: 对比涂覆前后的锂沉积形貌，结合锂铜电池的沉积与剥离效率评价界面稳定性。
+TextBox 26                   type=TEXT_BOX (17)          L=17.99 T=11.06 W=15.00 H=1.03
+    text: 锂铜电池循环 400 圈，效率约为 99%
+TextBox 27                   type=TEXT_BOX (17)          L=17.99 T=12.22 W=15.03 H=2.22
+    text: 测试条件为 0.5 mA/cm²、0.5 mAh/cm²。配磷酸铁锂的电池循环 150 圈后保持约 91%。
+TextBox 28                   type=TEXT_BOX (17)          L=0.95 T=15.27 W=30.59 H=1.67
+    text: 这里的 COF 主要调节离子通量，应以沉积效率和全电池寿命评价其作用。
+===== slide 29 | layout=3_标题幻灯片
+图片 11                        type=PICTURE (13)           L=23.30 T=0.48 W=9.85 H=1.89
+    image: blob
+    ext=png dpi=(192, 192) px=800x360
+圆角矩形 14                      type=AUTO_SHAPE (1)         L=0.03 T=17.25 W=8.41 H=1.80
+    text: 01  背景与原理
+圆角矩形 15                      type=AUTO_SHAPE (1)         L=8.49 T=17.25 W=8.41 H=1.80
+    text: 02  碳基、金属与硅基
+圆角矩形 16                      type=AUTO_SHAPE (1)         L=16.96 T=17.25 W=8.41 H=1.80
+    text: 03  氧化物与硫化物
+圆角矩形 17                      type=AUTO_SHAPE (1)         L=25.43 T=17.25 W=8.41 H=1.80
+    text: 04  框架材料与展望
+圆角矩形 1                       type=AUTO_SHAPE (1)         L=0.37 T=0.40 W=22.23 H=1.80
+    text: 怎样判断负极改性能否提高电芯性能？
+TextBox 18                   type=TEXT_BOX (17)          L=31.67 T=16.17 W=1.59 H=0.79
+    text: 29
+TextBox 19                   type=TEXT_BOX (17)          L=1.24 T=2.62 W=31.54 H=1.67
+    text: 把材料、极片和电芯分开评价，才能判断容量增益来自哪里。
+Table 20                     type=TABLE (19)             L=1.24 T=4.71 W=31.35 H=10.00
+    TABLE rows=5 cols=3
+TextBox 21                   type=TEXT_BOX (17)          L=1.24 T=15.21 W=30.16 H=1.67
+    text: 优先采用同一研究、相同工况下的对照结果，避免按比容量对不同体系直接排名。
+===== slide 30 | layout=3_标题幻灯片
+图片 11                        type=PICTURE (13)           L=23.30 T=0.48 W=9.85 H=1.89
+    image: blob
+    ext=png dpi=(192, 192) px=800x360
+圆角矩形 14                      type=AUTO_SHAPE (1)         L=0.03 T=17.25 W=8.41 H=1.80
+    text: 01  背景与原理
+圆角矩形 15                      type=AUTO_SHAPE (1)         L=8.49 T=17.25 W=8.41 H=1.80
+    text: 02  碳基、金属与硅基
+圆角矩形 16                      type=AUTO_SHAPE (1)         L=16.96 T=17.25 W=8.41 H=1.80
+    text: 03  氧化物与硫化物
+圆角矩形 17                      type=AUTO_SHAPE (1)         L=25.43 T=17.25 W=8.41 H=1.80
+    text: 04  框架材料与展望
+圆角矩形 1                       type=AUTO_SHAPE (1)         L=0.37 T=0.40 W=22.23 H=1.80
+    text: 总结与展望：从材料选择到全电池验证
+TextBox 18                   type=TEXT_BOX (17)          L=31.67 T=16.17 W=1.59 H=0.79
+    text: 30
+TextBox 19                   type=TEXT_BOX (17)          L=1.24 T=2.62 W=31.54 H=1.67
+    text: 快充优先改善传输，高容量材料优先控制形变，两者都要减少不可逆耗锂。
+Table 20                     type=TABLE (19)             L=1.24 T=4.71 W=31.35 H=10.00
+    TABLE rows=5 cols=3
+TextBox 21                   type=TEXT_BOX (17)          L=1.24 T=15.21 W=30.16 H=1.67
+    text: 在相同正极、面容量和锂库存下，比较可用能量、充电时间、寿命与制造成本。
+===== slide 31 | layout=1_标题幻灯片
+请勿抄袭搬运！盗版必究稻壳儿智宇PPT原创模板      type=FREEFORM (5)           L=0.00 T=4.80 W=33.87 H=8.82
+请勿抄袭搬运！盗版必究稻壳儿智宇PPT原创模板      type=FREEFORM (5)           L=0.00 T=4.80 W=33.87 H=8.82
+请勿抄袭搬运！盗版必究稻壳儿智宇PPT原创模板      type=AUTO_SHAPE (1)         L=0.85 T=7.28 W=32.17 H=2.83
+    text: 感谢聆听，敬请指正
+图片 1                         type=PICTURE (13)           L=14.32 T=1.84 W=5.22 H=5.21
+    image: blob
+    ext=png dpi=(192, 192) px=638x656
+请勿抄袭搬运！盗版必究稻壳儿智宇PPT原创模板      type=AUTO_SHAPE (1)         L=1.06 T=10.21 W=31.75 H=1.64
+    text: Thank you for your attention

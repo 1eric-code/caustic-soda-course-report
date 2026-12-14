@@ -1,0 +1,100 @@
+419761	LIB_Anode_Synthesis_References 2026-12-9 18-46-26\LIB_Anode_Synthesis_References 2026-12-9 18-46-26.rdf
+1781202	files\1229\Zheng 等 - 2014 - High lithium anodic performance of highly nitrogen-doped porous carbon prepared from a metal-organic.pdf
+4515888	files\1230\Nagendran 等 - 2024 - Cation ordering in low-temperature niobium-rich NbWO bronzes New anodes for high-rate Li-ion batter.pdf
+782460	files\1231\Li 等 - 2017 - Atomic structure of sensitive battery materials and interfaces revealed by cryo–electron microscopy.pdf
+4669112	files\1232\Lei 等 - 2018 - Boosting lithium storage in covalent organic framework via activation of 14-electron redox chemistry.pdf
+6677008	files\1233\Khan 等 - 2024 - Innovative Solutions for High-Performance Silicon Anodes in Lithium-Ion Batteries Overcoming Challe.pdf
+9152318	files\1234\Hong 等 - 2024 - In Situ Cyclized Polyacrylonitrile Coating Key to Stabilizing Porous High‐Entropy Oxide Anodes for.pdf
+8853936	files\1235\Griffith 等 - 2018 - Niobium tungsten oxides for high-rate lithium-ion energy storage.pdf
+3215750	files\1236\Chen 等 - 2018 - MoS 2 ‐on‐MXene Heterostructures as Highly Reversible Anode Materials for Lithium‐Ion Batteries.pdf
+4111345	files\1237\Zhang 等 - 2020 - Kinetic pathways of ionic transport in fast-charging lithium titanate.pdf
+6432816	files\1238\Liu 等 - 2014 - A pomegranate-inspired nanoscale design for large-volume-change lithium battery anodes.pdf
+502586	files\1239\Tarascon和Armand - 2001 - Issues and challenges facing rechargeable lithium batteries.pdf
+2260533	files\1240\Goodenough和Park - 2013 - The Li-ion rechargeable battery a perspective.pdf
+381479	files\1241\Yazami和Touzain - 1983 - A reversible graphite-lithium negative electrode for electrochemical generators.pdf
+4695142	files\1242\Liu 等 - 2012 - A Yolk-Shell Design for Stabilized and Scalable Li-Ion Battery Alloy Anodes.pdf
+10189199	files\1243\Liao 等 - 2024 - Advancement of Sb–based anodes for rechargeable lithium–ion and sodium–ion batteries.pdf
+700525	files\1244\Bao 等 - 2007 - Chemical reduction of three-dimensional silica micro-assemblies into microporous silicon replicas.pdf
+1910617	files\1245\Sun 等 - 2019 - Coordination‐Induced Interlinked Covalent‐ and Metal–Organic‐Framework Hybrids for Enhanced Lithium.pdf
+5875214	files\1246\Vishweswariah 等 - 2025 - Evaluation and Characterization of SEI Composition in Lithium Metal and Anode‐Free Lithium Batteries.pdf
+317646	files\1247\Zhang 等 - 2012 - Formation of Fe2O3 Microboxes with Hierarchical Shell Structures from Metal–Organic Frameworks and T.pdf
+1516720	files\1248\Chan 等 - 2007 - High-performance lithium battery anodes using silicon nanowires.pdf
+1673206	files\1249\Magasinski 等 - 2010 - High-performance lithium-ion anodes using a hierarchical bottom-up approach.pdf
+927301	files\1250\Augustyn 等 - 2013 - High-rate electrochemical energy storage through Li+ intercalation pseudocapacitance.pdf
+2057466	files\1251\Lou 等 - 2008 - Hollow Micro‐Nanostructures Synthesis and Applications.pdf
+2450194	files\1252\Lin 等 - 2024 - In Situ NMR Verification for Stacking Pressure‐Induced Lithium Deposition and Dead Lithium in Anode‐.pdf
+1193199	files\1253\Chang和Chen - 2011 - l -Cysteine-Assisted Synthesis of Layered MoS2Graphene Composites with Excellent Electrochemical Pe.pdf
+5029252	files\1254\Lin 等 - 2016 - Layered reduced graphene oxide with nanoscale interlayer gaps as a stable host for lithium metal ano.pdf
+1355426	files\1255\Stephenson 等 - 2014 - Lithium ion battery applications of molybdenum disulfide (MoS 2) nanocomposites.pdf
+993229	files\1256\Yu 等 - 2013 - Mesoporous Li4Ti5O12 Hollow Spheres with Enhanced Lithium Storage Capability.pdf
+5323172	files\1257\Wang 等 - 2025 - Molecular engineering of two-dimensional polyamide interphase layers for anode-free lithium metal ba.pdf
+801624	files\1258\Poizot 等 - 2000 - Nano-sized transition-metal oxides as negative-electrode materials for lithium-ion batteries.pdf
+1705475	files\1259\Bruce 等 - 2008 - Nanomaterials for rechargeable lithium batteries.pdf
+14631952	files\1260\Hu 等 - 2025 - Review of Thin Lithium Metal Battery Anode Fabrication – Microstructure – Electrochemistry Relations.pdf
+4093861	files\1261\Lin 等 - 2017 - Reviving the lithium metal anode for high-energy batteries.pdf
+2497749	files\1262\Ko 等 - 2016 - Scalable synthesis of silicon-nanolayer-embedded graphite for high-energy lithium-ion batteries.pdf
+7356310	files\1263\Liu 等 - 2012 - Size-Dependent Fracture of Silicon Nanoparticles During Lithiation.pdf
+3012648	files\1264\Grey和Tarascon - 2016 - Sustainability and in situ monitoring in battery development.pdf
+418090	files\1265\Idota 等 - 1997 - Tin-Based Amorphous Oxide A High-Capacity Lithium-Ion-Storage Material.pdf
+58760858	files\1266\Cheng 等 - 2017 - Toward Safe Lithium Metal Anode in Rechargeable Batteries A Review.pdf
+1085341	files\1267\Dahn 等 - 1995 - Mechanisms for Lithium Insertion in Carbonaceous Materials.pdf
+1557111	files\1268\Yang 等 - 2024 - Rapid Joule Heating-Induced Welding of Silicon and Graphene for Enhanced Lithium- Ion Battery Anodes.pdf
+10722336	files\1269\Wang 等 - 2025 - An oxygen-deficient GeGeO2C anode for lithium ion batteries with enhanced reversible energy storag.pdf
+11468437	files\1270\Pakseresht 等 - 2025 - Atomic layer deposition for protecting lithium metal anodes to high-voltage battery applications.pdf
+9887838	files\1271\Xiong 等 - 2025 - Ball-Milling-Assisted Magnesiothermic Reduction of Clay Minerals to Nano-Si as High-Performance Lith.pdf
+11786344	files\1272\Matsumura 等 - 2025 - Cation-Disordered Structure in Li3VO4 Anodes Achieved via Simple Spray-Drying for Unprecedented Rate.pdf
+10722153	files\1273\Song 等 - 2026 - Cellulose acetate-derived self-supporting SiC nanofiber anodes toward lithium-ion batteries.pdf
+11585513	files\1274\Lu 等 - 2026 - Constructing Functional Lithium-Ion Transport Interfaces by In-Situ Growth and Transformation on Che.pdf
+3321687	files\1275\Liu 等 - 2024 - Co‐Assembly of Polyoxometalates and Porphyrins as Anode for High‐Performance Lithium‐Ion Batteries.pdf
+6787695	files\1276\Xue 等 - 2024 - Covalent Organic Framework-Based Materials for Advanced Lithium Metal Batteries.pdf
+33561007	files\1277\Liu 等 - 2026 - Crystal Engineering Breaking “Fast-Charging” Limit of Anode Materials in Lithium-Ion Batteries.pdf
+7372441	files\1278\Liu 等 - 2025 - Dynamic Gradient Oxygen Layer Enables Stable Sn Anode for Lithium Storage.pdf
+6766534	files\1279\Yang 等 - 2025 - Electroactive tetrathiafulvalene-based covalent organic framework with thiophene units as anode for.pdf
+12264537	files\1280\Chen 等 - 2025 - Enabling the Li+ transport and interfacial stability of SiOx anode Rigid-soft coupling multifunctio.pdf
+12384289	files\1281\Nie 等 - 2026 - Engineering heterogeneous SnO2SnS2 quantum dots anchored on graphene oxide as anode materials for h.pdf
+5070069	files\1282\Huang 等 - 2025 - Engineering Stress‐Potential Coupled Interface on Ultrathin Lithium Anodes Toward 450 Wh Kg −1 ‐Leve.pdf
+8041333	files\1283\Jang 等 - 2025 - Enhancing lithium-ion battery kinetics and stability leveraging hybrid 1T2H MoS2–graphene heterostr.pdf
+5775426	files\1284\Huang 等 - 2025 - Exploring covalent organic frameworks as high-capacity and long-cycling anode materials for lithium-.pdf
+2985467	files\1285\Zhan 等 - 2025 - Fast phase transformation of micrometer-scale single-crystal TiNb2O7 anode for Ah-level fast-chargin.pdf
+16213397	files\1286\Fan 等 - 2024 - Fe3+-substitutional doping of nanostructured single-crystal TiNb2O7 for long-stable cycling of ultra.pdf
+54306056	files\1287\Liu 等 - 2025 - FIB-SEM Emerging MultimodalMultiscale Characterization Techniques for Advanced Battery Development.pdf
+18465362	files\1288\Bandyopadhyay 等 - 2024 - Hierarchically nanofibers embedded with NiMnS nanocrystals as anode for high-performance lithium-ion.pdf
+3898418	files\1289\Zhang 等 - 2024 - High Entropy Oxide Duplex Yolk–Shell Structure with Isogenic AmorphousCrystalline Heterophase as a.pdf
+5445424	files\1290\Zhou 等 - 2024 - High‐Performance Yolk‐Shell Structured Silicon‐Carbon Composite Anode Preparation via One‐Step Gas‐P.pdf
+5949652	files\1291\Yue 等 - 2024 - In situ interface engineering of highly nitrogen-rich triazine-based covalent organic frameworks for.pdf
+90061140	files\1292\Cheng 等 - 2025 - In Situ TEM Characterization of Battery Materials.pdf
+27737053	files\1293\Pin 等 - 2024 - In situ X-ray based analysis of anode materials for lithium-ion batteries Current status and future.pdf
+14269484	files\1294\Liu 等 - 2025 - Insight into lithiation mechanism of Co3S4 anode for lithium-ion batteries triggered by Keggin POMs.pdf
+11090201	files\1295\Zhai 等 - 2024 - Insight of the evolution of structure and energy storage mechanism of (FeCoNiCrMn)3O4 spinel high en.pdf
+5408648	files\1296\Sun 等 - 2024 - Interconnected MoO2MoS2@NC nanosheets as anodes with high-rate and long-life for lithium-ion and so.pdf
+3078580	files\1297\Liu 等 - 2025 - Kilogram‐Scale Production of Ultrafast‐Charging Micro‐Expanded Graphite Anode toward High‐Power and.pdf
+9926932	files\1298\Dong 等 - 2025 - Review on Graphite Anodes for Fast‐Charging Lithium‐Ion Batteries Mechanism, Modification and Chara.pdf
+18194502	files\1299\Chen 等 - 2024 - Natural graphite anode for advanced lithium-ion Batteries Challenges, Progress, and Perspectives.pdf
+10497308	files\1300\Wang 等 - 2024 - Li 3 PO 4 ‐Enriched SEI on Graphite Anode Boosts Li + De‐Solvation Enabling Fast‐Charging and Low‐Te.pdf
+12628777	files\1301\Kim 等 - 2026 - Morphology-engineered, randomly oriented graphite granules enabling PTFE-free dry anode process with.pdf
+14488986	files\1302\Liu 等 - 2025 - Two-step optimization of hard carbon anodes via carbonisation temperature and chemical vapor deposit.pdf
+8229316	files\1303\Huang 等 - 2024 - Ultrafast Dual-Shock Chemistry Synthesis of OrderedDisordered Hybrid Carbon Anodes High-Rate Perfo.pdf
+3491609	files\1304\Li 等 - 2025 - Reutilization and upcycling of spent graphite for sustainable lithium-ion batteries Progress and pe.pdf
+12486120	files\1305\Shan 等 - 2024 - Rapid Regeneration of Graphite Anodes via Self‐Induced Microwave Plasma.pdf
+11872734	files\1306\Chen 等 - 2024 - Upcycling Spent Graphite into Fast-Charging Anode Materials through Interface Regulation.pdf
+6892924	files\1307\Tan 等 - 2024 - Scalable Customization of Crystallographic Plane Controllable Lithium Metal Anodes for Ultralong‐Las.pdf
+13875679	files\1308\Hu 等 - 2025 - Surface-finish induced textured electrodeposition on 20 μm Li-metal anode.pdf
+14530406	files\1309\Wang 等 - 2025 - NC coating MOF-derived CoFe2O4C spinel for high performance lithium-ion batteries anode.pdf
+3858298	files\1310\Wu 等 - 2024 - Lithiophilic Covalent Organic Framework as Anode Coating for High‐Performance Lithium Metal Batterie.pdf
+13765941	files\1311\Su 等 - 2024 - Structural Reversibility of Nanoscaled Sn Anodes.pdf
+20043306	files\1312\Liu 等 - 2024 - “Mobius strip-like” FeSn alloy A novel highly-distorted 3D hierarchical porous anode for ultrafast.pdf
+12344428	files\1313\Park 等 - 2025 - Microscale Tin–Bismuth Alloy Prepared via Cooling Rate Control as Anode Material for High‐Performanc.pdf
+12221778	files\1314\Guo 等 - 2024 - Multiscale Micro‐Nano Hierarchical Porous Germanium with Self‐Adaptive Stress Dispersion for Highly.pdf
+3127496	files\1315\Xiao 等 - 2025 - Micro-sized CVD-derived Si–C anodes challenges, strategies, and prospects for next-generation high-.pdf
+4070818	files\1316\Mu 等 - 2025 - Ultrastable Monodisperse Resin‐Based Spherical Si─C Materials With Micropore Confined Growth of Sili.pdf
+4070818	files\1317\Li 等 - 2024 - Si nanoparticles enclosed in hierarchically structured dual-component porous carbon as superior anod.pdf
+19018333	files\1318\Feng 等 - 2025 - Multi-functional MXene binder enables ultra-stable and high-capacity Li4Ti5O12 anode for lithium ion.pdf
+3697141	files\1319\Wang 等 - 2025 - Understanding the Lithium Storage Mechanism of Mesoporous Structured High-Entropy Metal Oxide Anode.pdf
+13953244	files\1320\Wang 等 - 2024 - Porous hollow high entropy metal oxides (NiCoCuFeMg)3O4 nanofiber anode for high-performance lithium.pdf
+32499971	files\1321\Ali 等 - 2025 - Transition metal sulfides From design strategies to environmental and energy-related applications.pdf
+3660198	files\1322\Dong 等 - 2024 - Synergistic effect of carbon nanotube and encapsulated carbon layer enabling high-performance SnS2-b.pdf
+3660198	files\1323\Bhattarai 等 - 2024 - Synergistic Performance Boosts of Dopamine‐Derived Carbon Shell Over Bi‐metallic Sulfide A Promisin.pdf
+16890450	files\1324\Yuan 等 - 2025 - Operando investigation of sulfide-based all-solid-state lithium batteries via Raman spectroscopy A.pdf
+1728774	files\1325\Gaber 等 - 2024 - MOFite A High‐Density Lithiophilic and Scalable Metal–Organic Framework Anode for Rechargeable Lith.pdf
+4099977	files\1326\Yin 等 - 2024 - Triazacoronene‐Based 2D Conductive Metal–Organic Framework for High‐Capacity Lithium Storage.pdf
+12322967	files\1327\Yang 等 - 2026 - Metal-organic frameworks for stabilizing metal anodes in advanced rechargeable batteries.pdf

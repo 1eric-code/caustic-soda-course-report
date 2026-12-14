@@ -1,0 +1,107 @@
+size=12192000x6858000
+===== slide 17 | layout=3_标题幻灯片
+图片 11                          type=PICTURE (13)       L=23.30 T=0.48 W=9.85 H=1.89
+    img 800x360 ext=png
+圆角矩形 14                        type=AUTO_SHAPE (1)     L=0.03 T=17.25 W=8.41 H=1.80
+    p0 [Arial/18.75/True] 01  背景与原理
+圆角矩形 15                        type=AUTO_SHAPE (1)     L=8.49 T=17.25 W=8.41 H=1.80
+    p0 [Arial/18.75/True] 02  石墨、锡与硅
+圆角矩形 16                        type=AUTO_SHAPE (1)     L=16.96 T=17.25 W=8.41 H=1.80
+    p0 [Arial/18.75/True] 03  氧化物与硫化物
+圆角矩形 17                        type=AUTO_SHAPE (1)     L=25.43 T=17.25 W=8.41 H=1.80
+    p0 [Arial/18.75/True] 04  框架材料与展望
+圆角矩形 1                         type=AUTO_SHAPE (1)     L=0.37 T=0.40 W=22.23 H=1.80
+    p0 [Arial/27.0/True] 共价有机框架沿碳纳米管生长
+TextBox 18                     type=TEXT_BOX (17)      L=31.67 T=16.17 W=1.59 H=0.79
+    p0 [Arial/13.5/False] 17
+TextBox 19                     type=TEXT_BOX (17)      L=0.79 T=2.49 W=32.28 H=1.30
+    p0 [Arial/21.0/False] Lei 等使醛基与氨基单体在碳纳米管表面缩合，室温反应 5 小时。
+TextBox 20                     type=TEXT_BOX (17)      L=0.71 T=3.86 W=15.88 H=1.16
+    p0 [Arial/18.75/True] 亚胺连接的 COF 在碳管上生长
+10.1038/s41467-018-02889-7 图1  type=PICTURE (13)       L=2.95 T=5.21 W=11.41 H=8.84
+    img 1478x1145 ext=jpg
+TextBox 22                     type=TEXT_BOX (17)      L=0.71 T=14.10 W=15.88 H=0.79
+    p0 [Times New Roman/15.0/False,Times New Roman/15.0/False] Nat. Commun. 2018, 9(1), 576
+TextBox 23                     type=TEXT_BOX (17)      L=17.28 T=3.86 W=15.88 H=1.16
+    p0 [Arial/18.75/True] 扫描与透射电镜观察复合结构
+10.1038/s41467-018-02889-7 图2e、f type=PICTURE (13)       L=17.28 T=6.53 W=15.88 H=6.20
+    img 1878x733 ext=jpg
+TextBox 25                     type=TEXT_BOX (17)      L=17.28 T=12.78 W=15.88 H=0.79
+    p0 [Times New Roman/15.0/False,Times New Roman/15.0/False] Nat. Commun. 2018, 9(1), 576
+TextBox 26                     type=TEXT_BOX (17)      L=1.03 T=15.21 W=31.54 H=1.64
+    p0 [Arial/21.75/True] 碳管提供连续导电通道，框架中的哪些位点参与储锂？
+===== slide 18 | layout=3_标题幻灯片
+图片 11                          type=PICTURE (13)       L=23.30 T=0.48 W=9.85 H=1.89
+    img 800x360 ext=png
+圆角矩形 14                        type=AUTO_SHAPE (1)     L=0.03 T=17.25 W=8.41 H=1.80
+    p0 [Arial/18.75/True] 01  背景与原理
+圆角矩形 15                        type=AUTO_SHAPE (1)     L=8.49 T=17.25 W=8.41 H=1.80
+    p0 [Arial/18.75/True] 02  石墨、锡与硅
+圆角矩形 16                        type=AUTO_SHAPE (1)     L=16.96 T=17.25 W=8.41 H=1.80
+    p0 [Arial/18.75/True] 03  氧化物与硫化物
+圆角矩形 17                        type=AUTO_SHAPE (1)     L=25.43 T=17.25 W=8.41 H=1.80
+    p0 [Arial/18.75/True] 04  框架材料与展望
+圆角矩形 1                         type=AUTO_SHAPE (1)     L=0.37 T=0.40 W=22.23 H=1.80
+    p0 [Arial/27.0/True] 光谱显示亚胺键和芳香环参与储锂
+TextBox 18                     type=TEXT_BOX (17)      L=31.67 T=16.17 W=1.59 H=0.79
+    p0 [Arial/13.5/False] 18
+TextBox 19                     type=TEXT_BOX (17)      L=0.79 T=2.49 W=32.28 H=1.30
+    p0 [Arial/21.0/False] 研究者追踪 COF 与碳管复合负极在嵌锂和脱锂过程中的谱带变化。
+TextBox 20                     type=TEXT_BOX (17)      L=0.71 T=3.86 W=14.29 H=1.16
+    p0 [Arial/18.75/True] 拉曼与红外光谱
+10.1038/s41467-018-02889-7 图4  type=PICTURE (13)       L=2.35 T=5.21 W=11.02 H=8.84
+    img 1077x864 ext=jpg
+TextBox 22                     type=TEXT_BOX (17)      L=0.71 T=14.10 W=14.29 H=0.79
+    p0 [Times New Roman/15.0/False,Times New Roman/15.0/False] Nat. Commun. 2018, 9(1), 576
+TextBox 23                     type=TEXT_BOX (17)      L=15.69 T=3.86 W=17.46 H=1.16
+    p0 [Arial/18.75/True] 复合负极与单独 COF 的循环对比
+10.1038/s41467-018-02889-7 图3a type=PICTURE (13)       L=15.69 T=6.00 W=17.46 H=7.27
+    img 2020x841 ext=jpg
+TextBox 25                     type=TEXT_BOX (17)      L=15.69 T=13.32 W=17.46 H=0.79
+    p0 [Times New Roman/15.0/False,Times New Roman/15.0/False] Nat. Commun. 2018, 9(1), 576
+TextBox 26                     type=TEXT_BOX (17)      L=1.03 T=15.21 W=31.54 H=1.64
+    p0 [Arial/21.75/True] 100 mA/g 下第 500 圈为 1021 mAh/g，但首效仅 41.3%。
+===== slide 19 | layout=3_标题幻灯片
+图片 11                          type=PICTURE (13)       L=23.30 T=0.48 W=9.85 H=1.89
+    img 800x360 ext=png
+圆角矩形 14                        type=AUTO_SHAPE (1)     L=0.03 T=17.25 W=8.41 H=1.80
+    p0 [Arial/18.75/True] 01  背景与原理
+圆角矩形 15                        type=AUTO_SHAPE (1)     L=8.49 T=17.25 W=8.41 H=1.80
+    p0 [Arial/18.75/True] 02  石墨、锡与硅
+圆角矩形 16                        type=AUTO_SHAPE (1)     L=16.96 T=17.25 W=8.41 H=1.80
+    p0 [Arial/18.75/True] 03  氧化物与硫化物
+圆角矩形 17                        type=AUTO_SHAPE (1)     L=25.43 T=17.25 W=8.41 H=1.80
+    p0 [Arial/18.75/True] 04  框架材料与展望
+圆角矩形 1                         type=AUTO_SHAPE (1)     L=0.37 T=0.40 W=22.23 H=1.80
+    p0 [Arial/27.0/True] 总结与展望：材料的改进能给电芯带来什么？
+TextBox 18                     type=TEXT_BOX (17)      L=31.67 T=16.17 W=1.59 H=0.79
+    p0 [Arial/13.5/False] 19
+TextBox 19                     type=TEXT_BOX (17)      L=1.46 T=3.62 W=5.64 H=1.80
+    p0 [Arial/26.25/True] 快充
+TextBox 20                     type=TEXT_BOX (17)      L=7.88 T=3.62 W=11.09 H=1.80
+    p0 [Arial/21.0/True] 石墨表面包覆与氧化物包碳
+TextBox 21                     type=TEXT_BOX (17)      L=19.31 T=3.62 W=13.65 H=1.80
+    p0 [Arial/19.5/False] 厚极片能否同样快充？
+TextBox 22                     type=TEXT_BOX (17)      L=1.46 T=7.20 W=5.64 H=1.80
+    p0 [Arial/26.25/True] 循环寿命
+TextBox 23                     type=TEXT_BOX (17)      L=7.88 T=7.20 W=11.09 H=1.80
+    p0 [Arial/21.0/True] 锡表面氧化与硅碳预留空隙
+TextBox 24                     type=TEXT_BOX (17)      L=19.31 T=7.20 W=13.65 H=1.80
+    p0 [Arial/19.5/False] 缓冲膨胀后还能装下多少活性材料？
+TextBox 25                     type=TEXT_BOX (17)      L=1.46 T=10.77 W=5.64 H=1.80
+    p0 [Arial/26.25/True] 可用容量
+TextBox 26                     type=TEXT_BOX (17)      L=7.88 T=10.77 W=11.09 H=1.80
+    p0 [Arial/21.0/True] 硫化物与框架材料复合
+TextBox 27                     type=TEXT_BOX (17)      L=19.31 T=10.77 W=13.65 H=1.80
+    p0 [Arial/19.5/False] 扣除首圈锂损失后，容量优势还剩多少？
+TextBox 28                     type=TEXT_BOX (17)      L=1.01 T=14.55 W=31.49 H=2.06
+    p0 [Arial/21.0/True] 下一步：固定正极、面容量和锂库存，比较全电池的可用能量、充电时间和寿命。
+===== slide 20 | layout=1_标题幻灯片
+请勿抄袭搬运！盗版必究稻壳儿智宇PPT原创模板        type=FREEFORM (5)       L=0.00 T=4.80 W=33.87 H=8.82
+请勿抄袭搬运！盗版必究稻壳儿智宇PPT原创模板        type=FREEFORM (5)       L=0.00 T=4.80 W=33.87 H=8.82
+请勿抄袭搬运！盗版必究稻壳儿智宇PPT原创模板        type=AUTO_SHAPE (1)     L=0.85 T=7.28 W=32.17 H=2.83
+    p0 [Arial/48.0/True] 感谢聆听，敬请指正
+图片 1                           type=PICTURE (13)       L=14.32 T=1.84 W=5.22 H=5.21
+    img 638x656 ext=png
+请勿抄袭搬运！盗版必究稻壳儿智宇PPT原创模板        type=AUTO_SHAPE (1)     L=1.06 T=10.21 W=31.75 H=1.64
+    p0 [Arial/24.0/False] Thank you for your attention
