@@ -1,0 +1,24 @@
+# ---- 通用缓存与系统文件 ----
+__pycache__/
+*.pyc
+.pytest_cache/
+Thumbs.db
+desktop.ini
+
+# ---- anode_work：文献库与vendored库（体积大、可再生，仅保留本地）----
+anode_work/refs/
+anode_work/refs.zip
+anode_work/pylibs/
+# anode_work 根目录的中间稿PPT/压缩包/PDF（最终版在 deliverables/ 中，正常入库）
+anode_work/*.pptx
+anode_work/*.zip
+anode_work/*.pdf
+
+# ---- work：生成产物与图片（可由脚本再生）----
+work/out/
+work/figs/
+work/figs_t/
+
+# ---- 根目录旧草稿与无扩展名工具二进制 ----
+anode_workref_*.pptx
+stripfonts
