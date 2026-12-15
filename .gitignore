@@ -26,4 +26,6 @@ stripfonts
 # ---- PPT工程中间产物与版权PDF（不入库）----
 paper_pdfs/
 preview_png/
+template_src.pptx
+template_preview.pdf
 *预览*.pdf
