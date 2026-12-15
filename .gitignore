@@ -22,3 +22,8 @@ work/figs_t/
 # ---- 根目录旧草稿与无扩展名工具二进制 ----
 anode_workref_*.pptx
 stripfonts
+
+# ---- PPT工程中间产物与版权PDF（不入库）----
+paper_pdfs/
+preview_png/
+*预览*.pdf
