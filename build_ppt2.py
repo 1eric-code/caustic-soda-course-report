@@ -14,11 +14,11 @@ from pptx.oxml.ns import qn
 WS = r"C:\Users\18397\AppData\Roaming\tokenworks-desktop-harness\imported-workspaces\27b734eb498dc6a6"
 TPL = os.path.join(WS, "template_src.pptx")
 FIGS = os.path.join(WS, "figs")
-OUT = os.path.join(WS, "烧碱生产工艺的严谨与绿色化转型-课程汇报v2.pptx")
+OUT = os.path.join(WS, "烧碱生产工艺的严谨与绿色化转型-课程汇报v3.pptx")
 
 BLUE = "034EA1"; DARKBLUE = "002060"; MIDBLUE = "256DB7"; TINT = "DBEBF7"; TINT2 = "A1D3FE"
 RED = "C00000"; DARK = "262626"; GRAY = "7F7F7F"; WHITE = "FFFFFF"; PALEBLUE = "DCE9F7"
-F_HEAD = "汉仪雅酷黑 65W"; F_BODY = "微软雅黑"
+F_HEAD = "微软雅黑"; F_BODY = "微软雅黑"; F_CIT = "Times New Roman"
 
 prs = Presentation(TPL)
 BLANK = prs.slide_masters[0].slide_layouts[2]
@@ -63,6 +63,8 @@ def rich(p, segs, size=14, bold=False, color=DARK):
         txt, opt = seg
         r = p.add_run(); r.text = txt
         set_font(r, opt.get("size", size), opt.get("bold", bold), opt.get("color", color), opt.get("name", F_BODY))
+        if opt.get("italic"):
+            r.font.italic = True
     return p
 
 def rect(slide, x, y, w, h, fill=BLUE, line_color=None, shape=MSO_SHAPE.ROUNDED_RECTANGLE, radius=0.12):
@@ -162,10 +164,32 @@ def fig_panel(slide, img, x, y, w, h, caption, citation, cap_size=11, cit_size=8
     dw, dh = iw * scale, ih * scale
     slide.shapes.add_picture(path, Inches(x + (w - dw) / 2), Inches(y + 0.32 + (ah - dh) / 2), width=Inches(dw))
     cb, ctf = tb(slide, x, y + h - 0.26, w, 0.26)
-    rich(para(ctf, first=True, align=PP_ALIGN.CENTER), [(citation, {})], size=cit_size, color=GRAY)
+    rich(para(ctf, first=True, align=PP_ALIGN.CENTER), [(citation, {"italic": True, "name": F_CIT})], size=cit_size, color="595959")
 
 def new_slide():
     return prs.slides.add_slide(BLANK)
+
+
+def dash_panel(slide, x, y, w, h, color="9DC3E6"):
+    sp = slide.shapes.add_shape(MSO_SHAPE.ROUNDED_RECTANGLE, Inches(x), Inches(y), Inches(w), Inches(h))
+    try:
+        sp.adjustments[0] = 0.06
+    except Exception:
+        pass
+    sp.fill.background()
+    sp.line.color.rgb = RGBColor.from_string(color)
+    sp.line.width = Pt(1.2)
+    ln = sp.line._get_or_add_ln()
+    d = ln.makeelement(qn("a:prstDash"), {"val": "dash"})
+    ln.append(d)
+    sp.shadow.inherit = False
+    return sp
+
+
+def pill(slide, x, y, w, h, text, fill=BLUE, color=WHITE, size=13):
+    sp = rect(slide, x, y, w, h, fill=fill, radius=0.5)
+    shape_text(sp, [(text, {})], size=size, bold=True, color=color, font=F_HEAD)
+    return sp
 
 def notes(slide, text):
     slide.notes_slide.notes_text_frame.text = text
@@ -267,14 +291,16 @@ def photo_page(active, title, page, lead_segs, left_head, left_bullets, right_he
     shape_text(c1, [(left_head, {})], size=15, bold=True, color=WHITE, font=F_HEAD)
     c2 = rect(s, 6.98, 1.82, 5.95, 0.60, fill=TINT, shape=MSO_SHAPE.CHEVRON)
     shape_text(c2, [(right_head, {})], size=15, bold=True, color=DARKBLUE, font=F_HEAD)
-    lb, ltf = tb(s, 0.50, 2.52, 5.85, 1.80)
+    lb, ltf = tb(s, 0.50, 2.46, 5.85, 1.34)
     for i, segs in enumerate(left_bullets):
-        rich(para(ltf, first=(i == 0), space_after=5, line=1.12), [("· ", {"color": RED, "bold": True})] + segs, size=12.5)
-    rb, rtf = tb(s, 6.98, 2.52, 5.95, 1.80)
+        rich(para(ltf, first=(i == 0), space_after=4, line=1.1), [("· ", {"color": RED, "bold": True})] + segs, size=12)
+    rb, rtf = tb(s, 6.98, 2.46, 5.95, 1.34)
     for i, segs in enumerate(right_bullets):
-        rich(para(rtf, first=(i == 0), space_after=5, line=1.12), [("· ", {"color": RED, "bold": True})] + segs, size=12.5)
-    fig_panel(s, left_panel[0], 0.42, 4.40, 6.05, 1.48, left_panel[1], left_panel[2])
-    fig_panel(s, right_panel[0], 6.86, 4.40, 6.05, 1.48, right_panel[1], right_panel[2])
+        rich(para(rtf, first=(i == 0), space_after=4, line=1.1), [("· ", {"color": RED, "bold": True})] + segs, size=12)
+    dash_panel(s, 0.38, 3.86, 6.13, 2.02)
+    dash_panel(s, 6.82, 3.86, 6.13, 2.02)
+    fig_panel(s, left_panel[0], 0.46, 3.92, 5.97, 1.92, left_panel[1], left_panel[2])
+    fig_panel(s, right_panel[0], 6.90, 3.92, 5.97, 1.92, right_panel[1], right_panel[2])
     banner(s, banner_segs)
     notes(s, note)
     return s
@@ -328,18 +354,18 @@ steps = [("① 盐水两次精制", "纯碱/烧碱沉淀Mg²⁺、Ca²⁺→助�
          ("③ 蒸发浓缩", "32%→50%→99%固碱/片碱；多效＋MVR＋余热回收"),
          ("④ 包装储存", "片碱/固碱/液碱分规格；氯氢各自加工或外供")]
 for i, (t1, t2) in enumerate(steps):
-    y = 1.80 + i * 0.92
-    sp = rect(s, 0.42, y, 5.75, 0.72, fill=(TINT if i % 2 == 0 else "F4F9FD"), radius=0.10)
+    y = 1.78 + i * 1.02
+    sp = rect(s, 0.42, y, 5.75, 0.80, fill=(TINT if i % 2 == 0 else "F4F9FD"), radius=0.10)
     shape_text(sp, [(t1 + "　", {"bold": True, "color": BLUE}), (t2, {"size": 10.5})], size=12, align=PP_ALIGN.LEFT, line=1.05)
     if i < 3:
-        ar = s.shapes.add_shape(MSO_SHAPE.DOWN_ARROW, Inches(3.1), Inches(y + 0.70), Inches(0.35), Inches(0.24))
+        ar = s.shapes.add_shape(MSO_SHAPE.DOWN_ARROW, Inches(3.1), Inches(y + 0.79), Inches(0.35), Inches(0.22))
         ar.fill.solid(); ar.fill.fore_color.rgb = RGBColor.from_string(MIDBLUE); ar.line.fill.background(); ar.shadow.inherit = False
 cards = [("严谨① 精制窗口", "Ca²⁺/Mg²⁺降至μg/L级（螯合树脂）——否则离子膜结垢中毒、寿命骤减"),
          ("严谨② 电压窗口", "理论分解电压≈2.19 V，实际槽电压≈3.0–3.2 V——每降0.1 V都是真金白银的节能"),
          ("严谨③ 安全联锁", "Cl₂/H₂在线分析＋联锁保护——H₂爆炸极限宽达约4%–75%，安全是底线")]
 for i, (t1, t2) in enumerate(cards):
-    y = 1.80 + i * 1.28
-    sp = rect(s, 6.95, y, 5.95, 1.10, fill="F4F9FD", radius=0.10)
+    y = 1.78 + i * 1.40
+    sp = rect(s, 6.95, y, 5.95, 1.24, fill="F4F9FD", radius=0.10)
     shape_text(sp, [(t1 + "：", {"bold": True, "color": RED}), (t2, {})], size=12, align=PP_ALIGN.LEFT, line=1.12)
 banner(s, [("严谨 ＝ 尊重规律", {"bold": True}), ("（热力学与化学计量）＋ 尊重参数", {"bold": True}), ("（窗口与联锁）＋ 尊重标准", {"bold": True}), ("（GB 21257-2024与行业规范）。", {})])
 notes(s, "【55秒】全流程三步：盐水要精制两次，钙镁必须降到微克级，否则离子膜中毒；膜电解产出32%碱液、氯气和氢气；再蒸发浓缩到99%固碱。严谨写在参数里：槽电压约3.0到3.2伏，每降0.1伏都是真金白银；氢和氯要在线分析、联锁保护，氢的爆炸极限宽达4%到75%——安全是底线。")
@@ -364,15 +390,18 @@ bars = [("氧化铝", 28), ("化工", 14), ("印染化纤", 12), ("水处理", 9
 bb, btf = tb(s, 6.95, 1.72, 6.0, 0.32)
 rich(para(btf, first=True), [("2025年烧碱下游需求结构（%）", {})], size=12.5, bold=True)
 for i, (lab, val) in enumerate(bars):
-    y = 2.08 + i * 0.40
+    y = 2.02 + i * 0.36
     lb, ltf = tb(s, 6.95, y, 1.15, 0.34)
     rich(para(ltf, first=True, align=PP_ALIGN.RIGHT), [(lab, {})], size=10.5)
     bw = 3.55 * val / 28.0
     rect(s, 8.20, y + 0.045, bw, 0.26, fill=(BLUE if lab == "氧化铝" else (MIDBLUE if val >= 12 else TINT2)), shape=MSO_SHAPE.RECTANGLE)
     vb, vtf = tb(s, 8.20 + bw + 0.08, y, 0.8, 0.34)
     rich(para(vtf, first=True), [(str(val), {"bold": True, "size": 10.5})])
-cit, ctf = tb(s, 6.95, 5.26, 6.0, 0.26)
+cit, ctf = tb(s, 6.95, 4.92, 6.0, 0.26)
 rich(para(ctf, first=True), [("数据来源：百川盈孚，转引自开源证券2026-03研报[46]", {})], size=9, color=GRAY)
+pol = [("2026 碳排双控全面实施", 0.42), ("2027 化工纳入全国碳市场", 4.62), ("2032 水俣公约禁原生汞开采", 8.82)]
+for txt, px in pol:
+    pill(s, px, 5.24, 4.06, 0.52, txt, fill=TINT, color=DARKBLUE, size=11)
 banner(s, [("高耗能＋低利润＋紧约束：", {}), ("绿色化转型不是选择题，是生存题", {"bold": True}),
            ("——2026年起碳排双控全面实施，化工行业计划2027年前后纳入全国碳市场。", {})])
 notes(s, "【40秒】这个行业一年耗电1046亿度；2025年四季度双吨利润负224元，烧碱赚的钱填不上PVC的亏。碳排双控2026年起全面实施，化工2027年前后纳入碳市场——碳成本直接进入成本曲线。高耗能、低利润、紧约束：绿色化转型不是选择题，是生存题。")
@@ -419,51 +448,64 @@ banner(s, [("节电25%–30%", {"bold": True}), ("（Moussallem等2008综述口�
            ("不产氢、泛液与寿命是瓶颈", {"bold": True}), ("（右图：原位成像看到的泛液）。", {})])
 notes(s, "【75秒】最具颠覆性的是改写阴极反应本身——氧去极化阴极ODC：传统阴极用水析氢，ODC改为通氧做氧还原，理论分解电压从约2.2伏降到约1伏，实际槽电压降约1伏，节电25%到30%——被引三百多次的权威综述口径。但取舍要讲清楚：ODC不产氢，和氢经济互斥；气体扩散电极会泛碱、干涸，寿命仍是瓶颈（右图原位中子成像看到的就是泛液过程）。旭化成、迪诺拉仍在推进，国内高校在单原子催化、超低铂阴极上很活跃——大规模产业化在等材料突破。")
 
-# ================= P9 蒸发＋废盐 =================
+# ================= P9 蒸发＋废盐（双虚线面板版式） =================
 s = new_slide()
 chrome(s, 2, "蒸发热集成与废盐资源化", 9)
 lead(s, [("把32%碱蒸到99%固碱，", {}), ("脱掉的水比产品还多", {"bold": True, "color": RED}),
-         ("；废盐正从填埋堆存走向“回用”。", {})])
-evap = [("32% → 50%", "多效蒸发＋热力蒸汽再压缩（TVR），蒸汽驱动"),
-        ("50% → 99%固碱", "集中碱液炉终浓缩；片碱/固碱成型"),
-        ("节能开关", "MVR以电代汽×绿电耦合减碳显著；需做电价-汽价权衡")]
-salt = [("现状", "填埋/堆存为主，环境风险高（危盐属性）"),
-        ("资源化路径", "有机物净化回用／杂盐分质利用／光催化-电催化净化回用于电解"),
-        ("推动力", "生态环境部固管中心专题（2026年会）；巨化、镇洋等已在实践")]
-for col, (data, hi) in enumerate([(evap, 2), (salt, 1)]):
-    x = 0.42 if col == 0 else 6.75
-    w = 5.9 if col == 0 else 6.15
-    for i, (t1, t2) in enumerate(data):
-        y = 1.80 + i * 1.15
-        sp = rect(s, x, y, w, 0.95, fill=(TINT if i == hi else "F4F9FD"), radius=0.10)
-        shape_text(sp, [(t1 + "：", {"bold": True, "color": BLUE}), (t2, {})], size=12, align=PP_ALIGN.LEFT, line=1.12)
+         ("；废盐正从填埋堆存走向", {}), ("回用", {"bold": True, "color": RED}), ("。", {})])
+pill(s, 0.72, 1.62, 2.9, 0.44, "蒸发：热集成与节能", size=12)
+dash_panel(s, 0.42, 1.78, 12.5, 1.94)
+ev_rows = [("条件", "多效蒸发＋热力蒸汽再压缩（TVR），蒸汽驱动；50%→99%固碱走集中碱液炉"),
+           ("产物", "片碱/固碱/液碱分规格；余热回收（氯气干燥余热、碱液显热）"),
+           ("优/劣势", "MVR以电代汽×绿电耦合减碳显著；需做电价-汽价权衡")]
+for i, (t1, t2) in enumerate(ev_rows):
+    yy = 2.14 + i * 0.52
+    eb, etf = tb(s, 0.72, yy, 6.1, 0.50)
+    rich(para(etf, first=True, line=1.1), [("▸ " + t1 + "：", {"bold": True, "color": BLUE, "size": 11.5}), (t2, {"size": 11})])
+for i, t1 in enumerate(["32%碱液", "50%碱液", "99%固碱"]):
+    bx = 7.10 + i * 1.95
+    sp = rect(s, bx, 2.35, 1.55, 0.66, fill=(TINT if i < 2 else BLUE), radius=0.12)
+    shape_text(sp, [(t1, {})], size=12, bold=True, color=(DARKBLUE if i < 2 else WHITE))
+    if i < 2:
+        ar = s.shapes.add_shape(MSO_SHAPE.RIGHT_ARROW, Inches(bx + 1.57), Inches(2.55), Inches(0.36), Inches(0.26))
+        ar.fill.solid(); ar.fill.fore_color.rgb = RGBColor.from_string(MIDBLUE); ar.line.fill.background(); ar.shadow.inherit = False
+sb, stf = tb(s, 7.10, 3.14, 5.6, 0.42)
+rich(para(stf, first=True), [("多效＋TVR → 集中碱液炉 → MVR以电代汽（耦合绿电）", {"size": 10.5, "color": GRAY})])
+pill(s, 0.72, 3.80, 2.9, 0.44, "废盐：从堆存到回用", size=12)
+dash_panel(s, 0.42, 3.92, 12.5, 1.90)
+salt_cols = [("现状", ["填埋/堆存为主，环境风险高", "危盐属性，处置成本上升"]),
+             ("资源化路径", ["有机物净化回用／杂盐分质利用", "光催化-电催化净化回用于电解", "（Zhou等，2023）"]),
+             ("推动力", ["生态环境部固管中心专题（2026年会）", "巨化、镇洋等装置级实践"])]
+for i, (head, lines) in enumerate(salt_cols):
+    cx = 0.72 + i * 4.13
+    hb, htf = tb(s, cx, 4.30, 3.9, 0.36)
+    rich(para(htf, first=True), [(head, {"bold": True, "color": DARKBLUE, "size": 12.5})])
+    cb2, ctf2 = tb(s, cx, 4.66, 3.9, 1.16)
+    for j, ln in enumerate(lines):
+        rich(para(ctf2, first=(j == 0), space_after=4, line=1.1), [("· ", {"color": RED, "bold": True}), (ln, {"size": 11})], size=11)
 banner(s, [("蒸发环节", {"bold": True}), ("以电代汽、耦合绿电", {"bold": True}),
-           ("减碳显著；废盐资源化＝", {}), ("减污＋降本", {"bold": True}), ("是一件事（Zhou等，2023，J. Appl. Electrochem.）。", {})])
+           ("减碳显著；废盐资源化＝", {}), ("减污＋降本", {"bold": True}), ("是一件事。", {})])
 notes(s, "【40秒】第二个战场是蒸发：把32%的碱蒸到99%固碱，脱掉的水比产品还多。多效蒸发加机械蒸汽再压缩，以电代汽，耦合绿电时减碳显著。第三个是废盐：从填埋堆存，到光催化、电催化净化后回用于电解——生态环境部已设专题，巨化、镇洋这些企业已在实践，减污和降本是一件事。")
 
-# ================= P10 绿电氢＋数字化 =================
+# ================= P10 绿电氢＋数字化（三栏版式） =================
 s = new_slide()
 chrome(s, 2, "更绿的电，更聪明的工厂", 10)
 lead(s, [("电解负荷有调节弹性（需求响应）；每吨碱副产", {}), ("0.025 t 氢", {"bold": True, "color": RED}),
-         ("；从遗传算法到数字孪生，参数开始“长眼睛”。", {})])
-gp = [("需求响应", "绿电便宜/碳低时多开、贵时降负荷——既降电费又减碳（Roh等2019；Lerch等2024，Appl. Energy）"),
-      ("副产氢高值化", "提纯后作燃料电池氢/氢冶金/化工原料；生命周期评价显示碳足迹较低（Lee等2018）")]
-for i, (t1, t2) in enumerate(gp):
-    y = 1.80 + i * 1.60
-    sp = rect(s, 0.42, y, 5.9, 1.40, fill="F4F9FD", radius=0.10)
-    shape_text(sp, [(t1 + "：", {"bold": True, "color": BLUE}), (t2, {})], size=12, align=PP_ALIGN.LEFT, line=1.18)
-rect(s, 7.05, 1.95, 0.06, 3.10, fill=MIDBLUE, shape=MSO_SHAPE.RECTANGLE)
-tl = [("2008", "遗传算法＋神经网络优化零极距槽电流效率（Chem. Eng. J.）"),
-      ("2009", "支持向量机预测槽电压与电流效率（Chem. Eng. J.）"),
-      ("2026", "数字孪生电解槽／离子膜寿命预测／在线监测（行业年会）")]
-for i, (yr, txt) in enumerate(tl):
-    y = 1.85 + i * 1.10
-    dot = s.shapes.add_shape(MSO_SHAPE.OVAL, Inches(6.93), Inches(y + 0.10), Inches(0.30), Inches(0.30))
-    dot.fill.solid(); dot.fill.fore_color.rgb = RGBColor.from_string(BLUE); dot.line.color.rgb = RGBColor.from_string(WHITE); dot.line.width = Pt(1.5); dot.shadow.inherit = False
-    yb, ytf = tb(s, 6.30, y + 0.08, 0.62, 0.34)
-    rich(para(ytf, first=True, align=PP_ALIGN.RIGHT), [(yr, {"bold": True, "color": BLUE, "size": 12})])
-    xb, xtf = tb(s, 7.45, y, 5.45, 1.0)
-    rich(para(xtf, first=True, line=1.12), [(txt, {})], size=11.5)
+         ("；从遗传算法到数字孪生，参数开始", {}), ("长眼睛", {"bold": True, "color": RED}), ("。", {})])
+cols = [("绿电需求响应", 0.42, ["绿电便宜/碳低时多开、贵时降负荷", "既降电费又减碳", "电解负荷＝柔性负荷，可参与电网调节"]),
+        ("副产氢高值化", 4.62, ["每吨碱副产氢0.025 t", "提纯后：燃料电池氢/氢冶金/化工原料", "生命周期评价显示碳足迹较低"]),
+        ("数字化智能制造", 8.82, ["2008 遗传算法＋神经网络", "2009 SVM预测槽电压与电流效率", "2026 数字孪生/膜寿命预测/在线监测"])]
+cits = ["Roh et al., Appl. Energy 2019; Lerch et al., 2024",
+        "Lee et al., Appl. Energy 2018",
+        "Chem. Eng. J. 2008 / 2009; 行业年会 2026"]
+for k, (head, cx, lines) in enumerate(cols):
+    pill(s, cx + 0.85, 1.72, 2.36, 0.44, head, size=12)
+    dash_panel(s, cx, 2.00, 4.06, 3.80)
+    cb2, ctf2 = tb(s, cx + 0.20, 2.24, 3.66, 2.9)
+    for j, ln in enumerate(lines):
+        rich(para(ctf2, first=(j == 0), space_after=16, line=1.25), [("· ", {"color": RED, "bold": True}), (ln, {"size": 12})], size=12)
+    ib, itf = tb(s, cx + 0.20, 5.30, 3.66, 0.4)
+    rich(para(itf, first=True, align=PP_ALIGN.CENTER), [(cits[k], {"italic": True, "name": F_CIT})], size=9.5, color="595959")
 banner(s, [("绿电让烧碱更", {}), ("绿", {"bold": True}), ("，数字化让参数", {}), ("长眼睛", {"bold": True}),
            ("——两者都直接贡献于节能与减碳，且已有装置级实践。", {})])
 notes(s, "【40秒】第四条，让电更绿：电解负荷有调节弹性，可以做需求响应——研究显示既降电费又减碳；每吨碱副产的0.025吨氢，提纯后是燃料电池氢，生命周期评价显示碳足迹很低。第五条，让工厂更聪明：从2008年遗传算法优化电流效率，到今天数字孪生电解槽、离子膜寿命预测——工艺参数开始'长眼睛'。")
